@@ -27,7 +27,7 @@ Surtsey emerged in 1963, although one regional polygon yields a 30-million-year 
 
 ## Atlas and review coverage
 
-The science-story draft covers the first 250 million years of the rewind. Four editorial stress tests went back to 540 million years ago. The sampled coastline archive had an exact map at 81 of those 109 stops. At the other 28, the reviewer uses position, trail, sky, or endpoint observations. The relief atlas and coastline files are separate datasets.
+The first editorial batch stopped at 250 million years. The revised catalogue runs to 540 million years, the oldest date in four prototype journeys. Older positions in the coordinate trial are outside the current itinerary. The sampled coastline archive had an exact map at 81 of those 109 stops. At the other 28, the reviewer can use dated science, position, trail, sky, or endpoint observations. The relief atlas and coastline files are separate datasets.
 
 The full review generated 504 screens across Reston, Munich, Delhi, a North Sea point, Portland, Reykjavík, Honolulu, and a possible future for Reston. The age and repetition checks passed on these fixtures. Editorial review still found consecutive distance measurements that felt similar.
 

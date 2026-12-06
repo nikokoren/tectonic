@@ -5,9 +5,11 @@ Download an HTML file and open it in a browser. Each prototype includes its own 
 | Prototype | What to try |
 | --- | --- |
 | [Coordinate globe](coordinate-globe.html) | Enter coordinates, move through nine stops from today to 40 million years ago, and toggle the trail. Reston and Portland are provided as shortcuts. |
-| [Science story review](science-story-review.html) | Read and mark the 25 curated stories. The same text with sources is [readable directly on GitHub](../docs/science-stories.md). |
-| [Journey caption review](journey-review.html) | Compare eight journeys and inspect why a line was chosen. The reviewer opens on week three in Reston. |
-| [Narrator source](narrator.js) | Reusable deterministic selector for the earlier 163-passage generic narrator. Its expected input is documented at the top of the file. |
+| [Science story review](science-story-review.html) | Review all 53 dated captions, the 15 revised early stops, or the 26 new deep-time stops. The same text with sources is [readable directly on GitHub](../docs/science-stories.md). |
+| [Journey caption review](journey-review.html) | Follow the science and location captions together across eight journeys. Each dated story includes its sources. The reviewer opens on week three in Reston. |
+| [Narrator source](narrator.js) | The deterministic selector takes a route and an optional catalogue of dated stories. Local and future passages come from a bank of 163. |
+
+Edit the captions and source links in [the story catalogue](../docs/science-stories.md), then run `node prototypes/sync-stories.cjs` from the repository root to refresh both offline reviewers.
 
 ## Globe design studies
 

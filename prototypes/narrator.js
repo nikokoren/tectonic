@@ -1,9 +1,10 @@
-/* Before Here. Generic, deterministic editorial selector.
-   selectJourney({home:[lat,lon],future,reason,steps}) returns one caption per stop.
+/* Before Here. Deterministic editorial selector.
+   selectJourney({home:[lat,lon],future,reason,steps}, storiesByAge) returns one caption per stop.
    steps (starting at present, ordered away from it): {age,lat,lon,map,modern}.
    age: nonnegative million years. map/modern: null or {env:'land'|'shelf'|'ocean',
    shore: kilometres to mapped shore, az: initial bearing in degrees}.
    reason: atlas | regional | model | only | scenario. Distances use a sphere.
+   Optional storiesByAge maps rewind ages to {title,body,sources}. Local endings take precedence.
    No network, runtime dependencies or persistent per-install state. */
 const BeforeHere = (() => {
   const bank = {
@@ -448,7 +449,7 @@ const BeforeHere = (() => {
   const initials = s => s.toLowerCase().match(/[\p{L}]+/gu).slice(0,3).join(' ');
   const shape = s => s.toLowerCase().replace(/[\d,.]+/g,'#').replace(/\s+/g,' ').trim();
   const hash = s => Array.from(s).reduce((h,c)=>Math.imul(h^c.charCodeAt(0),16777619)>>>0,2166136261);
-  function selectJourney(route) {
+  function selectJourney(route, storiesByAge = {}) {
     const result=[], used=new Map(), families=new Map(), openers=new Map(), wordings=new Map();
     const spoken=new Set();
     const points=route.steps, home={lat:route.home[0],lon:route.home[1]};
@@ -533,6 +534,14 @@ const BeforeHere = (() => {
           if(!best||score>best.score)best={score,id,key,op,skeleton,body,title:family.title};
         }
       }
+      const last = i === points.length - 1;
+      const story = !route.future && i > 0 && (!last || route.reason === 'atlas')
+        ? storiesByAge[p.age] : undefined;
+      if (story) {
+        const key = 'science.' + p.age;
+        best = {id:key, key, title:story.title, body:story.body,
+          op:initials(story.body), skeleton:shape(story.body)};
+      }
       const flags=[];
       if(i-(families.get(best.id)??-1000)<=3)flags.push('Observation repeated within 3 stops');
       if(i-(openers.get(best.op)??-1000)<=7)flags.push('Opening repeated within 7 stops');
@@ -541,7 +550,9 @@ const BeforeHere = (() => {
       if(spoken.has(best.body))flags.push('Exact caption repeated on this journey');
       spoken.add(best.body);
       families.set(best.id,i);used.set(best.key,i);openers.set(best.op,i);wordings.set(best.skeleton,i);
-      result.push({day:i+1,age:p.age,id:best.id,variant:best.key,title:best.title,body:best.body,flags});
+      result.push({day:i+1,age:p.age,id:best.id,variant:best.key,title:best.title,body:best.body,flags,
+        ...(story ? {sources:story.sources} : {}),
+        ...(last && route.reason === 'atlas' ? {endpoint:true} : {})});
     }
     return result;
   }

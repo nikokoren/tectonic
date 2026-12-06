@@ -7,7 +7,7 @@ A TRMNL recipe concept. Enter a location, start on present-day Earth, and follow
 ## Start here
 
 - [Recipe brief and open design questions](docs/recipe-brief.md)
-- [25 science stories, with complete screen copy and sources](docs/science-stories.md)
+- [Science captions through 540 million years ago, with sources](docs/science-stories.md)
 - [Worldwide coordinate tests, local endings, and model limits](docs/model-notes.md)
 - [Globe prototype, caption reviewers, and sample screens](prototypes/README.md)
 

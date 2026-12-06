@@ -1,6 +1,8 @@
 # Science stories
 
-Editorial draft for the first 250 million years of the rewind. The 25 stories occupy 27 screens. The Antarctic ice sheet and the asteroid impact each span two consecutive stops. Each caption speaks from the displayed age.
+Dated captions for five-million-year steps from the modern world to 540 million years ago. Each caption stands on its own. Named places identify where the evidence comes from. Directions such as “in two million years” point forward from the date on screen.
+
+The first draft ended at 250 million years. The longer edition mixes dated stories with observations about the reader’s own route. Only the four long test journeys reach the final card. Short routes keep their own endings.
 
 ## 5 million years ago · Footprints in the ash
 
@@ -8,23 +10,23 @@ Our first jump takes us past the oldest known footprints of early humans. Some 3
 
 [Smithsonian Human Origins](https://humanorigins.si.edu/evidence/behavior/footprints/laetoli-footprint-trails)
 
-## 10 million years ago · When the Mediterranean shrinks
+## 10 million years ago · Before the Grand Canyon
 
-In about four million years, less Atlantic water will flow into the Mediterranean. Water will evaporate faster than the Atlantic can replace it, leaving thick beds of salt as the sea shrinks.
+In about five million years, the Colorado River will begin carving a continuous canyon across northern Arizona. Some of the rock it cuts through will already be more than a billion years old.
 
-[Nature Reviews Earth & Environment](https://www.nature.com/articles/s43017-024-00533-1)
+[US National Park Service](https://www.nps.gov/grca/learn/nature/grca-geology.htm)
 
 ## 15 million years ago · A tooth as big as your hand
 
-Megalodon still hunts whales. Hold up your hand and you have a fair idea of the size of a single tooth.
+A giant shark called megalodon hunts whales. Hold up your hand and you have a fair idea of the size of one of its teeth.
 
 [Smithsonian Ocean](https://ocean.si.edu/ocean-life/sharks-rays/megalodon)
 
-## 20 million years ago · Beavers build a spiral staircase
+## 20 million years ago · Japan pulls away from Asia
 
-In what is now Nebraska, burrowing beavers dig corkscrew tunnels more than two metres into the ground. The tunnels fill with sediment and harden, preserving the shape of the space the beavers dug out.
+The land that will become Japan is pulling away from mainland Asia. Water is filling the widening gap between them, forming the Sea of Japan.
 
-[US National Park Service](https://irma.nps.gov/DataStore/FileSource/Get/661528?filename=agfo_gri_rpt_view.pdf)
+[Geological Society of Japan](https://www.jstage.jst.go.jp/article/geosoc/124/9/124_2018.0049/_pdf#page=1)
 
 ## 30 million years ago · The ice takes hold
 
@@ -32,17 +34,17 @@ East Antarctica already has a permanent ice sheet. It began growing about four m
 
 [British Antarctic Survey](https://www.bas.ac.uk/news/the-dawn-of-the-antarctic-ice-sheets/)
 
-## 35 million years ago · Before the ice sheet
+## 35 million years ago · Antarctica before the great freeze
 
-One more jump and we’ve arrived before Antarctica’s great freeze. In about a million years, ice will begin to build up in the east and stay there through the summers.
+East Antarctica is about a million years away from growing a permanent ice sheet. Snow will begin to survive one summer after another, building up into ice that stays year-round.
 
 [British Antarctic Survey](https://www.bas.ac.uk/news/the-dawn-of-the-antarctic-ice-sheets/)
 
-## 45 million years ago · Two skeletons in one
+## 45 million years ago · A bend in the Pacific
 
-An early horse lies buried in the mud of an ancient lake near modern Frankfurt. She died about three million years before this stop, carrying a foal. Both skeletons are preserved together.
+A chain of volcanoes is growing across the floor of the Pacific. On a modern seafloor map you can trace the chain back from Hawaii to the sharp bend it makes around this time.
 
-[PLOS ONE](https://pmc.ncbi.nlm.nih.gov/articles/PMC4622040/)
+[US Geological Survey](https://www.usgs.gov/observatories/hvo/evolution-hawaiian-volcanoes) · [Nature Communications](https://www.nature.com/articles/s41467-019-11314-6)
 
 ## 50 million years ago · Whales still walk on land
 
@@ -50,15 +52,15 @@ Some of the earliest whales still walk on four legs and wade into rivers to catc
 
 [Smithsonian Ocean](https://ocean.si.edu/ocean-life/marine-mammals/whales)
 
-## 60 million years ago · A snake as long as a bus
+## 60 million years ago · The stones of the Giant’s Causeway
 
-Six million years have passed since an asteroid impact wiped out all the dinosaurs except the birds. In the rainforests of what is now Colombia, a snake called Titanoboa grows to about 13 metres long.
+Lava flows across what is now Northern Ireland. As it cools, it shrinks and cracks into thousands of stone columns. Their flat tops form the stepping stones of the Giant’s Causeway.
 
-[Nature · Titanoboa](https://doi.org/10.1038/nature07671) · [Smithsonian · Extinction](https://naturalhistory.si.edu/education/teaching-resources/paleontology/extinction-over-time)
+[National Trust](https://www.nationaltrust.org.uk/visit/northern-ireland/giants-causeway/history-of-giants-causeway)
 
-## 65 million years ago · A million years after the asteroid
+## 65 million years ago · The dinosaurs that survived
 
-An asteroid struck what is now Mexico about a million years ago. Every dinosaur still walking the Earth is a bird.
+A million years ago, an asteroid struck what is now Mexico and wiped out every dinosaur group except birds. Every sparrow, penguin and hummingbird alive in the modern world descends from birds that survived.
 
 [Smithsonian · Extinction](https://naturalhistory.si.edu/education/teaching-resources/paleontology/extinction-over-time)
 
@@ -86,27 +88,27 @@ The white cliffs of Dover are taking shape on the floor of a sea. Microscopic al
 
 [National Trust · White Cliffs of Dover](https://www.nationaltrust.org.uk/visit/kent/the-white-cliffs-of-dover/history-of-the-white-cliffs-of-dover) · [Natural History Museum](https://www.nhm.ac.uk/discover/the-cretaceous-period.html)
 
-## 100 million years ago · A compass keeps its bearings
+## 100 million years ago · A compass that keeps pointing north
 
-A compass here would point north, just as yours does. Earth’s magnetic field sometimes flips, sending the needle the other way. This time it will keep the same polarity for nearly 40 million years in all.
+Sometimes Earth’s magnetic field flips and a compass needle points south. A compass at this stop would point north, partway through a stretch of nearly 40 million years between flips.
 
 [Nature Geoscience](https://www.nature.com/articles/ngeo1404) · [US Geological Survey](https://www.usgs.gov/faqs/it-true-earths-magnetic-field-occasionally-reverses-its-polarity)
 
-## 125 million years ago · A flowering plant underwater
+## 125 million years ago · What colour was a dinosaur?
 
-In freshwater lakes in what is now Spain, an early flowering plant called Montsechia grows entirely underwater. Its tiny fruits each hold a single seed. That seed inside a fruit is how scientists recognize what they’ve found.
+A small dinosaur in what is now China runs on two legs, its tail covered in fine feathers. Traces of pigment will survive in the fossil, letting scientists work out even the pattern of light and dark stripes on its tail.
 
-[PNAS · Montsechia](https://doi.org/10.1073/pnas.1509241112) · [Palaeontological Association](https://palass.org/sites/default/files/2025-06/annual_meeting_2016_abstracts_programme.pdf#page=36)
+[Natural History Museum](https://www.nhm.ac.uk/discover/dino-directory/sinosauropteryx.html)
 
-## 135 million years ago · Lava on both sides of the Atlantic
+## 135 million years ago · Africa and South America pull apart
 
-Lava is beginning to spill across land that will become southern Brazil and Namibia. As the continents pull apart, the South Atlantic will open between the lava fields. Geologists can match the rocks on its opposite shores.
+Africa and South America are beginning to pull apart along the future South Atlantic. Lava spreads across the land as it splits. Parts of the same lava field will end up in Brazil and Namibia, an ocean apart.
 
 [Earth-Science Reviews](https://www.sciencedirect.com/science/article/pii/S0012825221002178) · [University of São Paulo · Paraná-Etendeka](https://ppegeo.igc.usp.br/portal/wp-content/uploads/tainacan-items/7943/55986/12294-15752-1-SM.pdf)
 
-## 150 million years ago · The Seven Sisters are missing
+## 150 million years ago · Before the Seven Sisters
 
-Look for the little knot of stars we call the Pleiades and you won’t find it. The stars themselves have yet to form.
+The Seven Sisters, the little cluster of stars visible in the modern night sky, have yet to form. Tens of millions of years will pass before those stars begin to shine.
 
 [NASA Night Sky Network](https://nightsky.jpl.nasa.gov/media/documents/resources/DiscoveryMarchred.pdf) · [Astronomical Journal · Cluster ages](https://iopscience.iop.org/article/10.3847/1538-3881/ab2899)
 
@@ -116,11 +118,11 @@ In what is now China, a bush cricket rubs its wings together to call for a mate.
 
 [University of Bristol](https://www.bristol.ac.uk/news/2012/8210.html) · [PNAS · Fossil song](https://pmc.ncbi.nlm.nih.gov/articles/PMC3309752/)
 
-## 185 million years ago · Before the jewellery, driftwood
+## 185 million years ago · When the ocean runs short of oxygen
 
-In about two million years, driftwood will settle into mud off what is now Yorkshire. Buried there, the wood will slowly turn into jet, the glossy black stone that jewellers in Whitby carve and polish.
+In about two million years, warming seas will lose so much oxygen that animals across large stretches of the seabed will die. Layers of dark, buried mud still record how far the oxygen loss spread.
 
-[Whitby Museum](https://whitbymuseum.org.uk/collection/jet-and-jet-jewellery/)
+[Proceedings of the National Academy of Sciences](https://pmc.ncbi.nlm.nih.gov/articles/PMC11228476/)
 
 ## 190 million years ago · The hatchlings stay awhile
 
@@ -130,9 +132,9 @@ Dinosaurs lay clutches of round eggs at a nesting ground in what is now South Af
 
 ## 205 million years ago · Halifax has a Moroccan neighbour
 
-The ground beneath modern Halifax and Casablanca lies on the same supercontinent. On this reconstruction the two sites are only about 300 kilometres apart. The Atlantic will open between them.
+The ground beneath modern Halifax and Casablanca lies only about 300 kilometres apart on this map. In roughly 10 to 30 million years, new ocean floor will start growing between North America and Africa as the central Atlantic opens.
 
-[US Geological Survey · Pangaea](https://www.usgs.gov/faqs/what-was-pangea) · [PALEOMAP · Model and polygons](https://doi.org/10.5281/zenodo.7994000)
+[US Geological Survey · Pangaea](https://www.usgs.gov/faqs/what-was-pangea) · [PALEOMAP · Model and polygons](https://doi.org/10.5281/zenodo.7994000) · [Journal of Geophysical Research](https://doi.org/10.1029/2020JB020093?urlappend=%3Futm_source%3Dresearchgate.net%26utm_medium%3Darticle)
 
 Model check using PALEOMAP v19o_r1c: Halifax (44.65° N, 63.57° W), region 108, and Casablanca (33.57° N, 7.59° W), region 707. Their great-circle separation changes from about 4,884 km today to 312 km at this stop.
 
@@ -156,12 +158,168 @@ Some of the earliest dinosaurs we know live in what will become Argentina and Br
 
 ## 235 million years ago · When the rains come
 
-Much of Pangaea is dry. In about a million years, a series of wetter spells will interrupt that dry climate. Together they span roughly two million years, all within the gap between this screen and the last.
+Much of Pangaea is dry. In about a million years, a series of wetter spells will interrupt that dry climate. Together they span roughly two million years.
 
 [Earth and Planetary Science Letters](https://doi.org/10.1016/j.epsl.2023.118517)
 
-## 250 million years ago · A survivor with two tusks
+## 250 million years ago · After the greatest extinction
 
-Barely two million years have passed since the greatest mass extinction in Earth’s history. One survivor, Lystrosaurus, crops plants with a beak. Its tusks turn up in rocks as far apart on a modern map as Africa and Antarctica.
+Two million years ago, enormous volcanic eruptions in Siberia helped trigger the greatest mass extinction in Earth’s history. Most species in the oceans died out, including the last trilobites, whose fossils fill almost 270 million years of rock.
 
-[Science · End-Permian extinction](https://repository.si.edu/server/api/core/bitstreams/561cbc65-a228-40bc-9f9d-0c01854363d5/content) · [Smithsonian · Lystrosaurus](https://www.naturalhistory.si.edu/sites/default/files/media/file/evolve-or-perish-guidebook-3-12-20.pdf) · [University of Washington · Antarctic tusks](https://www.washington.edu/news/2020/08/27/faq-torpor-lystrosaurus/)
+[US Geological Survey](https://www.usgs.gov/publications/anatomy-and-lethality-siberian-traps-large-igneous-province) · [Arthropod Structure & Development](https://arago.elte.hu/sites/default/files/TrilobiteEye_ASD.pdf#page=1)
+
+## 255 million years ago · Before the great dying
+
+Trilobites still crawl across the seabed. In about three million years, volcanic activity in what is now Siberia will release enough greenhouse gas to help trigger a mass extinction. No trilobite will survive it.
+
+[US Geological Survey](https://www.usgs.gov/publications/anatomy-and-lethality-siberian-traps-large-igneous-province) · [British Geological Survey](https://www.bgs.ac.uk/discovering-geology/fossils-and-geological-time/trilobites/)
+
+## 265 million years ago · The Antarctic leaves that travelled with Scott
+
+Trees with tongue-shaped leaves grow across the joined lands of India and Antarctica. Fossil leaves collected on Captain Scott’s final Antarctic expedition will help geologists explain how the same trees grew on continents now so far apart.
+
+[Gondwana Research](https://www.sciencedirect.com/science/article/pii/S1342937X15000490) · [National Museum of Australia](https://www.nma.gov.au/explore-antarctica/fossilised-wood)
+
+## 275 million years ago · A desert in the walls of the Grand Canyon
+
+Wind is piling sand into dunes across what is now northern Arizona. Those dunes will harden into sandstone, leaving their sloping layers exposed high in the walls of the Grand Canyon.
+
+[US National Park Service](https://www.nps.gov/grca/learn/nature/fossils.htm)
+
+## 290 million years ago · A forest beneath a German city
+
+A volcano has buried a forest in ash beneath the site of modern Chemnitz, Germany. Minerals will turn the wood to stone, preserving whole trunks beneath the streets.
+
+[Museum für Naturkunde Chemnitz](https://museum.naturkundemuseum-chemnitz.de/en/geowissenschaften/articles/petrographische-sammlung.html) · [City of Chemnitz](https://www.chemnitz.de/en/culture/museums/petrified_forest)
+
+## 300 million years ago · The forests that will power steam engines
+
+In tropical swamps, dead plants pile up faster than they decay. Buried and compressed, their remains will become much of the coal people burn to power the Industrial Revolution.
+
+[Proceedings of the National Academy of Sciences](https://pmc.ncbi.nlm.nih.gov/articles/PMC5664543/)
+
+## 315 million years ago · A forest still standing in a cliff
+
+Floods bury trees where they stand in a rainforest in what is now Nova Scotia. On the modern coast at Joggins, fossil trunks still stand upright in the cliff face, rooted in the soil where they grew.
+
+[UNESCO](https://whc.unesco.org/en/list/1285)
+
+## 330 million years ago · Why there are sharks in a Kentucky cave
+
+Sharks swim over the site of modern Kentucky’s Mammoth Cave. Long after their remains are buried, water will carve passages through the limestone and expose shark fossils inside the cave.
+
+[US National Park Service](https://www.nps.gov/subjects/fossils/using-photogrammetry-and-3d-models-to-document-shark-fossils-at-mammoth-cave-national-park.htm)
+
+## 340 million years ago · A volcano beneath Edinburgh Castle
+
+A volcano is erupting on the site of modern Edinburgh. Magma hardens inside its vent and survives as the steep crag on which Edinburgh Castle will stand.
+
+[Edinburgh Geological Society](https://edinburghgeolsoc.org/downloads/lbgc-leaflet-around-castle-rock-revised-2026.pdf#page=2)
+
+## 355 million years ago · Claw marks that move a family tree
+
+A small animal leaves claw marks in the sand in what is now Australia. If the researchers who studied the tracks are right, reptiles were walking on land some 35 million years earlier than their bones had led us to believe.
+
+[Uppsala University](https://www.uu.se/en/press/press-releases/2025/2025-05-14-355-million-year-old-footprints-rewrite-the-history-of-backboned-land-animals)
+
+## 365 million years ago · The last armoured fish
+
+Some fish wear thick plates of bone over their heads and shoulders. In about six million years, the last of these armoured fish will disappear in an extinction at the end of the Devonian period.
+
+[Horniman Museum](https://www.horniman.ac.uk/story/exploring-extinction/) · [Terra Nova](https://onlinelibrary.wiley.com/doi/abs/10.1111/ter.12090)
+
+## 375 million years ago · A fish with wrists
+
+A fish in the shallows can prop itself up on fins that bend at the wrist. Its fossil, found in the Canadian Arctic, shows that some of the bones we use to do a push-up evolved while our distant relatives still had fins.
+
+[University of Chicago](https://news.uchicago.edu/explainer/missing-links-evolution-explained)
+
+## 385 million years ago · A forest mapped from its roots
+
+Trees spread their roots through the soil in what is now New York State. The roots leave such clear impressions that scientists can map where individual trees stood by walking across a quarry floor.
+
+[New York State Geological Association](https://www.nysga-online.org/wp-content/uploads/2025/08/NYSGA-2025-Field-Trip-Logistics-and-Overviews.pdf#page=6)
+
+## 395 million years ago · A year with about 400 days
+
+Earth spins faster than it does in the modern world, so more days fit into a year. Corals growing over the next few million years will keep count in their skeletons, leaving about 400 daily growth lines in a single year’s growth.
+
+[Proceedings of the National Academy of Sciences](https://pmc.ncbi.nlm.nih.gov/articles/PMC33753/) · [Cleveland Museum of Natural History](https://www.cmnh.org/exhibits/g4-4-404)
+
+## 410 million years ago · A hot spring preserves a world in miniature
+
+In about three million years, hot springs in what is now Scotland will flood patches of low-growing plants with mineral-rich water. The minerals will preserve the plants so precisely that scientists can see individual cells inside their stems.
+
+[Encyclopedia of Life Sciences](https://onlinelibrary.wiley.com/doi/10.1002/9780470015902.a0001624.pub3) · [International Union of Geological Sciences](https://iugs-geoheritage.org/geoheritage_sites/early-devonian-terrestrial-ecosystem-of-the-rhynie-cherts/)
+
+## 425 million years ago · How Scotland met England
+
+Two landmasses are coming together as the ocean between them closes. One carries much of modern Scotland and the other carries England. You can cross the seam between them in a single journey across Britain.
+
+[NatureScot](https://www.nature.scot/landforms-and-geology/scotlands-rocks-landforms-and-soils/rocks-and-minerals/how-scotlands-geological-foundations-came-together)
+
+## 430 million years ago · Fire before forests
+
+Long before the first forests, wildfires already sweep across patches of land. Bits of charcoal preserved in rocks in Wales and Poland show there was enough fuel to burn and enough oxygen in the air to keep a fire going.
+
+[US National Science Foundation](https://www.nsf.gov/news/discovery-pushes-back-earliest-record-wildfire-10-million) · [Science News](https://www.sciencenews.org/article/earth-oldest-wildfire-430-million-years-ago-fossil-charcoal)
+
+## 445 million years ago · Ice on the Sahara
+
+An ice sheet is moving across the land that will become the Sahara. In the modern Algerian desert you can still find the grooves it carved into the rock and trace which way the ice flowed.
+
+[International Union of Geological Sciences](https://iugs-geoheritage.org/geoheritage_sites/the-ordovician-glacial-pavements-of-the-tassili-najjer/)
+
+## 455 million years ago · Twice around the Milky Way
+
+The Sun takes about 230 million years to circle the centre of the Milky Way, carrying Earth along with it. From this stop to the modern world, there is time for roughly two trips around the galaxy.
+
+[NASA](https://science.nasa.gov/solar-system/solar-system-facts/)
+
+## 465 million years ago · Meteorites in a Swedish quarry
+
+An asteroid has broken apart between Mars and Jupiter, sending fragments down onto a seabed in what is now Sweden. Scientists will recover more than a hundred fossil meteorites from a single quarry where that seabed is cut into floor tiles.
+
+[Lund University](https://astrogeobiology.org/fossil-meteorites-page/)
+
+## 470 million years ago · The first green traces on land
+
+Some of the earliest evidence of plants on land is small enough to fit on a microscope slide. Tiny spores preserved in rocks in Argentina tell us plants were already growing on land long before there were trees.
+
+[New Phytologist](https://nph.onlinelibrary.wiley.com/doi/10.1111/j.1469-8137.2010.03596.x)
+
+## 480 million years ago · A feast in the open sea
+
+Plankton are flourishing in the oceans. They provide food for a growing variety of animals that strain tiny meals out of the water, helping to transform who eats whom in the open sea.
+
+[Harvard Museum of Natural History](https://www.hmnh.harvard.edu/ordovician-oceans-fossil-ancestors-deep)
+
+## 495 million years ago · An ocean between Scotland and England
+
+The ground beneath the Scottish Highlands belongs to the same continent as much of North America. To get from there to the land that will become England, you would have to cross an ocean.
+
+[Scottish Geology Trust](https://www.scottishgeologytrust.org/geology/scotlands-geology/geological-timescale/palaeozoic-era/cambrian/) · [NatureScot](https://www.nature.scot/landforms-and-geology/scotlands-rocks-landforms-and-soils/rocks-and-minerals/how-scotlands-geological-foundations-came-together)
+
+## 505 million years ago · A seabed in the Canadian Rockies
+
+A seabed from around this time will end up high in the Canadian Rockies. Its mud preserves even the soft bodies of animals that usually vanish after death, giving scientists a glimpse of all the life that shells and bones leave out.
+
+[Royal Ontario Museum](https://www.rom.on.ca/collections-research/rom-research/burgess-shale-projects)
+
+## 515 million years ago · Eyes made of crystal
+
+Some trilobites look out at the sea through tiny lenses made of calcite, the same mineral that makes up limestone. The lenses can survive as fossils, so scientists can study how these eyes focused light.
+
+[Arthropod Structure & Development](https://arago.elte.hu/sites/default/files/TrilobiteEye_ASD.pdf#page=1)
+
+## 525 million years ago · Before corals built reefs
+
+In shallow seas over what is now Siberia, sponges with cup-shaped skeletons grow close together. Their skeletons build some of the earliest animal reefs on Earth, creating shelter for other creatures.
+
+[Earth-Science Reviews](https://www.sciencedirect.com/science/article/pii/S0012825215000744)
+
+## 540 million years ago · Before the Cambrian explosion
+
+Animals are already moving across the sea floor, leaving tracks in the mud. The Cambrian explosion still lies ahead, when the fossil record will fill with early relatives of animals as different as shrimp and snails.
+
+[Natural History Museum](https://www.nhm.ac.uk/discover/news/2025/july/complex-animals-living-before-cambrian-explosion.html)
