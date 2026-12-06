@@ -46,3 +46,9 @@ write('journey-review.html', journey
   .replace(/(<noscript><p>[^<]+<\/p>)[\s\S]*?<\/noscript>/, (_, intro) => intro+fallback.join('')+'</noscript>')
   .replace(/<script>\/\* Before Here\.[\s\S]*?<\/script>/, () => '<script>'+read('narrator.js')+'</script>')
   .replace(/^const storiesByAge=.+;$/m, () => 'const storiesByAge='+json(stories)+';'));
+
+const portland = routes.find(route => route.ending?.kind === 'siletzia');
+write('your-ending.html', read('your-ending.html')
+  .replace(/^const portlandFinalRoute=.+;$/m, () => 'const portlandFinalRoute='+json(portland)+';')
+  .replace(
+  /<script>\/\* Before Here\.[\s\S]*?<\/script>/, () => '<script>'+read('narrator.js')+'</script>'));

@@ -5,11 +5,12 @@ Download an HTML file and open it in a browser. Each prototype includes its own 
 | Prototype | What to try |
 | --- | --- |
 | [Coordinate globe](coordinate-globe.html) | Enter coordinates, move through nine stops from today to 40 million years ago, and toggle the trail. Reston and Portland are provided as shortcuts. |
+| [Your final stop](your-ending.html) | Enter any latitude and longitude and choose a direction. The preview reconstructs the supported path locally and shows its closing caption. |
 | [Science story review](science-story-review.html) | Review all 53 dated captions, the 15 revised early stops, or the 26 new deep-time stops. The same text with sources is [readable directly on GitHub](../docs/science-stories.md). |
 | [Journey caption review](journey-review.html) | Follow the science and location captions together across eight journeys. Each dated story includes its sources. Choose **Last two stops** to review each finale beside the preceding caption. |
 | [Narrator source](narrator.js) | The deterministic selector takes a route and an optional catalogue of dated stories. It selects a closing caption from the [ending guide](../docs/journey-endings.md). |
 
-Edit the captions and source links in [the story catalogue](../docs/science-stories.md), then run `node prototypes/sync-stories.cjs` from the repository root to refresh both offline reviewers.
+Edit the captions and source links in [the story catalogue](../docs/science-stories.md), then run `node prototypes/sync-stories.cjs` from the repository root to refresh the offline reviewers. To replace the coordinate preview’s atlas, run `python prototypes/build-ending-atlas.py PATH_TO_MODEL_DIRECTORY` with NumPy, SciPy and the PALEOMAP v19o_r1c GPML and rotation files.
 
 ## Globe design studies
 

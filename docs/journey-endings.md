@@ -2,45 +2,51 @@
 
 The age and the pin stay on the ordinary globe. On the penultimate screen, the caption still belongs to that day. A small line below the date gives the age of the final stop. The last screen reads **Final stop** and gets a closing caption of its own.
 
+## What makes a finale personal?
+
+The narrator reads the whole series of positions for the entered coordinates. It can pick out an equator crossing, an excursion near a pole, a return towards home or a trail that stays within a narrow band of latitude. A quieter journey gets a measured comparison in plain language. The closing sentence explains what ended this particular route. Optional regional geology requires a dated source. A modern-only pin gets a sky observation calculated from its latitude and a clear statement of its coverage. A coordinate without a matching plate gets an explicit coverage message.
+
+The coordinate preview applies rotations to the entered point on its plate. Nearby pins on the same plate can share a highlight after rounding. Dates of crossings are bracketed by mapped positions, and polar approaches use the nearest sampled position. [Try your own coordinates](../prototypes/your-ending.html) · [PALEOMAP data](https://doi.org/10.5281/zenodo.7994000) · [American Meteorological Society on the equinox Sun](https://www.ametsoc.org/sites/ams/assets/ProjectAtmosphere_Module_Sunlight_and_Seasons_2026.pdf)
+
 ## Endings from the coordinate trials
 
 ### Munich · 540 million years ago
 
-**Home before the Cambrian**
+**On the other side of the equator**
 
-> On our oldest map, the ground beneath modern Munich lies about 33° south of the equator. Animals are already leaving trails on the seabed. The Cambrian explosion is still about a million years away.
+> The trail crosses the equator between 300 and 310 million years ago, leaving the site of modern Munich at 33° S on the final map. On this last map, the Cambrian explosion is still about a million years away.
 
-The shared 540-million-year finale uses the pin’s reconstructed latitude. The traces on the seabed describe Earth at that time. The same ending works for an inland pin. [Natural History Museum](https://www.nhm.ac.uk/discover/news/2025/july/complex-animals-living-before-cambrian-explosion.html)
+The reconstruction supplies the equator crossing and the pin’s final latitude. The Cambrian sentence dates the atlas horizon. [Natural History Museum](https://www.nhm.ac.uk/discover/news/2025/july/complex-animals-living-before-cambrian-explosion.html)
 
 ### Portland · 54 million years ago
 
 **Before the coast of Oregon**
 
-> Off the west coast of North America, underwater volcanoes are building a vast pile of lava. In a few million years it will become part of the continent. Some of that volcanic rock will form the Coast Range west of modern Portland.
+> The final map puts the site of modern Portland about 1,600 km from its modern position, at 50° N. Off western North America, underwater eruptions are building rock that will become part of the Oregon Coast Range.
 
 The previous screen retains the walking whales at 50 million years and announces the short jump to 54 million years. The finale describes a regional event in western Oregon. It makes no claim to date the bedrock under a particular address. [US Geological Survey](https://www.usgs.gov/publications/geologic-history-siletzia-a-large-igneous-province-oregon-and-washington-coast-range)
 
 ### Reykjavík · 15 million years ago
 
-**The last place we can put a pin**
+**Where the trail leaves home**
 
-> On this map we can still place the region around modern Reykjavík about 64° north of the equator. Earlier in its history, the plate maps give us too little to say where it was.
+> The final map puts the site of modern Reykjavík about 200 km from its modern position, at 64° N. This is the oldest position the plate model gives for your region.
 
 This route has a last regional position at 15 million years. The available fixture gives no more specific reason for the cutoff.
 
 ### Honolulu · modern world
 
-**One dot on the map**
+**The sky above your pin**
 
-> Here is your pin on the modern globe. The older plate maps give us too little to say where this spot used to be.
+> At solar noon on an equinox, the Sun appears about 69° above the horizon at your coordinates. This atlas gives your pin no earlier position.
 
 The tested rewind has one supported position. It opens directly on this card, without a countdown or a promise of a jump.
 
 ### Reston · possible future · 250 million years ahead
 
-**A quarter of a billion years from home**
+**A different latitude**
 
-> On the last map of this possible future, the ground beneath modern Reston lies about 26° north of the equator. Travel the same distance back in time from the modern world and you would go right past the first dinosaurs.
+> The site of modern Reston would lie at 26° N on the final map, about 13° south of its modern latitude. This projection reaches farther into the future than the first known dinosaurs lie in the past.
 
 The scenario ends 250 million years ahead. The dinosaur comparison supplies a familiar measure of that time span. [US Geological Survey](https://pubs.usgs.gov/gip/dinosaurs/when.html)
 
@@ -50,65 +56,65 @@ These examples exercise the remaining paths in the selector. The example latitud
 
 ### The atlas ends at a different age
 
-**The oldest map**
+**A different latitude**
 
-> Our oldest map places your spot about 30° north of the equator. This is as far back as this atlas goes.
+> Your spot lay at 30° N on the final map, about 11° south of its modern latitude. This is the oldest map in the atlas.
 
 Use for a published atlas horizon other than 540 million years.
 
 ### The plate region ends on this map
 
-**Where we lose the trail**
+**A different latitude**
 
-> This is the oldest map on which we can identify this piece of the plate. On earlier maps we can no longer pick it out, so we leave the pin here.
+> Your spot lay at 30° N on the final map, about 11° south of its modern latitude. On older maps, we can no longer identify this piece of the plate.
 
 Use when the reconstruction records the end of validity for the region that contains the pin.
 
 ### A plate movement is missing
 
-**One last fix**
+**A different latitude**
 
-> We can still place your region about 30° north of the equator. Farther back, the record of how its plate moved has a gap, and we lose our fix.
+> Your spot lay at 30° N on the final map, about 11° south of its modern latitude. Farther back, a gap in the record of how this plate moved ends the trail.
 
 Use when a required rotation is unavailable. The final screen uses the last supported position before the gap.
 
 ### Local geology sets a limit, with no specific event caption
 
-**Where the local trail ends**
+**A different latitude**
 
-> We can follow this region as far back as this map. Farther back, we would have to guess which piece of the ancient Earth to follow.
+> Your spot lay at 30° N on the final map, about 11° south of its modern latitude. Beyond this stop, the local geological record leaves the trail uncertain.
 
 Use when an editorial limit is documented but the route has no matching event caption.
 
 ### A shorter future scenario
 
-**The last globe in this future**
+**A different latitude**
 
-> On the last map of this possible future, your spot lies about 30° north of the equator. That would put it about 11 degrees closer to the equator than it is on the modern map.
+> Your spot would lie at 30° N on the final map, about 11° south of its modern latitude. This is the last map in this possible future.
 
-Use the scenario’s actual last date. The latitude comparison adapts when the pin moves closer to the equator, moves away, or stays at about the same distance.
+Use the scenario’s actual last date. The personal observation comes from the projected trail.
 
 ### The pin drops out before the future scenario ends
 
-**Where the projection ends**
+**A different latitude**
 
-> In this possible future, your spot has reached the last map that still follows its part of the plate. Beyond this point the projection gives us no position for the pin.
+> Your spot would lie at 30° N on the final map, about 11° south of its modern latitude. Beyond this map, the projection loses track of your region.
 
 The scenario may continue for other coordinates.
 
 ### A future journey with only a modern position
 
-**Home, for now**
+**The sky above your pin**
 
-> Here is your pin on the modern globe. The future maps give us no later position for this spot.
+> At solar noon on an equinox, the Sun appears about 49° above the horizon at your coordinates. This possible future gives your pin no later position.
 
 Use when the chosen direction has no supported position beyond the modern globe.
 
 ### The reason for the cutoff is unknown
 
-**The last map on this trail**
+**A different latitude**
 
-> The final map in this journey places your spot about 30° north of the equator. This is where we leave the pin.
+> Your spot lay at 30° N on the final map, about 11° south of its modern latitude. This is the last map available for this trail.
 
 Use when the route has a valid last position and its endpoint metadata is missing.
 
@@ -120,7 +126,7 @@ Choose one of these only when a source establishes the event, its age and its co
 
 **The day the sea gained an island**
 
-> Off the coast of Iceland, an eruption breaks the surface of the Atlantic. This is the first glimpse of Surtsey, an island people will watch take shape over the next four years.
+> The entire journey back from the modern world spans about 63 years. Off Iceland, an eruption has just broken the surface of the Atlantic. This is the first glimpse of Surtsey.
 
 A historical island emergence can precede the first ordinary five-million-year stop. Display the calendar date on the globe. This is a sourced writing example. The eight saved routes do not include a Surtsey reconstruction. [UNESCO](https://whc.unesco.org/en/list/1267/)
 
@@ -128,7 +134,7 @@ A historical island emergence can precede the first ordinary five-million-year s
 
 **Where this ocean floor begins**
 
-> Two plates are pulling apart along a ridge on the ocean floor. Magma rising between them cools into solid rock. This is the patch of seafloor that your pin will follow all the way to the modern world.
+> Your spot lay at 30° N on the final map, about 11° south of its modern latitude. Here two plates are pulling apart, and rising magma is cooling into the very patch of ocean floor we have been following.
 
 Use only with a dated local ocean-crust age and evidence of spreading. A pin that simply happens to be offshore uses the ordinary model ending. [US Geological Survey](https://pubs.usgs.gov/gip/dynamic/developing.html)
 
@@ -136,7 +142,7 @@ Use only with a dated local ocean-crust age and evidence of spreading. A pin tha
 
 **When the island breaks the surface**
 
-> An underwater volcano has grown tall enough to break the surface. For the first time, there is an island where there used to be open water.
+> Your spot lay at 30° N on the final map, about 11° south of its modern latitude. At this stop an underwater volcano breaks the surface. The island has just begun to form.
 
 An eruption under water and the emergence of an island can have different dates. Use the date of emergence. [UNESCO’s documented example](https://whc.unesco.org/en/list/1267/)
 
@@ -144,7 +150,7 @@ An eruption under water and the emergence of an island can have different dates.
 
 **A new piece of the continent**
 
-> A block of crust carried here by a moving plate is joining the edge of a continent. We can follow it from this meeting place all the way to the modern map.
+> Your spot lay at 30° N on the final map, about 11° south of its modern latitude. At this stop, the block of crust we have been following joins the edge of a continent.
 
 This ends the local chapter at a documented collision. The arriving crust already existed. [US National Park Service](https://www.nps.gov/subjects/geology/plate-tectonics-accreted-terranes.htm)
 
