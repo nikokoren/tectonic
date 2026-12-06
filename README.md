@@ -1,0 +1,14 @@
+# Tectonic Time Machine: Explore Earth’s Past and Future
+
+A TRMNL recipe concept. Enter a location, start on present-day Earth, and follow it across a slowly changing globe. Each day normally advances the journey by five million years. A short caption describes something worth knowing about the Earth on that date.
+
+![Early e-ink design showing four ages for Munich](prototypes/previews/munich.png)
+
+## Start here
+
+- [Recipe brief and open design questions](docs/recipe-brief.md)
+- [25 science stories, with complete screen copy and sources](docs/science-stories.md)
+- [Worldwide coordinate tests, local endings, and model limits](docs/model-notes.md)
+- [Globe prototype, caption reviewers, and sample screens](prototypes/README.md)
+
+The early prototypes carry the working title *Before Here*. This repository currently contains the design and editorial prototypes. The public TRMNL recipe and hosting setup are still to be built.
