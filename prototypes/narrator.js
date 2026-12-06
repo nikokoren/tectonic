@@ -4,6 +4,8 @@
    age: nonnegative million years. map/modern: null or {env:'land'|'shelf'|'ocean',
    shore: kilometres to mapped shore, az: initial bearing in degrees}.
    reason: atlas | regional | model | only | scenario. Distances use a sphere.
+   A rewind can supply limit: 'region' | 'rotation' when the model identifies the cause.
+   For a sourced regional ending, see docs/journey-endings.md for the ending metadata.
    Optional storiesByAge maps rewind ages to {title,body,sources}. Local endings take precedence.
    No network, runtime dependencies or persistent per-install state. */
 const BeforeHere = (() => {
@@ -23,34 +25,111 @@ const BeforeHere = (() => {
     ]
   },
   "only": {
-    "title": "Here today",
+    "title": "One dot on the map",
     "lines": [
-      "Here is home. For these coordinates the model gives us just one position, the one we know today."
+      "Here is your pin on the modern globe. The older plate maps give us too little to say where this spot used to be."
+    ]
+  },
+  "onlyFuture": {
+    "title": "Home, for now",
+    "lines": [
+      "Here is your pin on the modern globe. The future maps give us no later position for this spot."
     ]
   },
   "endatlas": {
-    "title": "The far end of the atlas",
+    "title": "The oldest map",
     "lines": [
-      "Our last stop lies {age} million years before home. Here we reach the edge of this atlas.",
-      "At {age} million years, we come to the oldest page of this journey. Home lies {dist} kilometres away on a modern globe."
+      "Our oldest map places your spot {landing}. This is as far back as this atlas goes."
+    ]
+  },
+  "endCambrian": {
+    "title": "Home before the Cambrian",
+    "lines": [
+      "On our oldest map, {ground} lies {landing}. Animals are already leaving trails on the seabed. The Cambrian explosion is still about a million years away."
     ]
   },
   "endlocal": {
-    "title": "The last local stop",
+    "title": "Where the local trail ends",
     "lines": [
-      "Here the local journey ends. The model can carry the dot farther, but the history of this ground becomes harder to follow."
+      "We can follow this region as far back as this map. Farther back, we would have to guess which piece of the ancient Earth to follow."
     ]
   },
   "endmodel": {
-    "title": "As far as we can follow",
+    "title": "The last place we can put a pin",
     "lines": [
-      "This is the oldest position the model gives for this region. We can follow it from here all the way home."
+      "On this map we can still place {region} {landing}. Earlier in its history, the plate maps give us too little to say where it was."
+    ]
+  },
+  "endRegion": {
+    "title": "Where we lose the trail",
+    "lines": [
+      "This is the oldest map on which we can identify this piece of the plate. On earlier maps we can no longer pick it out, so we leave the pin here."
+    ]
+  },
+  "endRotation": {
+    "title": "One last fix",
+    "lines": [
+      "We can still place your region {landing}. Farther back, the record of how its plate moved has a gap, and we lose our fix."
     ]
   },
   "endfuture": {
-    "title": "One possible destination",
+    "title": "The last globe in this future",
     "lines": [
-      "Some {age} million years from now, this scenario places home at {lat}. Here its journey ends."
+      "On the last map of this possible future, {ground} lies {landing}. {latitudeChange}"
+    ]
+  },
+  "endFutureRegion": {
+    "title": "Where the projection ends",
+    "lines": [
+      "In this possible future, your spot has reached the last map that still follows its part of the plate. Beyond this point the projection gives us no position for the pin."
+    ]
+  },
+  "endUnspecified": {
+    "title": "The last map on this trail",
+    "lines": [
+      "The final map in this journey places your spot {landing}. This is where we leave the pin."
+    ]
+  },
+  "endSiletzia": {
+    "title": "Before the coast of Oregon",
+    "lines": [
+      "Off the west coast of North America, underwater volcanoes are building a vast pile of lava. In a few million years it will become part of the continent. Some of that volcanic rock will form the Coast Range west of modern Portland."
+    ]
+  },
+  "endSurtsey": {
+    "title": "The day the sea gained an island",
+    "lines": [
+      "Off the coast of Iceland, an eruption breaks the surface of the Atlantic. This is the first glimpse of Surtsey, an island people will watch take shape over the next four years."
+    ]
+  },
+  "endRidge": {
+    "title": "Where this ocean floor begins",
+    "lines": [
+      "Two plates are pulling apart along a ridge on the ocean floor. Magma rising between them cools into solid rock. This is the patch of seafloor that your pin will follow all the way to the modern world."
+    ]
+  },
+  "endIsland": {
+    "title": "When the island breaks the surface",
+    "lines": [
+      "An underwater volcano has grown tall enough to break the surface. For the first time, there is an island where there used to be open water."
+    ]
+  },
+  "endAccretion": {
+    "title": "A new piece of the continent",
+    "lines": [
+      "A block of crust carried here by a moving plate is joining the edge of a continent. We can follow it from this meeting place all the way to the modern map."
+    ]
+  },
+  "endFuture250": {
+    "title": "A quarter of a billion years from home",
+    "lines": [
+      "On the last map of this possible future, {ground} lies {landing}. Travel the same distance back in time from the modern world and you would go right past the first dinosaurs."
+    ]
+  },
+  "startShort": {
+    "title": "One jump from home",
+    "lines": [
+      "There is one jump on this trail. The next map takes us straight to the final stop."
     ]
   },
   "equator": {
@@ -449,10 +528,49 @@ const BeforeHere = (() => {
   const initials = s => s.toLowerCase().match(/[\p{L}]+/gu).slice(0,3).join(' ');
   const shape = s => s.toLowerCase().replace(/[\d,.]+/g,'#').replace(/\s+/g,' ').trim();
   const hash = s => Array.from(s).reduce((h,c)=>Math.imul(h^c.charCodeAt(0),16777619)>>>0,2166136261);
+  const localEndings = new Map([
+    ['siletzia', 'endSiletzia'], ['surtsey', 'endSurtsey'], ['ridge', 'endRidge'],
+    ['island', 'endIsland'], ['accretion', 'endAccretion']
+  ]);
+  const cambrianSources = [['Natural History Museum', 'https://www.nhm.ac.uk/discover/news/2025/july/complex-animals-living-before-cambrian-explosion.html']];
+  function ageLabel(age, future) {
+    if (!age) return 'Today';
+    const short = age < 1;
+    const value = short ? Math.round(age * 1e6) : age;
+    const units = short ? (value === 1 ? 'year' : 'years') : 'million years';
+    return value.toLocaleString('en-US') + ' ' + units + (future ? ' ahead' : ' ago');
+  }
+  function finalPassage(route, stop) {
+    if (route.steps.length === 1) return route.future ? 'onlyFuture' : 'only';
+    if (route.future) {
+      if (route.reason !== 'scenario') return ['regional','model'].includes(route.reason) ? 'endFutureRegion' : 'endUnspecified';
+      return stop.age === 250 ? 'endFuture250' : 'endfuture';
+    }
+    if (route.reason === 'atlas') return stop.age === 540 ? 'endCambrian' : 'endatlas';
+    if (route.reason === 'regional') {
+      const e = route.ending;
+      if (e?.age === stop.age && e.sources?.length && localEndings.has(e.kind)
+          && (e.kind !== 'siletzia' || stop.age === 54)
+          && (e.kind !== 'surtsey' || (stop.age < 0.001 && e.dateLabel === 'November 1963'))) {
+        return localEndings.get(e.kind);
+      }
+      return 'endlocal';
+    }
+    if (route.reason === 'model') {
+      if (route.limit === 'region') return 'endRegion';
+      if (route.limit === 'rotation') return 'endRotation';
+      return 'endmodel';
+    }
+    return 'endUnspecified';
+  }
   function selectJourney(route, storiesByAge = {}) {
     const result=[], used=new Map(), families=new Map(), openers=new Map(), wordings=new Map();
     const spoken=new Set();
     const points=route.steps, home={lat:route.home[0],lon:route.home[1]};
+    if (!points.length) return result;
+    const final = points.at(-1), ending = finalPassage(route, final);
+    const localEvent = route.reason === 'regional' && route.ending && localEndings.get(route.ending.kind) === ending;
+    const finalDate = (localEvent && route.ending.dateLabel) || ageLabel(final.age, route.future);
     let trail=0;
     for(const [i,p] of points.entries()) {
       const prev=points[Math.max(0,i-1)], prev2=points[Math.max(0,i-2)], m=p.map, old=prev.map;
@@ -466,7 +584,18 @@ const BeforeHere = (() => {
       const equator=i>0 && Math.sign(p.lat)!==Math.sign(prev.lat) && Math.min(Math.abs(p.lat),Math.abs(prev.lat))>=0.25;
       const pace=gap?leg/(gap*10):0;
       const inTrop=x=>Math.abs(x)<23.44;
-      const values={
+      const latitude = Math.round(Math.abs(p.lat));
+      const landing = latitude === 0 ? 'within a degree of the equator'
+        : 'about ' + latitude + '° ' + (p.lat > 0 ? 'north' : 'south') + ' of the equator';
+      const latitudeShift = Math.round(Math.abs(Math.abs(home.lat) - Math.abs(p.lat)));
+      let latitudeChange = 'It would lie at much the same distance from the equator as it does on the modern map.';
+      if (latitudeShift >= 2) {
+        const direction = Math.abs(p.lat) < Math.abs(home.lat) ? 'closer to' : 'farther from';
+        latitudeChange = 'That would put it about ' + latitudeShift + ' degrees ' + direction + ' the equator than it is on the modern map.';
+      }
+      const ground = route.place ? 'the ground beneath modern ' + route.place : 'your spot';
+      const region = route.place ? 'the region around modern ' + route.place : 'this region';
+      const values={ground,region,landing,latitudeChange,
         age:p.age,next:points[1]?.age,gap,lat:coord(p.lat,'N','S'),lon:coord(p.lon,'E','W'),homeLat:coord(home.lat,'N','S'),
         hem:p.lat>=0?'Northern':'Southern',toEq:p.lat>=0?'south':'north',pole:p.lat>=0?'North':'South',poleKm:nice((90-Math.abs(p.lat))*111.2),
         eqDist:nice(Math.abs(p.lat)*111.2),trop:inTrop(p.lat)?'inside the tropics':'outside the tropics',
@@ -481,9 +610,9 @@ const BeforeHere = (() => {
       };
       const candidates=[];
       function add(id,priority,eligible=true){if(eligible)candidates.push({id,priority});}
-      if(points.length===1) add('only',100);
+      if(i===points.length-1) add(ending,100);
+      else if(i===0 && points.length===2) add('startShort',100);
       else if(i===0) add(route.future?'startfuture':'start',100);
-      else if(i===points.length-1) add(({atlas:'endatlas',regional:'endlocal',model:'endmodel',scenario:'endfuture'})[route.reason]||'endmodel',100);
       else if(route.future){
         add('futureSun',54,Math.abs(p.lat)>5&&Math.abs(p.lat)<85);add('futureArc',49,d>1300);add('futureModern',59,p.modern&&p.modern.shore>120);
         add('futurePace',51,pace>=.15&&pace<25);add('futureLatitude',58,ns>450);
@@ -535,7 +664,7 @@ const BeforeHere = (() => {
         }
       }
       const last = i === points.length - 1;
-      const story = !route.future && i > 0 && (!last || route.reason === 'atlas')
+      const story = !route.future && i > 0 && !last
         ? storiesByAge[p.age] : undefined;
       if (story) {
         const key = 'science.' + p.age;
@@ -552,10 +681,14 @@ const BeforeHere = (() => {
       families.set(best.id,i);used.set(best.key,i);openers.set(best.op,i);wordings.set(best.skeleton,i);
       result.push({day:i+1,age:p.age,id:best.id,variant:best.key,title:best.title,body:best.body,flags,
         ...(story ? {sources:story.sources} : {}),
-        ...(last && route.reason === 'atlas' ? {endpoint:true} : {})});
+        ...(last ? {endpoint:true,dateLabel:finalDate} : {}),
+        ...(last && localEvent ? {sources:route.ending.sources} : {}),
+        ...(last && ending === 'endCambrian' ? {sources:storiesByAge[540]?.sources || cambrianSources} : {}),
+        ...(last && ending === 'endFuture250' ? {sources:[['US Geological Survey · Earliest dinosaurs','https://pubs.usgs.gov/gip/dinosaurs/when.html']]} : {}),
+        ...(i === points.length - 2 ? {nextFinal:finalDate} : {})});
     }
     return result;
   }
-  return {bank,selectJourney};
+  return {bank,selectJourney,ageLabel};
 })();
 if(typeof module!=='undefined' && module.exports)module.exports=BeforeHere;

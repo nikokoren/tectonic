@@ -1,7 +1,7 @@
 // Rebuild the embedded data and offline text in both standalone reviewers.
 const fs = require('node:fs');
 const path = require('node:path');
-const {selectJourney} = require('./narrator');
+const {selectJourney, ageLabel} = require('./narrator');
 const read = name => fs.readFileSync(path.join(__dirname, name), 'utf8');
 const write = (name, value) => fs.writeFileSync(path.join(__dirname, name), value);
 const escape = text => String(text).replaceAll('&', '&amp;').replaceAll('<', '&lt;')
@@ -36,8 +36,8 @@ const journey = read('journey-review.html');
 const routes = JSON.parse(journey.match(/^const routes=(.+);$/m)[1]);
 const fallback = routes.map(route => {
   const rows = selectJourney(route, stories).map(stop => {
-    const age = stop.age ? stop.age+' million years '+(route.future ? 'ahead' : 'ago') : 'Today';
-    const end = stop.endpoint ? ' · Final stop' : '';
+    const age = escape(stop.dateLabel || ageLabel(stop.age, route.future));
+    const end = stop.endpoint ? ' · Final stop' : stop.nextFinal ? ' · Final stop next · '+escape(stop.nextFinal) : '';
     return '<p><b>Day '+stop.day+' · '+age+end+' · '+escape(stop.title)+'</b><br>'+escape(stop.body)+'</p>';
   });
   return '<details><summary>'+escape(route.name)+'</summary>'+rows.join('')+'</details>';

@@ -6,8 +6,8 @@ Download an HTML file and open it in a browser. Each prototype includes its own 
 | --- | --- |
 | [Coordinate globe](coordinate-globe.html) | Enter coordinates, move through nine stops from today to 40 million years ago, and toggle the trail. Reston and Portland are provided as shortcuts. |
 | [Science story review](science-story-review.html) | Review all 53 dated captions, the 15 revised early stops, or the 26 new deep-time stops. The same text with sources is [readable directly on GitHub](../docs/science-stories.md). |
-| [Journey caption review](journey-review.html) | Follow the science and location captions together across eight journeys. Each dated story includes its sources. The reviewer opens on week three in Reston. |
-| [Narrator source](narrator.js) | The deterministic selector takes a route and an optional catalogue of dated stories. Local and future passages come from a bank of 163. |
+| [Journey caption review](journey-review.html) | Follow the science and location captions together across eight journeys. Each dated story includes its sources. Choose **Last two stops** to review each finale beside the preceding caption. |
+| [Narrator source](narrator.js) | The deterministic selector takes a route and an optional catalogue of dated stories. It selects a closing caption from the [ending guide](../docs/journey-endings.md). |
 
 Edit the captions and source links in [the story catalogue](../docs/science-stories.md), then run `node prototypes/sync-stories.cjs` from the repository root to refresh both offline reviewers.
 
