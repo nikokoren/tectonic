@@ -4,6 +4,7 @@
    age: nonnegative million years. map/modern: null or {env:'land'|'shelf'|'ocean',
    shore: kilometres to mapped shore, az: initial bearing in degrees}.
    reason: atlas | regional | model | only | scenario. Distances use a sphere.
+   canReverse is true when the opposite direction has a supported nonzero stop.
    A rewind can supply limit: 'region' | 'rotation' when the model identifies the cause.
    For a sourced regional ending, see docs/journey-endings.md for the ending metadata.
    Optional storiesByAge maps rewind ages to {title,body,sources}. Local endings take precedence.
@@ -25,105 +26,99 @@ const BeforeHere = (() => {
     ]
   },
   "only": {
-    "title": "One dot on the map",
+    "title": "Your story ends here",
     "lines": [
-      "{highlight} This atlas gives your pin no earlier position."
+      "The atlas can only place this spot on the modern map. {invitation}"
     ]
   },
   "onlyFuture": {
-    "title": "Home, for now",
+    "title": "Your story ends here",
     "lines": [
-      "{highlight} This possible future gives your pin no later position."
+      "The projection gives this spot a position only on the modern map. {invitation}"
     ]
   },
   "endatlas": {
-    "title": "The oldest map",
+    "title": "Your story ends here",
     "lines": [
-      "{highlight} This is the oldest map in the atlas."
-    ]
-  },
-  "endCambrian": {
-    "title": "Home before the Cambrian",
-    "lines": [
-      "{highlight} On this last map, the Cambrian explosion is still about a million years away."
+      "You’ve reached the oldest map in the atlas, {finalDate}. {invitation}"
     ]
   },
   "endlocal": {
-    "title": "Where the local trail ends",
+    "title": "Your story ends here",
     "lines": [
-      "{highlight} Beyond this stop, the local geological record leaves the trail uncertain."
+      "This is as far back as we can trace the ground at this spot. {invitation}"
     ]
   },
   "endmodel": {
-    "title": "The last place we can put a pin",
+    "title": "Your story ends here",
     "lines": [
-      "{highlight} This is the oldest position the plate model gives for your region."
+      "This is as far back as the plate maps can trace your location. {invitation}"
     ]
   },
   "endRegion": {
-    "title": "Where we lose the trail",
+    "title": "Your story ends here",
     "lines": [
-      "{highlight} On older maps, we can no longer identify this piece of the plate."
+      "On older maps, we lose track of the piece of crust beneath your pin. {invitation}"
     ]
   },
   "endRotation": {
-    "title": "One last fix",
+    "title": "Your story ends here",
     "lines": [
-      "{highlight} Farther back, a gap in the record of how this plate moved ends the trail."
+      "Beyond this point, there’s a gap in the record of how this plate moved. {invitation}"
     ]
   },
   "endfuture": {
-    "title": "The last globe in this future",
+    "title": "Your story ends here",
     "lines": [
-      "{highlight} This is the last map in this possible future."
+      "You’ve reached the last map in this possible future, {finalDate}. {invitation}"
     ]
   },
   "endFutureRegion": {
-    "title": "Where the projection ends",
+    "title": "Your story ends here",
     "lines": [
-      "{highlight} Beyond this map, the projection loses track of your region."
+      "The later maps in this possible future no longer show where your spot would be. {invitation}"
     ]
   },
   "endUnspecified": {
-    "title": "The last map on this trail",
+    "title": "Your story ends here",
     "lines": [
-      "{highlight} This is the last map available for this trail."
+      "This is the last map available for your location on this journey. {invitation}"
     ]
   },
   "endSiletzia": {
-    "title": "Before the coast of Oregon",
+    "title": "Your story ends here",
     "lines": [
-      "{highlight} Off western North America, underwater eruptions are building rock that will become part of the Oregon Coast Range."
+      "This trail ends with the underwater eruptions that built much of the Oregon Coast Range. {invitation}"
     ]
   },
   "endSurtsey": {
-    "title": "The day the sea gained an island",
+    "title": "Your story ends here",
     "lines": [
-      "{highlight} Off Iceland, an eruption has just broken the surface of the Atlantic. This is the first glimpse of Surtsey."
+      "This trail ends as Surtsey rises above the Atlantic for the first time. {invitation}"
     ]
   },
   "endRidge": {
-    "title": "Where this ocean floor begins",
+    "title": "Your story ends here",
     "lines": [
-      "{highlight} Here two plates are pulling apart, and rising magma is cooling into the very patch of ocean floor we have been following."
+      "This is where the ocean floor beneath your pin first formed, as two plates pulled apart. {invitation}"
     ]
   },
   "endIsland": {
-    "title": "When the island breaks the surface",
+    "title": "Your story ends here",
     "lines": [
-      "{highlight} At this stop an underwater volcano breaks the surface. The island has just begun to form."
+      "This is where the island at your pin first rose above the sea. {invitation}"
     ]
   },
   "endAccretion": {
-    "title": "A new piece of the continent",
+    "title": "Your story ends here",
     "lines": [
-      "{highlight} At this stop, the block of crust we have been following joins the edge of a continent."
+      "This trail begins when the ground beneath your pin joined the edge of the continent. {invitation}"
     ]
   },
-  "endFuture250": {
-    "title": "A quarter of a billion years from home",
+  "endPreview": {
+    "title": "Your story ends here",
     "lines": [
-      "{highlight} This projection reaches farther into the future than the first known dinosaurs lie in the past."
+      "You’ve reached the oldest map in this preview, {finalDate}. {invitation}"
     ]
   },
   "startShort": {
@@ -532,7 +527,6 @@ const BeforeHere = (() => {
     ['siletzia', 'endSiletzia'], ['surtsey', 'endSurtsey'], ['ridge', 'endRidge'],
     ['island', 'endIsland'], ['accretion', 'endAccretion']
   ]);
-  const cambrianSources = [['Natural History Museum', 'https://www.nhm.ac.uk/discover/news/2025/july/complex-animals-living-before-cambrian-explosion.html']];
   function ageLabel(age, future) {
     if (!age) return 'Today';
     const short = age < 1;
@@ -544,9 +538,10 @@ const BeforeHere = (() => {
     if (route.steps.length === 1) return route.future ? 'onlyFuture' : 'only';
     if (route.future) {
       if (route.reason !== 'scenario') return ['regional','model'].includes(route.reason) ? 'endFutureRegion' : 'endUnspecified';
-      return stop.age === 250 ? 'endFuture250' : 'endfuture';
+      return 'endfuture';
     }
-    if (route.reason === 'atlas') return stop.age === 540 ? 'endCambrian' : 'endatlas';
+    if (route.reason === 'atlas') return 'endatlas';
+    if (route.reason === 'preview') return 'endPreview';
     if (route.reason === 'regional') {
       const e = route.ending;
       if (e?.age === stop.age && e.sources?.length && localEndings.has(e.kind)
@@ -563,66 +558,6 @@ const BeforeHere = (() => {
     }
     return 'endUnspecified';
   }
-  // Every comparison is between sampled positions in the same reconstruction.
-  function trailHighlight(route) {
-    const points = route.steps, first = points[0], last = points.at(-1);
-    const pin = route.place ? 'the site of modern ' + route.place : 'your spot';
-    const subject = pin[0].toUpperCase() + pin.slice(1);
-    const where = lat => Math.abs(lat) < 0.5 ? 'near the equator' : 'at ' + coord(lat,'N','S');
-    const when = point => point.age ? ageLabel(point.age, route.future) : 'the modern day';
-    const verb = route.future ? 'would lie' : 'lay';
-    if (points.length === 1) {
-      const height = Math.round(90 - Math.abs(first.lat));
-      const sky = height === 90 ? 'almost straight overhead' : height === 0
-        ? 'along the horizon' : 'about ' + height + '° above the horizon';
-      return {title:'The sky above your pin',body:'At solar noon on an equinox, the Sun appears ' + sky + ' at your coordinates.'};
-    }
-    if (last.age > 0 && last.age < 0.0001) {
-      return {title:'Within living memory',body:'The entire journey back from the modern world spans about ' + Math.max(1,Math.round(last.age * 1e6)) + ' years.'};
-    }
-    const startSide = Math.sign(first.lat), endSide = Math.sign(last.lat);
-    const farSide = points.reduce((best,p) => p.lat * startSide < best.lat * startSide ? p : best);
-    const polar = points.reduce((best,p) => Math.abs(p.lat) > Math.abs(best.lat) ? p : best);
-    const farthest = points.reduce((best,p) => distance(first,p) > distance(first,best) ? p : best);
-    const away = distance(first,farthest), endDistance = distance(first,last);
-    if (Math.abs(first.lat) >= 3 && Math.abs(last.lat) >= 3 && startSide === endSide && farSide.lat * startSide < -5) {
-      return {title:'Across the equator and back',body:subject + ' ' + verb + ' ' + where(farSide.lat) + ' ' + when(farSide) + ', across the equator from both ends of this trail.'};
-    }
-    if (Math.abs(polar.lat) >= 70 && Math.abs(first.lat) <= 55) {
-      const degrees = Math.ceil(90 - Math.abs(polar.lat));
-      const pole = 'the ' + (polar.lat > 0 ? 'North' : 'South') + ' Pole';
-      const reach = degrees ? 'within ' + degrees + '° of ' + pole : 'at ' + pole;
-      return {title:'Within reach of the pole',body:subject + ' ' + verb + ' ' + reach + ' ' + when(polar) + ', a long way from its modern latitude of ' + coord(first.lat,'N','S') + '.'};
-    }
-    if (Math.abs(first.lat) >= 3 && Math.abs(last.lat) >= 3 && startSide !== endSide) {
-      // Bracket the last switch between clearly opposite sides, even with samples on the equator.
-      let sidePoint = first, crossing;
-      for (const p of points.slice(1)) {
-        if (Math.abs(p.lat) < 1) continue;
-        if (Math.sign(p.lat) !== Math.sign(sidePoint.lat)) crossing = [sidePoint,p];
-        sidePoint = p;
-      }
-      const [a,b] = crossing;
-      const window = a.age ? 'between ' + (a.age >= 1 && b.age >= 1 ? a.age : ageLabel(a.age, route.future)) + ' and ' + ageLabel(b.age, route.future)
-        : 'between the modern day and the map for ' + when(b);
-      return {title:'On the other side of the equator',body:'The trail ' + (route.future ? 'would cross' : 'crosses') + ' the equator ' + window + ', leaving ' + pin + ' ' + where(last.lat) + ' on the final map.'};
-    }
-    if (away >= 100 && endDistance < 0.45 * away) {
-      return {title:'A long way out and back',body:'The map for ' + when(farthest) + ' puts ' + pin + ' about ' + nice(away) + ' km from its modern position. On the final map it is ' + (endDistance < 10 ? 'within 10 km of home' : 'only about ' + nice(endDistance) + ' km away') + '.'};
-    }
-    const span = Math.max(...points.map(p=>p.lat)) - Math.min(...points.map(p=>p.lat));
-    if (points.length >= 3 && span < 5 && endDistance >= 500) {
-      return {title:'Around the globe at much the same latitude',body:'The two ends of this trail are about ' + nice(endDistance) + ' km apart, yet every mapped stop falls within ' + Math.max(1,Math.ceil(span)) + '° of latitude from north to south.'};
-    }
-    if (Math.abs(first.lat - last.lat) >= 5) {
-      return {title:'A different latitude',body:subject + ' ' + verb + ' ' + where(last.lat) + ' on the final map, about ' + Math.round(Math.abs(first.lat-last.lat)) + '° ' + (last.lat < first.lat ? 'south' : 'north') + ' of its modern latitude.'};
-    }
-    if (away < 100) {
-      const radius = Math.max(1,Math.ceil(away / 10)*10);
-      return {title:'Close to home',body:'Every position the plate model gives for this trail fits within ' + radius + ' km of your pin on the modern globe.'};
-    }
-    return {title:'Where the trail leaves home',body:'The final map puts ' + pin + ' about ' + nice(endDistance) + ' km from its modern position, ' + where(last.lat) + '.'};
-  }
   function selectJourney(route, storiesByAge = {}) {
     const result=[], used=new Map(), families=new Map(), openers=new Map(), wordings=new Map();
     const spoken=new Set();
@@ -631,7 +566,10 @@ const BeforeHere = (() => {
     const final = points.at(-1), ending = finalPassage(route, final);
     const localEvent = route.reason === 'regional' && route.ending && localEndings.get(route.ending.kind) === ending;
     const finalDate = (localEvent && route.ending.dateLabel) || ageLabel(final.age, route.future);
-    const highlight = trailHighlight(route);
+    const direction = route.future ? 'past' : 'future';
+    const invitation = route.canReverse === true
+      ? 'Open the recipe settings to travel into the ' + direction + ' or start again from a different location.'
+      : 'Choose a different location in the recipe settings to start a new journey.';
     let trail=0;
     for(const [i,p] of points.entries()) {
       const prev=points[Math.max(0,i-1)], prev2=points[Math.max(0,i-2)], m=p.map, old=prev.map;
@@ -645,7 +583,7 @@ const BeforeHere = (() => {
       const equator=i>0 && Math.sign(p.lat)!==Math.sign(prev.lat) && Math.min(Math.abs(p.lat),Math.abs(prev.lat))>=0.25;
       const pace=gap?leg/(gap*10):0;
       const inTrop=x=>Math.abs(x)<23.44;
-      const values={highlight:highlight.body,
+      const values={finalDate,invitation,
         age:p.age,next:points[1]?.age,gap,lat:coord(p.lat,'N','S'),lon:coord(p.lon,'E','W'),homeLat:coord(home.lat,'N','S'),
         hem:p.lat>=0?'Northern':'Southern',toEq:p.lat>=0?'south':'north',pole:p.lat>=0?'North':'South',poleKm:nice((90-Math.abs(p.lat))*111.2),
         eqDist:nice(Math.abs(p.lat)*111.2),trop:inTrop(p.lat)?'inside the tropics':'outside the tropics',
@@ -710,7 +648,7 @@ const BeforeHere = (() => {
           if(lastUsed!==undefined)score-=22+Math.max(0,26-(i-lastUsed))*2;
           if(lastOpening!==undefined)score-=Math.max(0,12-(i-lastOpening))*4;
           if(lastShape!==undefined)score-=Math.max(0,28-(i-lastShape))*3;
-          if(!best||score>best.score)best={score,id,key,op,skeleton,body,title:i===points.length-1 && !localEvent ? highlight.title : family.title};
+          if(!best||score>best.score)best={score,id,key,op,skeleton,body,title:family.title};
         }
       }
       const last = i === points.length - 1;
@@ -733,8 +671,6 @@ const BeforeHere = (() => {
         ...(story ? {sources:story.sources} : {}),
         ...(last ? {endpoint:true,dateLabel:finalDate} : {}),
         ...(last && localEvent ? {sources:route.ending.sources} : {}),
-        ...(last && ending === 'endCambrian' ? {sources:storiesByAge[540]?.sources || cambrianSources} : {}),
-        ...(last && ending === 'endFuture250' ? {sources:[['US Geological Survey · Earliest dinosaurs','https://pubs.usgs.gov/gip/dinosaurs/when.html']]} : {}),
         ...(i === points.length - 2 ? {nextFinal:finalDate} : {})});
     }
     return result;

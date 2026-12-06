@@ -52,3 +52,6 @@ write('your-ending.html', read('your-ending.html')
   .replace(/^const portlandFinalRoute=.+;$/m, () => 'const portlandFinalRoute='+json(portland)+';')
   .replace(
   /<script>\/\* Before Here\.[\s\S]*?<\/script>/, () => '<script>'+read('narrator.js')+'</script>'));
+
+write('coordinate-globe.html', read('coordinate-globe.html').replace(
+  /<script>\/\* Before Here\.[\s\S]*?<\/script>/, () => '<script>'+read('narrator.js')+'</script>'));
