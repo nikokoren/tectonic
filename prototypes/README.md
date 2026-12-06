@@ -6,7 +6,7 @@ Download an HTML file and open it in a browser. Each prototype includes its own 
 | --- | --- |
 | [Coordinate globe](coordinate-globe.html) | Enter coordinates, move through nine stops from today to 40 million years ago, and toggle the trail. Reston and Portland are provided as shortcuts. |
 | [Your final stop](your-ending.html) | Enter any latitude and longitude and choose a direction. The preview reconstructs the supported path locally and shows its closing caption. |
-| [Science story review](science-story-review.html) | Review all 53 dated captions, the 15 revised early stops, or the 26 new deep-time stops. The same text with sources is [readable directly on GitHub](../docs/science-stories.md). |
+| [Science story review](science-story-review.html) | Review 24 new captions and 15 rewrites, or browse all 77. Each story has its own vote and note, including alternatives at the same age. The same text with sources is [readable directly on GitHub](../docs/science-stories.md). |
 | [Journey caption review](journey-review.html) | Follow the science and location captions together across eight journeys. Each dated story includes its sources. Choose **Last two stops** to review each finale beside the preceding caption. |
 | [Narrator source](narrator.js) | The deterministic selector takes a route and an optional catalogue of dated stories. It selects a closing caption from the [ending guide](../docs/journey-endings.md). |
 

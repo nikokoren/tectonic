@@ -28,7 +28,7 @@ Keep the source in GitHub and serve a versioned, prebuilt atlas from Cloudflare 
 
 ## Open decisions
 
-1. Read the integrated journeys at device scale. The 53 dated captions include 26 past the original 250-million-year cutoff. The four longest sequences now reach 540 million years with at most two location captions between older science stories. Extending an itinerary beyond 540 requires both dated coverage and a checked reconstruction for the added stops.
+1. Read the integrated journeys at device scale. The review catalogue has 77 captions across 65 ages. Each story can carry a modern evidence site and plate ID separately from the region the event affected. A location-based selector is a later design decision. The four longest sequences now reach 540 million years with at most two location captions between older science stories. Extending an itinerary beyond 540 requires both dated coverage and a checked reconstruction for the added stops.
 2. Choose the age, place name, globe, trail, and caption layout at device scale. The initial concepts repeat latitude and age in several places.
 3. Select reference cities and verify more neighbour pairings, including locations close to plate boundaries.
 4. Review the [closing captions](journey-endings.md) on the device. Playback after the final screen remains open. Verify future map assets separately from future pin coordinates.
