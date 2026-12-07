@@ -1,0 +1,9 @@
+Tectonic Time Machine, atlas v1
+
+A. T. Kocsis and C. R. Scotese, PaleoMAP PaleoCoastlines data, Zenodo record 7994000 (v7.3), including the PALEOMAP v19o_r1c plate model. https://doi.org/10.5281/zenodo.7994000
+Kocsis and Scotese (2021), Mapping paleocoastlines and continental flooding during the Phanerozoic. Earth-Science Reviews. https://doi.org/10.1016/j.earscirev.2020.103463
+C. R. Scotese and N. M. Wright (2018), PALEOMAP Paleodigital Elevation Models (PaleoDEMS) for the Phanerozoic, v2. https://doi.org/10.5281/zenodo.5460860
+Both dataset records specify Creative Commons Attribution 4.0 International. https://creativecommons.org/licenses/by/4.0/
+
+Processing by Tectonic Time Machine: rasterized coastline and continental margin polygons, resampled elevation relative to model sea level, encoded present-day region lookup and rotation matrices, sampled reference positions, and selected land anchors. The grey margin band extends to the modeled -1400 m contour. The authors have not endorsed this adaptation.
+Story sources are listed per entry in stories.json. Future positions follow the model scenario. The two geography datasets packaged here contain modern and reconstructed past landscapes.
