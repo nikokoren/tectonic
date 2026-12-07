@@ -158,6 +158,17 @@ nav button{cursor:pointer}nav button[aria-pressed=true]{color:white;background:#
  .spread.has-detail{grid-template:"world" minmax(0,1fr) "copy" auto "detail" auto / 1fr}
  .spread.has-detail .detail{grid-template-columns:.72fr 1.4fr}
 }
+/* Landscape horizontal half: the globe fills the height, date and story share the width. */
+.screen:not(.screen--portrait) .view--half_horizontal .spread{
+ --strip-gap:8cqh;grid-template-columns:calc(100cqh - 2 * var(--edge)) minmax(0,1fr);column-gap:var(--strip-gap)
+}
+.screen:not(.screen--portrait) .view--half_horizontal .spread .copy{
+ display:grid;grid-template-columns:minmax(0,34fr) minmax(0,66fr);align-items:center;gap:0
+}
+.screen:not(.screen--portrait) .view--half_horizontal .spread .date{border:0;padding:0}
+.screen:not(.screen--portrait) .view--half_horizontal .spread .value-age{font-size:clamp(58px,24cqh,87px)}
+.screen:not(.screen--portrait) .view--half_horizontal .spread .story{border-left:1.4px solid;padding-inline:var(--strip-gap) 1cqh}
+.screen:not(.screen--portrait) .view--half_horizontal .spread .story p{font-size:clamp(21px,8cqh,30px)}
 .detail h3{margin:0 0 7px;font:500 clamp(25px,3.8cqmin,34px)/1.04 Spectral,Georgia,serif;letter-spacing:-.03em}
 .detail .detail-text{font-size:clamp(17px,2.65cqmin,21px);line-height:1.23}
 .compare-maps{display:grid;grid-template-columns:1fr 1fr;gap:12px}

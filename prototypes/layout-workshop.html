@@ -42,6 +42,7 @@ main{max-width:1680px;margin:auto;padding:21px clamp(12px,2.4vw,36px) 25px}.intr
 @media(max-width:850px){.workspace{grid-template-columns:minmax(0,1fr)}.tray{max-height:none}.art-area{height:clamp(350px,75vw,640px)}.tray .shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
 @media(max-width:520px){.brand small{display:none}.bar{gap:4px}.bar button{font-size:14px;padding:6px 8px}.intro{gap:4px}.tools{gap:5px;padding:8px}.tools select{font-size:14px}.art-area{padding:8px}.under{gap:5px}.under .dims{width:100%;margin:0}.workbench{padding:0}}
 #export-dialog{width:min(440px,92vw);max-width:92vw}#export-json{width:100%;height:100px;margin-top:12px;font:13px monospace}#export-message:empty{display:none}.download-link{border:1px solid #a6c778;background:var(--green);color:var(--ink);border-radius:5px;padding:7px 12px;text-decoration:none;font-weight:600}
+.piece[data-id=rule].vertical-rule .piece-content{border:0;border-left:1.4px solid black}
 [hidden]{display:none!important}
 </style><!--
 Framework arrangement CSS from https://trmnl.com/css/3.4.7/plugins.min.css
@@ -223,13 +224,15 @@ function checkpoint(){history.push(JSON.stringify(active));if(history.length>60)
 function historyButtons(){$('undo').disabled=!history.length||$('preview').checked;$('redo').disabled=!future.length||$('preview').checked}
 function reverse(back){const from=back?history:future,to=back?future:history;if(!from.length)return;to.push(JSON.stringify(active));book.profiles[key()]=active=JSON.parse(from.pop());if(!active.items[selected])selected=null;render();save()}
 function conf(x,y,w,h,size){return {x,y,w,h,size}}
-function baseline(w,h){
+function isLandscapeStrip(){return $('ori').value==='landscape'&&$('view').value==='half_horizontal'}
+function baseline(w,h,strip=isLandscapeStrip()){
  const full=$('view').value==='full',fullLandscape=full&&w>h;
  const compact=!full, tiny=Math.min(w,h)<290;
  const unit=clamp(Math.min(w,h)/460,.60,1.58);
  const margin=Math.max(5,Math.round(Math.min(w,h)*.022));
  const W=w-2*margin,H=h-2*margin,gap=Math.max(6,Math.round(margin*1.25));
  const font={map:16,period:tiny?17:15,age:tiny?56:full?78:60,units:tiny?19:18,rule:16,headline:full?32:26,caption:tiny?21:full?20:19};
+ if(strip)Object.assign(font,{period:22,age:99,units:25,headline:37,caption:36});
  const samples={period:Object.values(stories).map(s=>s.period),age:['300'],units:['million years ago'],
   headline:Object.values(stories).map(s=>s.title),caption:Object.values(stories).map(s=>compact?s.short:s.text)};
  // Measure in logical device pixels, independently of the zoom used by the editor.
@@ -258,7 +261,16 @@ function baseline(w,h){
   return {diameter:d,fits:copy.height<=H,items:{map:[(copyX-gap-d)/2,(H-d)/2,d,d],...shift(copy.items,copyX,Math.max(0,(H-copy.height)/2))}};
  }
  let chosen;
- if(fullLandscape){
+ if(strip){
+  const inset=Math.round(H*.035),columnGap=Math.round(H*.08);
+  const copyX=H+columnGap,dateWidth=Math.round((W-copyX-2*columnGap)*.34);
+  const separator=copyX+dateWidth+columnGap/2,storyX=separator+columnGap;
+  const date=rows(dateIds,dateWidth,innerGap),story=rows(storyIds,W-storyX-inset,storyGap);
+  const blockHeight=Math.max(date.height,story.height);
+  chosen={items:{map:[0,0,H,H],...shift(date.items,copyX,(H-date.height)/2),
+   rule:[separator,(H-blockHeight)/2,Math.ceil(w*.01),blockHeight],
+   ...shift(story.items,storyX,(H-story.height)/2)}};
+ }else if(fullLandscape){
   const mapWidth=Math.round((W-gap)*.6);chosen=side(Math.min(H,mapWidth),mapWidth+gap);
  }else{
   // Compare a full-width globe above the text with the largest circle that fits beside it.
@@ -285,7 +297,7 @@ function baseline(w,h){
  const items={};
  for(const [id,[x,y,width,height]] of Object.entries(chosen.items))
   items[id]=conf((margin+x)*100/w,(margin+y)*100/h,width*100/w,height*100/h,font[id]);
- return {arrangement:2,items,layers:{trail:true,location:true,continents:false},labels:{},text:'Your text here'};
+ return {arrangement:strip?3:2,items,layers:{trail:true,location:true,continents:false},labels:{},text:'Your text here'};
 }
 function buildFrame(){
  $('scaled').style.transform='none';
@@ -311,10 +323,20 @@ function fit(){
 function switchProfile(){
  buildFrame();
  active=book.profiles[key()]??=baseline(board.clientWidth,board.clientHeight);
- if(active.arrangement!==2){
-  const updated=baseline(board.clientWidth,board.clientHeight);
-  for(const id of Object.keys(active.items))if(updated.items[id])active.items[id]=updated.items[id];
-  active.arrangement=2;
+ const target=isLandscapeStrip()?3:2;
+ if(active.arrangement<target){
+  const width=board.clientWidth,height=board.clientHeight;
+  const previous=active.arrangement===2?baseline(width,height,false):null;
+  // A hand-arranged strip keeps its positions. Restore Atlas spread opts into the new default.
+  const customized=previous&&Object.entries(previous.items).some(([id,box])=>{
+   const saved=active.items[id];
+   return saved&&Object.keys(box).some(prop=>Math.abs(box[prop]-saved[prop])>.1);
+  });
+  if(!customized){
+   const updated=baseline(width,height);
+   for(const id of Object.keys(active.items))if(updated.items[id])active.items[id]=updated.items[id];
+  }
+  active.arrangement=target;
  }
  selected=null;drag=null;history=[];future=[];render();fit();save();
 }
@@ -404,6 +426,7 @@ function drawPieces(){
  board.replaceChildren();
  for(const [i,[id,v]] of Object.entries(active.items).entries()){
   const el=document.createElement('div');el.className='piece'+(id===selected?' on':'');el.dataset.id=id;el.tabIndex=$('preview').checked?-1:0;el.setAttribute('aria-label',names[id]);el.style.setProperty('--z',i+1);
+  if(id==='rule'&&isLandscapeStrip()&&v.h*board.clientHeight>v.w*board.clientWidth)el.classList.add('vertical-rule');
   applyBox(el,v,i);el.innerHTML='<div class="piece-content">'+content(id)+'</div><span class="handle" aria-hidden="true"></span>';
   el.addEventListener('focus',()=>{if(!$('preview').checked&&selected!==id)selectPart(id)});
   board.append(el);
@@ -486,7 +509,7 @@ function validate(raw){
  for(const [k,p] of Object.entries(raw.profiles)){
   const [device,ori,view,...rest]=k.split('/');
   if(rest.length||!options.includes(device)||!orientations.includes(ori)||!views.includes(view)||!p||!p.items||typeof p.items!=='object'||!p.layers)throw Error('Invalid screen layout.');
-  const clean={arrangement:p.arrangement===2?2:1,items:{},layers:{trail:!!p.layers.trail,location:p.layers.location??Object.hasOwn(p.items,'place'),continents:!!p.layers.continents},labels:{},text:String(p.text??'Your text here').slice(0,160)};
+  const clean={arrangement:[2,3].includes(p.arrangement)?p.arrangement:1,items:{},layers:{trail:!!p.layers.trail,location:p.layers.location??Object.hasOwn(p.items,'place'),continents:!!p.layers.continents},labels:{},text:String(p.text??'Your text here').slice(0,160)};
   for(const [id,v] of Object.entries(p.items)){
    if(id==='place')continue; // Earlier exports stored the caption as a separate piece.
    if(!Object.hasOwn(names,id)||!v||!['x','y','w','h','size'].every(n=>Number.isFinite(v[n]))||v.w<1||v.h<1||v.x<0||v.y<0||v.x+v.w>100.01||v.y+v.h>100.01||v.size<8||v.size>160)throw Error('Invalid piece geometry.');
