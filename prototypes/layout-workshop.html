@@ -225,9 +225,11 @@ function historyButtons(){$('undo').disabled=!history.length||$('preview').check
 function reverse(back){const from=back?history:future,to=back?future:history;if(!from.length)return;to.push(JSON.stringify(active));book.profiles[key()]=active=JSON.parse(from.pop());if(!active.items[selected])selected=null;render();save()}
 function conf(x,y,w,h,size){return {x,y,w,h,size}}
 function isLandscapeStrip(){return $('ori').value==='landscape'&&$('view').value==='half_horizontal'}
-function baseline(w,h,strip=isLandscapeStrip()){
+function layoutRevision(){return isLandscapeStrip()?4:2}
+function baseline(w,h,revision=layoutRevision()){
+ const strip=revision>=3;
  const full=$('view').value==='full',fullLandscape=full&&w>h;
- const compact=!full, tiny=Math.min(w,h)<290;
+ const compact=!full&&revision<4, tiny=Math.min(w,h)<290;
  const unit=clamp(Math.min(w,h)/460,.60,1.58);
  const margin=Math.max(5,Math.round(Math.min(w,h)*.022));
  const W=w-2*margin,H=h-2*margin,gap=Math.max(6,Math.round(margin*1.25));
@@ -297,7 +299,7 @@ function baseline(w,h,strip=isLandscapeStrip()){
  const items={};
  for(const [id,[x,y,width,height]] of Object.entries(chosen.items))
   items[id]=conf((margin+x)*100/w,(margin+y)*100/h,width*100/w,height*100/h,font[id]);
- return {arrangement:strip?3:2,items,layers:{trail:true,location:true,continents:false},labels:{},text:'Your text here'};
+ return {arrangement:revision,items,layers:{trail:true,location:true,continents:false},labels:{},text:'Your text here'};
 }
 function buildFrame(){
  $('scaled').style.transform='none';
@@ -323,10 +325,10 @@ function fit(){
 function switchProfile(){
  buildFrame();
  active=book.profiles[key()]??=baseline(board.clientWidth,board.clientHeight);
- const target=isLandscapeStrip()?3:2;
+ const target=layoutRevision();
  if(active.arrangement<target){
   const width=board.clientWidth,height=board.clientHeight;
-  const previous=active.arrangement===2?baseline(width,height,false):null;
+  const previous=active.arrangement>=2?baseline(width,height,active.arrangement):null;
   // A hand-arranged strip keeps its positions. Restore Atlas spread opts into the new default.
   const customized=previous&&Object.entries(previous.items).some(([id,box])=>{
    const saved=active.items[id];
@@ -409,7 +411,7 @@ function mapSvg(){
  return '<svg viewBox="0 0 404 404" role="img" aria-label="Reconstructed globe for Munich"><use href="#'+(small?'simple':'earth')+a+'"/>'+(active.layers.trail?'<use href="#track'+a+'"/>':'')+'<g data-label-layer>'+currentLabels()+'</g><use href="#'+(small?'bigpin':'pin')+a+'"/></svg>';
 }
 function content(id){
- const a=age(),s=stories[a],compact=$('view').value!=='full';
+ const a=age(),s=stories[a],compact=$('view').value!=='full'&&!isLandscapeStrip();
  switch(id){
  case 'map':return mapSvg();case 'age':return String(a);case 'units':return 'million years ago';case 'period':return esc(s.period);case 'headline':return esc(s.title);case 'caption':return esc(compact?s.short:s.text);case 'rule':return '';
  case 'longAge':return a+' million years ago';case 'recipe':return 'Tectonic Time Machine';case 'custom':return esc(active.text);
@@ -430,6 +432,10 @@ function drawPieces(){
   applyBox(el,v,i);el.innerHTML='<div class="piece-content">'+content(id)+'</div><span class="handle" aria-hidden="true"></span>';
   el.addEventListener('focus',()=>{if(!$('preview').checked&&selected!==id)selectPart(id)});
   board.append(el);
+  if(id==='caption'&&isLandscapeStrip()){
+   const caption=el.firstElementChild;
+   if(caption.scrollHeight>caption.clientHeight+1)caption.textContent=stories[age()].short;
+  }
  }
 }
 function selectPart(id){selected=id;for(const e of board.children)e.classList.toggle('on',e.dataset.id===id);inspector()}
@@ -509,7 +515,7 @@ function validate(raw){
  for(const [k,p] of Object.entries(raw.profiles)){
   const [device,ori,view,...rest]=k.split('/');
   if(rest.length||!options.includes(device)||!orientations.includes(ori)||!views.includes(view)||!p||!p.items||typeof p.items!=='object'||!p.layers)throw Error('Invalid screen layout.');
-  const clean={arrangement:[2,3].includes(p.arrangement)?p.arrangement:1,items:{},layers:{trail:!!p.layers.trail,location:p.layers.location??Object.hasOwn(p.items,'place'),continents:!!p.layers.continents},labels:{},text:String(p.text??'Your text here').slice(0,160)};
+  const clean={arrangement:[2,3,4].includes(p.arrangement)?p.arrangement:1,items:{},layers:{trail:!!p.layers.trail,location:p.layers.location??Object.hasOwn(p.items,'place'),continents:!!p.layers.continents},labels:{},text:String(p.text??'Your text here').slice(0,160)};
   for(const [id,v] of Object.entries(p.items)){
    if(id==='place')continue; // Earlier exports stored the caption as a separate piece.
    if(!Object.hasOwn(names,id)||!v||!['x','y','w','h','size'].every(n=>Number.isFinite(v[n]))||v.w<1||v.h<1||v.x<0||v.y<0||v.x+v.w>100.01||v.y+v.h>100.01||v.size<8||v.size>160)throw Error('Invalid piece geometry.');
