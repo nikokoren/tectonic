@@ -173,7 +173,46 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 Coastlines and plate rotations: Kocsis and Scotese, https://doi.org/10.5281/zenodo.7994000
 PaleoDEM relief: Scotese and Wright, https://www.earthbyte.org/paleodem-resource-scotese-and-wright-2018/
---></head><body>
+--><style>
+/* Title bar component and device tokens from TRMNL Framework 3.4.7. */
+:root{--modifier-text-scale:1;--text-ui-scale:1;--black:#000;--white:#fff;--gray-30:#555;--framework-semantic-text-primary-text-color:var(--text-black-color,var(--black));--framework-semantic-text-primary-text-image:var(--text-black-image,none);--framework-semantic-text-primary-text-clip:var(--text-black-clip,border-box);--framework-semantic-text-primary-text-under:var(--text-black-under,transparent);--framework-semantic-text-primary-text-solid:var(--stroke-black-color,var(--black));--framework-canvas-text-color:var(--framework-semantic-text-primary-text-color);--framework-canvas-text-solid:var(--framework-semantic-text-primary-text-solid);--framework-semantic-text-secondary-text-color:var(--text-gray-30-color,var(--gray-30));--framework-semantic-text-secondary-text-solid:var(--stroke-gray-30-color,var(--gray-30));--framework-semantic-stroke-contrast-stroke-color:var(--stroke-white-color,var(--white));--framework-text-primary:var(--framework-semantic-text-primary-text-color,var(--black));--framework-text-secondary:var(--framework-semantic-text-secondary-text-color,var(--gray-30));--framework-stroke-contrast:var(--framework-semantic-stroke-contrast-stroke-color,var(--white));--_tn0:var(--framework-slot-title-bar-bg-color,var(--bg-gray-70-color,transparent));--_tn1:var(--framework-slot-title-bar-bg-image,var(--bg-gray-70-image,none));--title-bar-height:calc(40px*var(--ui-scale));--title-bar-small-height:calc(32px*var(--ui-scale));--title-bar-font-size:calc(16px*var(--text-ui-scale));--title-bar-font-family:"NicoClean";--title-bar-font-smoothing:none;--title-bar-font-weight:400;--title-bar-line-height:1;--title-bar-padding-top:calc(5px*var(--ui-scale));--title-bar-text-stroke-width:calc(3.5px*var(--ui-scale));--title-bar-border-radius:calc(10px*var(--ui-scale));--title-bar-small-font-size:calc(16px*var(--text-ui-scale))}
+.trmnl .screen{--framework-canvas-text-color:var(--framework-semantic-text-primary-text-color);--framework-canvas-text-solid:var(--framework-semantic-text-primary-text-solid)}
+.trmnl .screen{--text-ui-scale:calc(var(--ui-scale)*var(--modifier-text-scale));--title-bar-height:calc(40px*var(--ui-scale)*var(--framework-layout-title-bar-height-factor, 1));--title-bar-small-height:calc(32px*var(--ui-scale)*var(--framework-layout-title-bar-height-factor, 1));--title-bar-padding-top:calc(5px*var(--ui-scale));--title-bar-text-stroke-width:calc(3.5px*var(--ui-scale));--title-bar-border-radius:calc(10px*var(--ui-scale)*var(--framework-layout-corner-factor, 1));--framework-semantic-text-primary-text-color:var(--text-black-color,inherit);--framework-semantic-text-primary-text-image:var(--text-black-image,none);--framework-semantic-text-primary-text-clip:var(--text-black-clip,border-box);--framework-semantic-text-primary-text-under:var(--text-black-under,transparent);--framework-semantic-text-primary-text-solid:var(--stroke-black-color,var(--black,inherit));--framework-semantic-text-secondary-text-color:var(--text-gray-30-color,inherit);--framework-semantic-text-secondary-text-solid:var(--stroke-gray-30-color,var(--gray-30,inherit));--framework-semantic-stroke-contrast-stroke-color:var(--stroke-white-color,var(--white,currentColor));--framework-stroke-contrast:var(--framework-semantic-stroke-contrast-stroke-color,var(--white));--framework-text-primary:var(--framework-semantic-text-primary-text-color,var(--black));--framework-text-secondary:var(--framework-semantic-text-secondary-text-color,var(--gray-30));--framework-slot-title-bar-bg-color:var(--bg-gray-70-color,transparent);--framework-slot-title-bar-bg-image:var(--bg-gray-70-image,none);--_tn0:var(--framework-slot-title-bar-bg-color,transparent);--_tn1:var(--framework-slot-title-bar-bg-image,none)}
+.trmnl .screen{--title-bar-font-size:calc(16px*var(--text-ui-scale));--title-bar-font-family:"TRMNL16";--title-bar-font-smoothing:none;--title-bar-font-weight:700;--title-bar-line-height:1;--title-bar-padding-top:calc(1px*var(--ui-scale));--title-bar-small-font-size:calc(16px*var(--text-ui-scale))}
+.trmnl .screen--4bit{--title-bar-padding-top:0px;--title-bar-text-stroke-width:calc(2px*var(--ui-scale));--title-bar-height:calc(40px*var(--ui-scale)*var(--framework-layout-title-bar-height-factor, 1));--title-bar-small-height:calc(32px*var(--ui-scale)*var(--framework-layout-title-bar-height-factor, 1));--title-bar-border-radius:calc(10px*var(--ui-scale)*var(--framework-layout-corner-factor, 1))}
+.trmnl .screen.screen--v2{--title-bar-font-family:"Inter Variable",Inter;--title-bar-font-smoothing:auto;--title-bar-font-weight:clamp(100,calc(700 + var(--framework-font-weight-shift, 0)),900);--title-bar-padding-top:0px;--title-bar-font-size:calc(16px*var(--text-ui-scale));--title-bar-line-height:calc(22px*var(--text-ui-scale));--title-bar-text-stroke-width:calc(2px*var(--ui-scale));--title-bar-small-font-size:calc(16px*var(--text-ui-scale))}
+.trmnl .screen{--dither-ratio:var(--dither-ratio-override,var(--pixel-ratio,1));--dither-bg-size:calc(16px/var(--dither-ratio));--text-black-image:none;--text-black-color:#000;--text-black-clip:border-box;--text-gray-30-color:#555;--bg-gray-70-image:none;--bg-gray-70-color:#ddd;--stroke-black-color:var(--black);--stroke-white-color:var(--white);--stroke-gray-30-color:var(--gray-30)}
+.trmnl .screen .mashup .view--half_horizontal .title_bar,.trmnl .screen .mashup .view--half_vertical .title_bar,.trmnl .screen .mashup .view--quadrant .title_bar{border-bottom-left-radius:calc(7px*var(--ui-scale, 1)*var(--framework-layout-corner-factor, 1));border-bottom-right-radius:calc(7px*var(--ui-scale, 1)*var(--framework-layout-corner-factor, 1))}
+.trmnl .view--full .layout:has(+.title_bar){height:calc(var(--screen-h) - var(--gap)*2 - var(--title-bar-height));margin-bottom:var(--gap)}
+.trmnl .view--full .title_bar{flex-shrink:0}
+.trmnl .view--quadrant .layout:has(+.title_bar){height:calc(var(--quadrant-h) - var(--title-bar-small-height))}
+.trmnl .view--half_vertical .layout:has(+.title_bar){height:calc(var(--half_vertical-h) - var(--title-bar-small-height))}
+.trmnl .view--half_horizontal .layout:has(+.title_bar){height:calc(var(--half_horizontal-h) - var(--title-bar-small-height))}
+.trmnl .title_bar{align-content:center;align-items:center;display:flex;gap:var(--gap);height:var(--title-bar-height);padding:0 calc(var(--gap)*var(--framework-layout-title-bar-padding-factor, 1));position:relative;--framework-semantic-text-primary-text-color:var(--framework-canvas-text-color,inherit);--framework-semantic-text-primary-text-solid:var(--framework-canvas-text-solid,inherit);border-radius:var(--title-bar-border-radius);color:var(--framework-slot-title-bar-text-solid,var(--framework-semantic-text-primary-text-solid,var(--framework-semantic-text-primary-text-color,var(--framework-text-primary))));image-rendering:pixelated;image-rendering:-moz-crisp-edges;image-rendering:crisp-edges;z-index:10}
+.trmnl .title_bar .title{-webkit-background-clip:var(--framework-slot-title-bar-text-clip,var(--framework-semantic-text-primary-text-clip,border-box));background-clip:var(--framework-slot-title-bar-text-clip,var(--framework-semantic-text-primary-text-clip,border-box));background-color:var(--framework-slot-title-bar-text-under,var(--framework-semantic-text-primary-text-under,transparent));background-image:var(--framework-slot-title-bar-text-image,var(--framework-semantic-text-primary-text-image,none));color:var(--framework-slot-title-bar-text-color,var(--framework-semantic-text-primary-text-color,var(--framework-text-primary)));flex:0 1 auto;letter-spacing:var(--framework-text-title-bar-tracking,normal);text-transform:var(--framework-text-title-bar-transform,none);--_tnf:var(--title-bar-text-stroke-width);--_tng:calc(var(--title-bar-text-stroke-width)*0.5);--_tnh:var(--framework-slot-title-bar-stroke-color,var(--framework-stroke-contrast,var(--framework-semantic-stroke-contrast-stroke-color)))}
+.trmnl .title_bar .instance,.trmnl .title_bar .title{font-family:var(--title-bar-font-family);-webkit-font-smoothing:var(--title-bar-font-smoothing);filter:var(--_tni, ) var(--_tnj, );font-size:var(--title-bar-font-size);font-weight:var(--title-bar-font-weight);line-height:var(--title-bar-line-height);margin:calc(var(--title-bar-text-stroke-width)*-1);min-height:var(--title-bar-line-height);min-width:0;overflow:visible;overflow:hidden;padding:calc(var(--title-bar-padding-top) + var(--title-bar-text-stroke-width)) var(--title-bar-text-stroke-width) var(--title-bar-text-stroke-width);text-overflow:ellipsis;text-shadow:calc(var(--_tng)*.50814) calc(var(--_tng)*.21049) 0 var(--_tnh),calc(var(--_tng)*.21049) calc(var(--_tng)*.50814) 0 var(--_tnh),calc(var(--_tng)*-.21048) calc(var(--_tng)*.50814) 0 var(--_tnh),calc(var(--_tng)*-.50814) calc(var(--_tng)*.21049) 0 var(--_tnh),calc(var(--_tng)*-.50814) calc(var(--_tng)*-.21048) 0 var(--_tnh),calc(var(--_tng)*-.21048) calc(var(--_tng)*-.50814) 0 var(--_tnh),calc(var(--_tng)*.21049) calc(var(--_tng)*-.50814) 0 var(--_tnh),calc(var(--_tng)*.50814) calc(var(--_tng)*-.21048) 0 var(--_tnh),calc(var(--_tng)*1) calc(var(--_tng)*0) 0 var(--_tnh),calc(var(--_tng)*.7071) calc(var(--_tng)*.7071) 0 var(--_tnh),calc(var(--_tng)*0) calc(var(--_tng)*1) 0 var(--_tnh),calc(var(--_tng)*-.7071) calc(var(--_tng)*.7071) 0 var(--_tnh),calc(var(--_tng)*-1) calc(var(--_tng)*0) 0 var(--_tnh),calc(var(--_tng)*-.7071) calc(var(--_tng)*-.7071) 0 var(--_tnh),calc(var(--_tng)*0) calc(var(--_tng)*-1) 0 var(--_tnh),calc(var(--_tng)*.7071) calc(var(--_tng)*-.7071) 0 var(--_tnh);white-space:nowrap}
+.trmnl .title_bar .instance{-webkit-background-clip:var(--framework-slot-title-bar-instance-text-clip,var(--framework-slot-title-bar-text-clip,var(--framework-semantic-text-primary-text-clip,border-box)));background-clip:var(--framework-slot-title-bar-instance-text-clip,var(--framework-slot-title-bar-text-clip,var(--framework-semantic-text-primary-text-clip,border-box)));background-color:var(--framework-slot-title-bar-instance-text-under,var(--framework-slot-title-bar-text-under,var(--framework-semantic-text-primary-text-under,transparent)));background-image:var(--framework-slot-title-bar-instance-text-image,var(--framework-slot-title-bar-text-image,var(--framework-semantic-text-primary-text-image,none)));color:var(--framework-slot-title-bar-instance-text-solid,var(--framework-slot-title-bar-text-solid,var(--framework-semantic-text-primary-text-solid,var(--framework-semantic-text-primary-text-color,var(--framework-text-primary)))));flex:1 1 0;letter-spacing:var(--framework-text-title-bar-instance-tracking,normal);text-align:right;text-transform:var(--framework-text-title-bar-instance-transform,none);--_tnf:var(--title-bar-text-stroke-width);--_tng:calc(var(--title-bar-text-stroke-width)*0.5);--_tnh:var(--framework-slot-title-bar-instance-stroke-color,var(--framework-slot-title-bar-stroke-color,var(--framework-stroke-contrast,var(--framework-semantic-stroke-contrast-stroke-color))));clip-path:inset(0 0 0 clamp(0px,(var(--title-bar-text-stroke-width) * 2 + 1em - 100%) * 1000,100%))}
+.trmnl .view--half_horizontal .title_bar,.trmnl .view--half_vertical .title_bar,.trmnl .view--quadrant .title_bar{border-radius:0;height:var(--title-bar-small-height)}
+.trmnl .title_bar{background-color:var(--_tn0,transparent);background-image:var(--_tn1,none);background-repeat:repeat;background-size:var(--dither-bg-size,auto)}
+.trmnl .screen--2bit .title_bar{background-image:var(--framework-slot-title-bar-bg-image,none);background-repeat:repeat;background-size:var(--dither-bg-size,auto)}
+.trmnl .screen--2bit .title_bar,.trmnl .screen--4bit .title_bar{background-color:var(--framework-slot-title-bar-bg-color,transparent)}
+.trmnl .screen--4bit .title_bar{background-image:none}
+.trmnl .screen--2bit .title_bar,.trmnl .screen--4bit .title_bar{border-radius:var(--title-bar-border-radius)}
+.trmnl .screen--2bit .title_bar .instance,.trmnl .screen--2bit .title_bar .title,.trmnl .screen--4bit .title_bar .instance,.trmnl .screen--4bit .title_bar .title{font-size:var(--title-bar-font-size);font-variation-settings:"wght" var(--title-bar-font-weight);font-weight:var(--title-bar-font-weight)}
+.trmnl .screen--2bit .title_bar .instance,.trmnl .screen--4bit .title_bar .instance{color:var(--framework-slot-title-bar-instance-text-solid,var(--framework-slot-title-bar-text-solid,var(--framework-semantic-text-secondary-text-solid,var(--framework-semantic-text-secondary-text-color,var(--framework-text-secondary)))))}
+.trmnl .screen--2bit .title_bar:before,.trmnl .screen--4bit .title_bar:before,.trmnl .screen--2bit .view--full .title_bar:before,.trmnl .screen--4bit .view--full .title_bar:before{display:none}
+.trmnl .screen--2bit .view--half_horizontal .title_bar,.trmnl .screen--2bit .view--half_vertical .title_bar,.trmnl .screen--2bit .view--quadrant .title_bar{border-radius:0 0 var(--title-bar-border-radius) var(--title-bar-border-radius)}
+.trmnl .screen--4bit .view--half_horizontal .title_bar,.trmnl .screen--4bit .view--half_vertical .title_bar,.trmnl .screen--4bit .view--quadrant .title_bar{background-image:none;border-radius:0 0 var(--title-bar-border-radius) var(--title-bar-border-radius)}
+.trmnl .screen--2bit .view--half_horizontal .title_bar .instance,.trmnl .screen--2bit .view--half_horizontal .title_bar .title,.trmnl .screen--2bit .view--half_vertical .title_bar .instance,.trmnl .screen--2bit .view--half_vertical .title_bar .title,.trmnl .screen--2bit .view--quadrant .title_bar .instance,.trmnl .screen--2bit .view--quadrant .title_bar .title,.trmnl .screen--4bit .view--half_horizontal .title_bar .instance,.trmnl .screen--4bit .view--half_horizontal .title_bar .title,.trmnl .screen--4bit .view--half_vertical .title_bar .instance,.trmnl .screen--4bit .view--half_vertical .title_bar .title,.trmnl .screen--4bit .view--quadrant .title_bar .instance,.trmnl .screen--4bit .view--quadrant .title_bar .title{font-size:var(--title-bar-small-font-size)}
+.trmnl .screen--2bit .mashup .view--half_horizontal .title_bar,.trmnl .screen--2bit .mashup .view--half_vertical .title_bar,.trmnl .screen--2bit .mashup .view--quadrant .title_bar,.trmnl .screen--4bit .mashup .view--half_horizontal .title_bar,.trmnl .screen--4bit .mashup .view--half_vertical .title_bar,.trmnl .screen--4bit .mashup .view--quadrant .title_bar,.trmnl .screen--color-full .mashup .view--half_horizontal .title_bar,.trmnl .screen--color-full .mashup .view--half_vertical .title_bar,.trmnl .screen--color-full .mashup .view--quadrant .title_bar{z-index:-1}
+@font-face{font-family:TRMNL16;font-weight:bold;src:url("https://trmnl.com/fonts/TRMNL16-Bold.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Inter Variable";font-weight:100 900;src:local("Inter Variable"),url("https://trmnl.com/fonts/Inter.ttf") format("truetype");font-display:swap}
+.trmnl .view>.title_bar{flex-shrink:0}
+.trmnl .view>.layout:has(+.title_bar){flex:1 1 0;min-height:0}
+.trmnl .title_bar .title,.trmnl .title_bar .instance{min-width:0;overflow:hidden;text-overflow:ellipsis}
+.trmnl .title_bar .instance{min-width:min(35%,6ch)}
+
+</style></head><body>
 <header class="bar"><div class="brand"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="currentColor"/><path d="M3 19l9-8 7 3 8-7M6 22l7-7 7 3 7-6" fill="none" stroke="currentColor" stroke-width="2"/></svg>Tectonic <small>Time Machine</small></div><div class="actions"><button id="load">Import</button><button class="primary" id="export">Export layout</button><input id="file" type="file" accept=".json,application/json" hidden></div></header>
 <main><div class="intro"><h1>Layout workshop</h1><p>Arrange the next screen for Munich.</p></div><div class="workspace"><section class="editor" aria-label="Screen editor"><div class="tools">
 <label>Device<select id="device"><option value="v2">TRMNL X</option><option value="og">TRMNL OG</option></select></label>
@@ -182,7 +221,7 @@ PaleoDEM relief: Scotese and Wright, https://www.earthbyte.org/paleodem-resource
 <label>Stop<select id="age"><option value="300">300 million years ago</option><option value="20">20 million years ago</option></select></label>
 <div class="right"><button id="undo" title="Undo (Ctrl or Cmd Z)">Undo</button><button id="redo" title="Redo (Ctrl or Cmd Shift Z)">Redo</button></div></div>
 <div class="art-area" id="stage"><div class="aperture" id="window"><div class="scale trmnl" id="scaled"></div></div></div>
-<div class="under"><label><input id="preview" type="checkbox">Clean preview</label><label><input type="checkbox" id="snap" checked>Snap to grid</label><span class="dims" id="dims"></span></div>
+<div class="under"><label><input id="preview" type="checkbox">Clean preview</label><label><input type="checkbox" id="snap" checked>Snap to grid</label><label><input id="title-bar" type="checkbox">Show title bar</label><span class="dims" id="dims"></span></div>
 <div class="inspector" id="inspector"></div></section>
 <aside class="tray"><div class="tray-head"><h2>Parts tray</h2><p>Click to add or remove. Drag onto the screen to place.</p></div>
 <details open><summary>Map layers</summary><div class="layers"><label class="switch"><input type="checkbox" id="location" checked>Location name</label><label class="switch"><input type="checkbox" id="continents">Continent names</label><label class="switch"><input type="checkbox" id="trail">Travel path</label></div></details><div id="parts"></div>
@@ -214,6 +253,7 @@ let history=[],future=[];
 const clamp=(v,a,b)=>Math.max(a,Math.min(v,b));
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const key=()=>[$('device').value,$('ori').value,$('view').value].join('/');
+const previewLocation='Munich';
 const age=()=>Number($('age').value);
 const say=text=>{$('status').textContent=text};
 function save(){
@@ -299,7 +339,7 @@ function baseline(w,h,revision=layoutRevision()){
  const items={};
  for(const [id,[x,y,width,height]] of Object.entries(chosen.items))
   items[id]=conf((margin+x)*100/w,(margin+y)*100/h,width*100/w,height*100/h,font[id]);
- return {arrangement:revision,items,layers:{trail:true,location:true,continents:false},labels:{},text:'Your text here'};
+ return {arrangement:revision,titleBar:!!book.titleBar,items,layers:{trail:true,location:true,continents:false},labels:{},text:'Your text here'};
 }
 function buildFrame(){
  $('scaled').style.transform='none';
@@ -315,15 +355,26 @@ function buildFrame(){
 function fit(){
  if(!board)return;
  const host=$('scaled');host.style.transform='none';
- const b=board.getBoundingClientRect(),hr=host.getBoundingClientRect(),area=$('stage');
+ const b=board.parentElement.getBoundingClientRect(),hr=host.getBoundingClientRect(),area=$('stage');
  const gutter=window.innerWidth<520?16:40;
  const scale=Math.min((area.clientWidth-gutter)/b.width,(area.clientHeight-gutter)/b.height);
  $('window').style.width=b.width*scale+'px';$('window').style.height=b.height*scale+'px';
  host.style.transform='scale('+scale+') translate('+(hr.left-b.left)+'px,'+(hr.top-b.top)+'px)';
- $('dims').textContent=board.clientWidth+' × '+board.clientHeight+' layout pixels';
+ $('dims').textContent=board.parentElement.clientWidth+' × '+board.parentElement.clientHeight+' layout pixels';
+}
+function showTitleBar(visible){
+ const view=board.parentElement;
+ view.querySelector('.title_bar')?.remove();
+ if(!visible)return;
+ const bar=document.createElement('div');bar.className='title_bar';
+ bar.innerHTML='<span class="title">Tectonic Time Machine</span><span class="instance"></span>';
+ bar.lastElementChild.textContent=previewLocation;view.append(bar);
 }
 function switchProfile(){
  buildFrame();
+ const visible=!!book.titleBar,saved=book.profiles[key()];
+ $('title-bar').checked=visible;
+ showTitleBar(saved?!!saved.titleBar:visible);
  active=book.profiles[key()]??=baseline(board.clientWidth,board.clientHeight);
  const target=layoutRevision();
  if(active.arrangement<target){
@@ -339,6 +390,15 @@ function switchProfile(){
    for(const id of Object.keys(active.items))if(updated.items[id])active.items[id]=updated.items[id];
   }
   active.arrangement=target;
+ }
+ if(!!active.titleBar!==visible){
+  const before=baseline(board.clientWidth,board.clientHeight).items;
+  showTitleBar(visible);
+  const after=baseline(board.clientWidth,board.clientHeight).items;
+  for(const [id,box] of Object.entries(active.items)){
+   if(before[id]&&after[id]&&Object.keys(box).every(k=>Math.abs(box[k]-before[id][k])<.1))active.items[id]=after[id];
+  }
+  active.titleBar=visible;
  }
  selected=null;drag=null;history=[];future=[];render();fit();save();
 }
@@ -403,7 +463,7 @@ function mapDiameter(){
  return Math.min(m.w*board.clientWidth,m.h*board.clientHeight)/100;
 }
 function currentLabels(){
- return globeLabels({age:age(),place:'Munich',location:active.layers.location,continents:active.layers.continents,
+ return globeLabels({age:age(),place:previewLocation,location:active.layers.location,continents:active.layers.continents,
   positions:active.labels[age()],diameter:mapDiameter()});
 }
 function mapSvg(){
@@ -511,11 +571,11 @@ document.addEventListener('keydown',e=>{
 });
 function validate(raw){
  if(raw?.version!==1||!raw.profiles||typeof raw.profiles!=='object')throw Error('Unsupported layout file.');
- const obj={version:1,profiles:{}};
+ const obj={version:1,titleBar:raw.titleBar===true,profiles:{}};
  for(const [k,p] of Object.entries(raw.profiles)){
   const [device,ori,view,...rest]=k.split('/');
   if(rest.length||!options.includes(device)||!orientations.includes(ori)||!views.includes(view)||!p||!p.items||typeof p.items!=='object'||!p.layers)throw Error('Invalid screen layout.');
-  const clean={arrangement:[2,3,4].includes(p.arrangement)?p.arrangement:1,items:{},layers:{trail:!!p.layers.trail,location:p.layers.location??Object.hasOwn(p.items,'place'),continents:!!p.layers.continents},labels:{},text:String(p.text??'Your text here').slice(0,160)};
+  const clean={titleBar:p.titleBar===true,arrangement:[2,3,4].includes(p.arrangement)?p.arrangement:1,items:{},layers:{trail:!!p.layers.trail,location:p.layers.location??Object.hasOwn(p.items,'place'),continents:!!p.layers.continents},labels:{},text:String(p.text??'Your text here').slice(0,160)};
   for(const [id,v] of Object.entries(p.items)){
    if(id==='place')continue; // Earlier exports stored the caption as a separate piece.
    if(!Object.hasOwn(names,id)||!v||!['x','y','w','h','size'].every(n=>Number.isFinite(v[n]))||v.w<1||v.h<1||v.x<0||v.y<0||v.x+v.w>100.01||v.y+v.h>100.01||v.size<8||v.size>160)throw Error('Invalid piece geometry.');
@@ -542,9 +602,10 @@ $('copy-layout').onclick=async()=>{
  catch{$('export-message').textContent='The JSON is selected. Use your browser’s Copy command.'}
 };
 $('export-dialog').onclose=()=>{URL.revokeObjectURL(downloadUrl);$('download-layout').removeAttribute('href')};
-$('load').onclick=()=>$('file').click();$('file').onchange=async e=>{try{const file=e.target.files[0];if(!file)return;if(file.size>500000)throw Error('File is too large.');const raw=JSON.parse(await file.text());const imported=validate(raw);book.profiles={...book.profiles,...imported.profiles};selectView(raw.view,raw.age);switchProfile();say('Imported the saved layouts.')}catch(err){say('Import failed. '+err.message)}finally{e.target.value=''}};
+$('load').onclick=()=>$('file').click();$('file').onchange=async e=>{try{const file=e.target.files[0];if(!file)return;if(file.size>500000)throw Error('File is too large.');const raw=JSON.parse(await file.text());const imported=validate(raw);book.titleBar=imported.titleBar;book.profiles={...book.profiles,...imported.profiles};selectView(raw.view,raw.age);switchProfile();say('Imported the saved layouts.')}catch(err){say('Import failed. '+err.message)}finally{e.target.value=''}};
 $('undo').onclick=()=>reverse(true);$('redo').onclick=()=>reverse(false);
 $('reset').onclick=()=>$('confirm').showModal();$('confirm').onclose=()=>{if($('confirm').returnValue==='reset'){checkpoint();book.profiles[key()]=active=baseline(board.clientWidth,board.clientHeight);selected=null;render();save()}};
+$('title-bar').onchange=e=>{book.titleBar=e.target.checked;switchProfile()};
 for(const id of ['device','ori','view'])$(id).onchange=switchProfile;
 $('age').onchange=()=>{render();save()};$('preview').onchange=()=>{selected=null;render()};
 try{const saved=localStorage.getItem(storeKey);if(saved)book=validate(JSON.parse(saved));const last=JSON.parse(localStorage.getItem(storeKey+'-view')||'null');if(Array.isArray(last))selectView(...last)}catch{}
