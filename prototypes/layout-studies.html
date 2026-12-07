@@ -116,40 +116,41 @@ nav button{cursor:pointer}nav button[aria-pressed=true]{color:white;background:#
 }
 
 /* Revised Atlas spread. The view determines whether the extra plate fits. */
-.spread{--edge:clamp(12px,3.8cqmin,32px);grid-template:"world copy" minmax(0,1fr) / 1.08fr 1fr;column-gap:clamp(12px,3.4cqw,35px)}
+.spread{--edge:clamp(5px,2.2cqmin,20px);grid-template:"world copy" minmax(0,1fr) / minmax(0,3fr) minmax(0,2fr);column-gap:clamp(6px,2.7cqmin,24px)}
 .world{grid-area:world;display:grid;grid-template-rows:minmax(0,1fr);min-height:0;min-width:0}
 .world .map{grid-area:auto}
 .world .place{justify-self:center;gap:.45em;font-size:clamp(16px,3.5cqmin,26px)}
 .spread .copy{gap:clamp(12px,3cqmin,24px)}
-.spread .period{margin-bottom:clamp(4px,1cqmin,10px)}
-.spread .date{align-items:flex-end;column-gap:clamp(6px,1.3cqmin,11px);padding-bottom:clamp(10px,2cqmin,20px);border-bottom:1px solid}
-.spread .units{font-weight:500;line-height:1.04;margin-bottom:.16em}
-.spread .story h2{font-size:clamp(27px,6.8cqmin,51px);text-wrap:balance}
-.spread .story p{font-size:clamp(18px,4.55cqmin,29px);line-height:1.27}
+.spread .period{display:block;margin-bottom:clamp(2px,.55cqmin,5px)}
+.spread .date{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding-bottom:clamp(10px,2cqmin,20px);border-bottom:1px solid}
+.spread .units{max-width:none;font-weight:500;line-height:1.04}
+.spread .story h2{font-size:clamp(24px,6.1cqmin,46px);text-wrap:balance}
+.spread .story p{font-size:clamp(18px,4.25cqmin,27px);line-height:1.27}
 .spread .story h2+p{margin-top:clamp(6px,1.7cqmin,14px)}
 .detail,.neighbour-pin{display:none}
 @container panel (max-aspect-ratio:9/10){
  .spread{grid-template:"world" minmax(0,1fr) "copy" auto / 1fr;row-gap:clamp(10px,2.1cqmin,18px)}
  .spread .world{row-gap:3px}
  .spread .copy{grid-template-columns: minmax(100px,.64fr) 1.35fr;align-items:start;gap:clamp(12px,3cqmin,25px)}
- .spread .date{border:0;display:grid;padding:0;gap:3px}.spread .date .units{max-width:none}
+ .spread .date{border:0;padding:0;gap:3px}.spread .date .units{max-width:none}
  .spread .value-age{font-size:clamp(46px,16cqmin,118px)}
 }
-@container panel (max-width:420px) and (max-aspect-ratio:9/10){
+@container panel (max-width:314px) and (max-aspect-ratio:9/10){
  .spread .copy{display:grid;grid-template-columns:1fr;gap:6px}
- .spread .date{display:flex;align-items:baseline;gap:6px}
 }
 @container panel (max-height:285px) or (max-width:290px){
- .spread{--edge:9px;gap:8px}.world{row-gap:2px}.spread .copy{gap:6px}
- .spread .period,.spread .story h2{display:none}
+ .spread{--edge:5px;gap:6px}.world{row-gap:2px}.spread .copy{gap:6px}
+ .spread .story h2{display:none}.spread .period{font-size:12px}
  .spread .story p{font-size:17px}
  .spread .date{padding-bottom:4px}.spread .value-age{font-size:clamp(36px,18cqmin,53px)}.spread .units{font-size:15px}
 }
-@container panel (min-aspect-ratio: 2/1){
- .spread{grid-template-columns:.73fr 1.27fr}
+.view:not(.view--full) .spread .long-copy{display:none}
+.view:not(.view--full) .spread .short-copy{display:block}
+@container panel (min-aspect-ratio:1/1){
+ .view:not(.view--full) .spread{grid-template-columns:minmax(0,min(calc(100cqh - 2 * var(--edge)),62cqw)) minmax(0,1fr)}
 }
 @container panel (min-width:720px) and (min-height:685px){
- .spread.has-detail{grid-template:"world copy" minmax(0,1fr) "detail detail" auto / 1.08fr 1fr;row-gap:clamp(16px,3cqmin,28px)}
+ .spread.has-detail{grid-template:"world copy" minmax(0,1fr) "detail detail" auto / minmax(0,3fr) minmax(0,2fr);row-gap:clamp(16px,3cqmin,28px)}
  .spread.has-detail .detail{display:grid;grid-area:detail;border-top:2px solid;padding-top:clamp(14px,2.4cqmin,20px);grid-template-columns:minmax(180px,.85fr) 1.9fr;gap:clamp(10px,2.7cqw,28px);align-items:center}
  .spread.has-detail .neighbour-pin{display:inline}
 }

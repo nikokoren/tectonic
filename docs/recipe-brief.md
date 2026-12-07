@@ -24,7 +24,7 @@ At 205 million years ago the model puts the sites of Halifax and Casablanca abou
 
 ## Atlas spread
 
-Atlas spread is the selected baseline. The selected location name appears beside its reconstructed pin on the globe by default. The Location name setting hides the text while keeping the pin visible. The period and age share a block above the story. Small panels keep the date and a complete sentence. The path setting controls the route line on the globe.
+Atlas spread is the selected baseline. The selected location name appears beside its reconstructed pin on the globe by default. The Location name setting hides the text while keeping the pin visible. Full landscape screens give roughly 60% of the width to the globe and 40% to the story. Every layout stacks the geological interval, age number and “million years ago” on a shared left edge. Smaller panels give the globe as much room as the date and a complete caption allow. The path setting controls the route line on the globe.
 
 The [layout workshop](../prototypes/layout-workshop.html) is the current design tool. Start with the globe and story, then place individual data items from the parts tray. Continent names are off by default. Each callout points to a verified land anchor at the displayed age. Moving its text box preserves that anchor and redraws its leader line. The two fixed X panels are on hold.
 
