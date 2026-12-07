@@ -36,7 +36,7 @@
 button{border:1px solid var(--line);border-radius:5px;background:white;padding:7px 12px;font-weight:600}button:not(:disabled):hover{background:#edf1e8}button.primary{color:#17210f;background:var(--green);border-color:#a6c778}h1,h2,h3,p{margin:0}.bar{min-height:62px;background:#222820;color:#f6faf1;padding:10px clamp(14px,3vw,48px);display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:600}.brand svg{color:var(--green)}.brand small{font-weight:400;color:#c7cfc2;font-size:15px}.bar .actions,.row{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.bar button:not(.primary){background:transparent;color:#fff;border-color:#626c5f}
 main{max-width:1680px;margin:auto;padding:21px clamp(12px,2.4vw,36px) 25px}.intro{display:flex;align-items:baseline;gap:16px;margin-bottom:16px;flex-wrap:wrap}.intro h1{font:500 clamp(31px,3vw,45px)/1.08 Spectral,Georgia,serif;letter-spacing:-.045em}.intro p{font-size:15px;color:var(--sub)}
 .workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(255px,300px);gap:16px;align-items:start}.editor,.tray{border:1px solid #bec3b8;background:#fff;border-radius:8px;overflow:hidden}.tools{display:flex;align-items:end;gap:9px;flex-wrap:wrap;padding:12px 14px;border-bottom:1px solid var(--line);background:#fafbf8}.tools label,.inspector label{font-size:14px;font-weight:600;display:grid;gap:3px}.tools select,.inspector input{border:1px solid #bbc1b6;border-radius:4px;background:white;padding:6px;max-width:100%}.tools .right{margin-left:auto;display:flex;gap:4px}.tools button{padding:6px 9px}.art-area{height:clamp(420px,53vw,73vh);min-height:340px;position:relative;display:grid;place-items:center;background-color:var(--canvas);background-image:radial-gradient(#bac0b5 .8px,transparent 1px);background-size:14px 14px;padding:20px;overflow:hidden}.aperture{position:relative;overflow:hidden;background:white;box-shadow:0 2px 6px #2223,0 0 0 1px #8e958b}.scale{position:absolute;top:0;left:0;transform-origin:top left}.trmnl .screen{background:#fff}.trmnl .view>.board.layout{display:block;position:relative;width:100%;height:100%;padding:0;background:#fff;container-type:size;isolation:isolate;color:#080808}
-.piece{position:absolute;z-index:1;cursor:grab;touch-action:none;user-select:none;outline:1px solid transparent;outline-offset:1px;min-width:0;line-height:1.13;color:#111;letter-spacing:normal;font-family:Barlow,sans-serif}.piece:focus{outline:none}.piece:hover,.piece.on{outline:1.5px dashed #64864e}.piece.on{outline:2px solid #5b7c42;z-index:var(--z)}.piece-content{width:100%;height:100%;overflow:hidden;overflow-wrap:break-word}.piece-content svg{width:100%;height:100%;display:block}.piece[data-id=map] .piece-content{display:grid;place-items:center}.piece[data-id=map] svg{width:100%;height:100%}.piece.on:after{content:'';position:absolute;right:-1px;bottom:-1px;width:9px;height:9px;background:#526c3d;pointer-events:none}.handle{position:absolute;bottom:-6px;right:-6px;width:19px;height:19px;cursor:nwse-resize;touch-action:none;z-index:3}.piece:not(.on) .handle{display:none}.piece .geo-label{cursor:move;fill:#0a0a0a;stroke:white;stroke-width:3px;paint-order:stroke;stroke-linejoin:round;text-anchor:middle;font:700 14px Barlow,sans-serif}.piece[data-id=place] .piece-content{font-weight:700;display:flex;align-items:center;justify-content:center;gap:.4em}.loc-dot{display:inline-block;width:.7em;height:.7em;border-radius:50%;border:1.5px solid black;box-shadow:inset 0 0 0 1.5px white;background:black;flex-shrink:0}.piece[data-id=age] .piece-content{font-family:Condensed,Barlow,sans-serif;font-weight:700;line-height:.98;letter-spacing:-.035em}.piece[data-id=period] .piece-content{font-weight:700;letter-spacing:.08em;text-transform:uppercase}.piece[data-id=headline] .piece-content{font-family:Spectral,Georgia,serif;line-height:1.05;letter-spacing:-.035em}.piece[data-id=caption] .piece-content{line-height:1.22}.piece[data-id=rule] .piece-content{border-top:1.4px solid black}.piece .metric-key{display:block;font-size:.73em;font-weight:700;letter-spacing:.07em;text-transform:uppercase;margin-bottom:.16em}.piece .metric-val{font-weight:600}.piece[data-id=profile] .piece-content{display:flex;flex-direction:column}.piece[data-id=profile] svg{min-height:0;flex:1}
+.piece{position:absolute;z-index:1;cursor:grab;touch-action:none;user-select:none;outline:1px solid transparent;outline-offset:1px;min-width:0;line-height:1.13;color:#111;letter-spacing:normal;font-family:Barlow,sans-serif}.piece:focus{outline:none}.piece:hover,.piece.on{outline:1.5px dashed #64864e}.piece.on{outline:2px solid #5b7c42;z-index:var(--z)}.piece-content{width:100%;height:100%;overflow:hidden;overflow-wrap:break-word}.piece-content svg{width:100%;height:100%;display:block}.piece[data-id=map] .piece-content{display:grid;place-items:center}.piece[data-id=map] svg{width:100%;height:100%}.piece.on:after{content:'';position:absolute;right:-1px;bottom:-1px;width:9px;height:9px;background:#526c3d;pointer-events:none}.handle{position:absolute;bottom:-6px;right:-6px;width:19px;height:19px;cursor:nwse-resize;touch-action:none;z-index:3}.piece:not(.on) .handle{display:none}.piece .continent-caption{cursor:move}.clean .continent-caption{cursor:default}.piece .geo-label{cursor:move;fill:#0a0a0a;stroke:white;stroke-width:3px;paint-order:stroke;stroke-linejoin:round;text-anchor:middle;font:700 14px Barlow,sans-serif}.piece[data-id=place] .piece-content{font-weight:700;display:flex;align-items:center;justify-content:center;gap:.4em}.loc-dot{display:inline-block;width:.7em;height:.7em;border-radius:50%;border:1.5px solid black;box-shadow:inset 0 0 0 1.5px white;background:black;flex-shrink:0}.piece[data-id=age] .piece-content{font-family:Condensed,Barlow,sans-serif;font-weight:700;line-height:.98;letter-spacing:-.035em}.piece[data-id=period] .piece-content{font-weight:700;letter-spacing:.08em;text-transform:uppercase}.piece[data-id=headline] .piece-content{font-family:Spectral,Georgia,serif;line-height:1.05;letter-spacing:-.035em}.piece[data-id=caption] .piece-content{line-height:1.22}.piece[data-id=rule] .piece-content{border-top:1.4px solid black}.piece .metric-key{display:block;font-size:.73em;font-weight:700;letter-spacing:.07em;text-transform:uppercase;margin-bottom:.16em}.piece .metric-val{font-weight:600}.piece[data-id=profile] .piece-content{display:flex;flex-direction:column}.piece[data-id=profile] svg{min-height:0;flex:1}
 .clean .piece,.clean .piece:hover,.clean .piece.on{outline:none;cursor:default}.clean .piece.on:after,.clean .handle{display:none}.clean .geo-label{cursor:default}.under{padding:10px 14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);min-height:48px}.under label,.switch{display:flex;align-items:center;gap:6px;font-size:15px;font-weight:600}input[type=checkbox]{accent-color:var(--accent);width:16px;height:16px}.under .dims{color:var(--sub);margin-left:auto;font-size:14px;font-variant-numeric:tabular-nums}.inspector{padding:12px 14px;border-top:1px solid var(--line);display:flex;gap:10px;align-items:center;flex-wrap:wrap;min-height:64px;background:#fafbf8}.inspector label{display:flex;align-items:center}.inspector input[type=number]{width:65px}.inspector input[type=text]{width:190px}.inspector .name{font-weight:700}.inspector .quiet{color:var(--sub);font-size:15px}
 .tray-head{padding:15px 16px 10px}.tray h2{font:500 27px/1.12 Spectral,Georgia,serif;letter-spacing:-.035em}.tray-head p{margin:5px 0;color:var(--sub);font-size:15px}.tray details{border-top:1px solid var(--line)}.tray summary{font-weight:700;font-size:16px;cursor:pointer;padding:9px 14px;background:#f2f4ee}.shelf{padding:4px 8px 7px}.part{display:flex;justify-content:space-between;align-items:center;width:100%;background:#fff;border:none;border-radius:3px;text-align:left;padding:5px 7px;font-size:15px;font-weight:500;min-height:29px;cursor:grab}.part .sign{width:19px;height:19px;text-align:center;line-height:17px;border-radius:4px;font-size:14px;font-weight:700;border:1px solid #c6ccc1}.part.live .sign{background:#e8f0df;color:#405f2e;border-color:#bfd2b0}.layers{padding:6px 12px 11px}.layers label{padding:4px 0}.tray-note{padding:8px 14px;font-size:14px;color:var(--sub)}.hint{color:var(--sub);font-size:14px;padding:10px 2px}.toast{min-height:22px;font-size:15px;color:var(--accent);padding:3px 0}.symbols{width:0;height:0;position:absolute;overflow:hidden}dialog{border:1px solid #889180;border-radius:7px;max-width:330px;padding:20px}dialog p{margin:8px 0 14px}dialog::backdrop{background:#18221955}
 @media(max-width:850px){.workspace{grid-template-columns:minmax(0,1fr)}.tray{max-height:none}.art-area{height:clamp(350px,75vw,640px)}.tray .shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
@@ -183,7 +183,7 @@ PaleoDEM relief: Scotese and Wright, https://www.earthbyte.org/paleodem-resource
 <div class="under"><label><input id="preview" type="checkbox">Clean preview</label><label><input type="checkbox" id="snap" checked>Snap to grid</label><span class="dims" id="dims"></span></div>
 <div class="inspector" id="inspector"></div></section>
 <aside class="tray"><div class="tray-head"><h2>Parts tray</h2><p>Click to add or remove. Drag onto the screen to place.</p></div>
-<details open><summary>Map layers</summary><div class="layers"><label class="switch"><input type="checkbox" id="continents">Continent names</label><label class="switch"><input type="checkbox" id="trail">Travel path</label></div></details><div id="parts"></div>
+<details open><summary>Map layers</summary><div class="layers"><label class="switch"><input type="checkbox" id="location" checked>Location name</label><label class="switch"><input type="checkbox" id="continents">Continent names</label><label class="switch"><input type="checkbox" id="trail">Travel path</label></div></details><div id="parts"></div>
 <div class="tray-note"><button id="reset">Restore Atlas spread</button></div></aside></div>
 <p class="hint">Drag the selected corner to resize. Use arrow keys to nudge. Drag a continent name to adjust its position on the globe.</p><div id="status" class="toast" role="status"></div>
 </main><dialog id="confirm"><h3>Restore this layout?</h3><p>This returns the current device and layout to Atlas spread. Undo will bring your arrangement back.</p><form method="dialog" class="row"><button value="cancel">Cancel</button><button value="reset" class="primary">Restore</button></form></dialog>
@@ -198,7 +198,7 @@ const stories={
 };
 const $=id=>document.getElementById(id);
 const groups={
- 'Atlas elements':{map:'Reconstructed globe',place:'Location name',age:'Age number',units:'Time unit',period:'Geological interval',headline:'Story headline',caption:'Story caption',rule:'Divider'},
+ 'Atlas elements':{map:'Reconstructed globe',age:'Age number',units:'Time unit',period:'Geological interval',headline:'Story headline',caption:'Story caption',rule:'Divider'},
  'Place & geography':{nowCoords:'Modern coordinates',thenCoords:'Reconstructed coordinates',latitude:'Latitude at this stop',equator:'Distance to equator',shift:'Latitude shift',surface:'Land or sea',shore:'Distance to shore',shoreDir:'Direction to shore',legend:'Pin and path key'},
  'Journey':{number:'Stop number',previous:'Previous stop',next:'Next stop',interval:'Time between stops',direction:'Travel direction',leg:'Last jump distance',home:'Displacement from start',length:'Total path length',profile:'Latitude profile'},
  'Story & attribution':{region:'Story region',era:'Geological era',longAge:'Age in one line',recipe:'Recipe title',source:'Map credit',plate:'Model plate ID',custom:'Custom text'}
@@ -206,7 +206,7 @@ const groups={
 const names=Object.assign({},...Object.values(groups));
 const options=['og','v2'], views=['full','half_horizontal','half_vertical','quadrant'], orientations=['landscape','portrait'];
 const storeKey='tectonic-layout-workshop-v1';
-const defaults={map:16,place:21,age:92,units:24,period:16,headline:37,caption:23,rule:16,profile:18,custom:24};
+const defaults={map:16,age:92,units:24,period:16,headline:37,caption:23,rule:16,profile:18,custom:24};
 let book={version:1,profiles:{}}, active=null, selected=null, drag=null, board=null;
 let history=[],future=[];
 const clamp=(v,a,b)=>Math.max(a,Math.min(v,b));
@@ -226,19 +226,19 @@ function baseline(w,h){
  const tall=h>w*1.1,tiny=Math.min(w,h)<290, slim=w/h>2.2;
  const items={},put=(id,x,y,width,height,font=defaults[id])=>items[id]=conf(x,y,width,height,font);
  if(tall){
-  put('map',8,2,84,46);put('place',20,49,60,5);put('period',5,56,89,4,14);
+  put('map',8,2,84,46);put('period',5,56,89,4,14);
   put('age',5,60,40,15,68);put('units',45,64,46,7,18);put('rule',5,75,90,1);
   if(!tiny)put('headline',5,77,90,8,29);
   put('caption',5,tiny?78:85,90,tiny?19:14,tiny?20:19);
  }else{
   const side=slim?32:50;
-  put('map',2,5,side-1,79);put('place',3,87,side-3,8,tiny?17:20);
+  put('map',2,5,side-1,79);
   put('period',side+2,8,94-side,7,tiny?13:15);put('age',side+2,18,slim?15:23,22,tiny?60:88);
   put('units',side+(slim?18:26),24,slim?39:19,15,tiny?18:22);put('rule',side+2,42,95-side,1);
   if(!tiny)put('headline',side+2,47,95-side,18,34);
   put('caption',side+2,tiny?49:66,95-side,tiny?44:32,tiny?19:20);
  }
- return {items,layers:{trail:true,continents:false},labels:{},text:'Your text here'};
+ return {items,layers:{trail:true,location:true,continents:false},labels:{},text:'Your text here'};
 }
 function buildFrame(){
  $('scaled').style.transform='none';
@@ -276,17 +276,66 @@ function metric(id){
  const m={nowCoords:['Modern pin',coord(o[1],true)+' · '+coord(o[2],false)],thenCoords:['At this stop',coord(p[1],true)+' · '+coord(p[2],false)],latitude:['Latitude',coord(p[1],true)],equator:['From equator',km(Math.abs(p[1])*Math.PI/180*6371)],shift:['Latitude change',Math.abs(p[1]-o[1]).toFixed(1)+'° '+(p[1]>=o[1]?'north':'south')+' of modern pin'],surface:['Map setting',f.site.shore<50?'Near the shoreline':({land:'On land',shelf:'Shallow sea',ocean:'Open ocean'})[f.site.env]],shore:['Nearest ancient shore',km(f.site.shore)],shoreDir:['Shore bearing',dirs[Math.round(f.site.az/45)%8]],number:['Journey', 'Stop '+steps.length],previous:['Previous stop',(a-5)+' million years ago'],next:['Next stop',(a+5)+' million years ago'],interval:['Time per step','5 million years'],direction:['Travelling','Into the past'],leg:['Last 5 million years',km(distance(p,q))],home:['From starting point',km(distance(p,o))],length:['Along the trail',km(steps.slice(1).reduce((s,v,i)=>s+distance(v,steps[i]),0))],region:['Story region',a===300?'Eastern North America & Africa':'East Asia'],era:['Era',a===300?'Palaeozoic':'Cenozoic'],plate:['Model plate','305'],source:['Map source','PALEOMAP · Kocsis & Scotese']};
  return m[id];
 }
-function mapSvg(){
- const a=age(),small=mapSmall(),f=fixtures[a],layer=active.layers;
- const labels=layer.continents?Object.entries(f.labels).map(([name,point])=>{const [x,y]=active.labels[a]?.[name]||point;
- return '<text class="geo-label" data-geo="'+esc(name)+'" x="'+x+'" y="'+y+'">'+esc(name)+'</text>'}).join(''):'';
- return '<svg viewBox="0 0 404 404" role="img" aria-label="Reconstructed globe for Munich"><use href="#'+(small?'simple':'earth')+a+'"/>'+(layer.trail?'<use href="#track'+a+'"/>':'')+labels+'<use href="#'+(small?'bigpin':'pin')+a+'"/></svg>';
+// SVG positions use the globe's 404-unit projection. Only label boxes can move.
+const landAnchors={20:{'North America':[68.9,128.2],Eurasia:[299,163.5],Africa:[264.2,348.3]},300:{Pangaea:[104.6,345.1]}};
+const labelOffsets={'North America':[-9,-39],Eurasia:[22,-39],Africa:[35,-29],Pangaea:[-15,-43]};
+const typeMeasure=document.createElement('canvas').getContext('2d');
+function globeLabels({age,place,location,continents,positions={},diameter}){
+ const pin=document.querySelector('#pin'+age+' circle');
+ if(!pin)return '';
+ const point=[Number(pin.getAttribute('cx')),Number(pin.getAttribute('cy'))];
+ const scale=404/Math.max(95,diameter);
+ const size=Math.max(15,10.5*scale),pad=Math.max(3,scale*2);
+ const safe=(n,lo,hi)=>Math.max(lo,Math.min(hi,n));
+ const used=[{x:point[0],y:point[1],w:20,h:20}];
+ const groups=[];
+ const marks=[];
+ if(location)marks.push({name:place,anchor:point,city:true,offset:[52,-24]});
+ if(continents)for(const [name,anchor] of Object.entries(landAnchors[age]||{}))marks.push({name,anchor,city:false,offset:labelOffsets[name]});
+ for(const {name,anchor:[ax,ay],city,offset:[dx,dy]} of marks){
+  const lines=diameter<245&&name==='North America'?['North','America']:[name];
+  typeMeasure.font='700 '+size+'px Barlow, sans-serif';
+  const w=Math.ceil(Math.max(...lines.map(s=>typeMeasure.measureText(s).width))+pad*2+2);
+  const lh=size*1.04,h=Math.ceil(lh*lines.length+pad*1.5);
+  const rect=(cx,cy)=>({x:safe(cx,3+w/2,401-w/2),y:safe(cy,3+h/2,401-h/2),w,h});
+  const gap=3*scale;
+  const overlaps=(r,b)=>Math.max(0,(r.w+b.w)/2+gap-Math.abs(r.x-b.x))*Math.max(0,(r.h+b.h)/2+gap-Math.abs(r.y-b.y));
+  const options=[[dx,dy],[w/2+14,-h/2-9],[-w/2-14,-h/2-9],[0,-h/2-18],[0,h/2+18],[w/2+12,h/2+10],[-w/2-12,h/2+10]];
+  let box,score=Infinity;
+  for(let i=0;i<options.length;i++){
+   const r=rect(ax+options[i][0],ay+options[i][1]);
+   const cost=used.reduce((sum,b)=>sum+overlaps(r,b),0)*100+i;
+   if(cost<score){box=r;score=cost}
+  }
+  if(!city&&positions[name])box=rect(...positions[name]);
+  used.push(box);
+  const {x,y}=box,left=x-w/2,top=y-h/2;
+  const ex=safe(ax,left,left+w),ey=safe(ay,top,top+h),line=Math.hypot(ax-ex,ay-ey)>1;
+  const sw=Math.max(1.3,scale*.95);
+  const leader=line?'<path d="M'+ax+' '+ay+'L'+ex+' '+ey+'" stroke="white" stroke-width="'+(sw+2)+'"/><path d="M'+ax+' '+ay+'L'+ex+' '+ey+'" stroke="#111" stroke-width="'+sw+'"/>':'';
+  const dot=!city&&line?'<circle cx="'+ax+'" cy="'+ay+'" r="'+Math.max(2.4,1.6*scale)+'" fill="black" stroke="white" stroke-width="'+sw+'"/>':'';
+  const text=lines.map((s,i)=>'<text x="'+x+'" y="'+(y+(i-(lines.length-1)/2)*lh+size*.33)+'" text-anchor="middle" fill="'+(city?'white':'#111')+'" font-family="Barlow, sans-serif" font-weight="700" font-size="'+size+'">'+s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))+'</text>').join('');
+  groups.push('<g>'+leader+dot+'<g '+(city?'class="site-caption"':'class="continent-caption" data-geo="'+name+'" data-x="'+x+'" data-y="'+y+'"')+'><rect x="'+left+'" y="'+top+'" width="'+w+'" height="'+h+'" rx="'+(city?1.5:2)+'" fill="'+(city?'#111':'white')+'" stroke="'+(city?'white':'#111')+'" stroke-width="'+sw+'"/>'+text+'</g></g>');
+ }
+ return groups.join('');
 }
-function mapSmall(){const m=active.items.map;return m&&Math.min(m.w*board.clientWidth,m.h*board.clientHeight)/100<180}
+
+function mapDiameter(){
+ const m=active.items.map;
+ return Math.min(m.w*board.clientWidth,m.h*board.clientHeight)/100;
+}
+function currentLabels(){
+ return globeLabels({age:age(),place:'Munich',location:active.layers.location,continents:active.layers.continents,
+  positions:active.labels[age()],diameter:mapDiameter()});
+}
+function mapSvg(){
+ const a=age(),small=mapDiameter()<180;
+ return '<svg viewBox="0 0 404 404" role="img" aria-label="Reconstructed globe for Munich"><use href="#'+(small?'simple':'earth')+a+'"/>'+(active.layers.trail?'<use href="#track'+a+'"/>':'')+'<g data-label-layer>'+currentLabels()+'</g><use href="#'+(small?'bigpin':'pin')+a+'"/></svg>';
+}
 function content(id){
  const a=age(),s=stories[a],compact=Math.min(board.clientWidth,board.clientHeight)<290||(board.clientWidth>board.clientHeight&&board.clientWidth<540&&board.clientHeight<410);
  switch(id){
- case 'map':return mapSvg();case 'place':return '<i class="loc-dot"></i>Munich';case 'age':return String(a);case 'units':return 'million years ago';case 'period':return esc(s.period);case 'headline':return esc(s.title);case 'caption':return esc(compact?s.short:s.text);case 'rule':return '';
+ case 'map':return mapSvg();case 'age':return String(a);case 'units':return 'million years ago';case 'period':return esc(s.period);case 'headline':return esc(s.title);case 'caption':return esc(compact?s.short:s.text);case 'rule':return '';
  case 'longAge':return a+' million years ago';case 'recipe':return 'Tectonic Time Machine';case 'custom':return esc(active.text);
  case 'legend':return '◉ Your pin'+(active.layers.trail?'　○ Modern start':'');
  case 'profile':{const points=fixtures[a].steps.map(([ma,lat])=>[2+ma/a*196,37-lat/60*34].join(',')).join(' ');return '<span class="metric-key">Latitude · modern to ancient</span><svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-label="Latitude profile"><path d="M2 37H198" stroke="black" stroke-dasharray="2 3" fill="none"/><polyline points="'+points+'" fill="none" stroke="black" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>'}
@@ -319,7 +368,7 @@ function inspector(){
 function render(){
  board.classList.toggle('clean',$('preview').checked);drawPieces();inspector();historyButtons();
  for(const b of document.querySelectorAll('.part')){const on=!!active.items[b.dataset.id];b.classList.toggle('live',on);b.setAttribute('aria-pressed',String(on));b.querySelector('.sign').textContent=on?'✓':'+';b.disabled=$('preview').checked}
- for(const id of ['trail','continents']){$(id).checked=active.layers[id];$(id).disabled=$('preview').checked}
+ for(const id of ['trail','location','continents']){$(id).checked=active.layers[id];$(id).disabled=$('preview').checked}
  $('reset').disabled=$('preview').checked;
 }
 function addPart(id,x=30,y=35){
@@ -344,7 +393,7 @@ function pointerStart(e){
  const id=el.dataset.id,geo=e.target.closest('[data-geo]');e.preventDefault();selectPart(id);el.focus({preventScroll:true});
  const r=board.getBoundingClientRect(), svg=geo?.ownerSVGElement;
  const point=svg?new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse()):null;
- drag={pointer:e.pointerId,el,id,geo,svg,point,x:e.clientX,y:e.clientY,r,start:{...active.items[id]},resize:!!e.target.closest('.handle'),marked:false,anchor:geo?[+geo.getAttribute('x'),+geo.getAttribute('y')]:null};
+ drag={pointer:e.pointerId,el,id,geo,svg,point,x:e.clientX,y:e.clientY,r,start:{...active.items[id]},resize:!!e.target.closest('.handle'),marked:false,anchor:geo?[+geo.dataset.x,+geo.dataset.y]:null};
  board.setPointerCapture(e.pointerId);
 }
 function move(e){
@@ -353,8 +402,8 @@ function move(e){
  if(!d.marked){if(Math.abs(dx)+Math.abs(dy)<2)return;checkpoint();d.marked=true}
  if(d.geo){
   const pt=new DOMPoint(e.clientX,e.clientY).matrixTransform(d.svg.getScreenCTM().inverse());
-  const x=clamp(d.anchor[0]+pt.x-d.point.x,28,376),y=clamp(d.anchor[1]+pt.y-d.point.y,20,387);
-  (active.labels[age()]??={})[d.geo.dataset.geo]=[x,y];d.geo.setAttribute('x',x);d.geo.setAttribute('y',y);return;
+  const x=clamp(d.anchor[0]+pt.x-d.point.x,0,404),y=clamp(d.anchor[1]+pt.y-d.point.y,0,404);
+  (active.labels[age()]??={})[d.geo.dataset.geo]=[x,y];d.svg.querySelector('[data-label-layer]').innerHTML=currentLabels();return;
  }
  const v=active.items[d.id],s=d.start;
  const snap=n=>$('snap').checked&&!e.altKey?Math.round(n):Math.round(n*10)/10;
@@ -364,7 +413,7 @@ function move(e){
 }
 function end(e){if(!drag||drag.pointer!==e.pointerId)return;const changed=drag.marked;drag=null;if(changed){drawPieces();inspector();save()}}
 document.addEventListener('pointermove',move);document.addEventListener('pointerup',end);document.addEventListener('pointercancel',end);
-for(const id of ['trail','continents'])$(id).onchange=()=>{
+for(const id of ['trail','location','continents'])$(id).onchange=()=>{
  checkpoint();active.layers[id]=$(id).checked;if(active.layers[id]&&!active.items.map)active.items.map=baseline(board.clientWidth,board.clientHeight).items.map;
  render();save();
 };
@@ -383,8 +432,9 @@ function validate(raw){
  for(const [k,p] of Object.entries(raw.profiles)){
   const [device,ori,view,...rest]=k.split('/');
   if(rest.length||!options.includes(device)||!orientations.includes(ori)||!views.includes(view)||!p||!p.items||typeof p.items!=='object'||!p.layers)throw Error('Invalid screen layout.');
-  const clean={items:{},layers:{trail:!!p.layers.trail,continents:!!p.layers.continents},labels:{},text:String(p.text??'Your text here').slice(0,160)};
+  const clean={items:{},layers:{trail:!!p.layers.trail,location:p.layers.location??Object.hasOwn(p.items,'place'),continents:!!p.layers.continents},labels:{},text:String(p.text??'Your text here').slice(0,160)};
   for(const [id,v] of Object.entries(p.items)){
+   if(id==='place')continue; // Earlier exports stored the caption as a separate piece.
    if(!Object.hasOwn(names,id)||!v||!['x','y','w','h','size'].every(n=>Number.isFinite(v[n]))||v.w<1||v.h<1||v.x<0||v.y<0||v.x+v.w>100.01||v.y+v.h>100.01||v.size<8||v.size>160)throw Error('Invalid piece geometry.');
    clean.items[id]=conf(v.x,v.y,v.w,v.h,v.size);
   }
@@ -403,6 +453,6 @@ $('reset').onclick=()=>$('confirm').showModal();$('confirm').onclose=()=>{if($('
 for(const id of ['device','ori','view'])$(id).onchange=switchProfile;
 $('age').onchange=()=>{render();save()};$('preview').onchange=()=>{selected=null;render()};
 try{const saved=localStorage.getItem(storeKey);if(saved)book=validate(JSON.parse(saved));const last=JSON.parse(localStorage.getItem(storeKey+'-view')||'null');if(Array.isArray(last))selectView(...last)}catch{}
-switchProfile();new ResizeObserver(fit).observe($('stage'));
+switchProfile();document.fonts.ready.then(()=>{if(!drag)drawPieces()});new ResizeObserver(fit).observe($('stage'));
 
 </script></body></html>
