@@ -22,6 +22,15 @@ Users may pick any coordinates. A curated set of recognizable cities supplies po
 
 At 205 million years ago the model puts the sites of Halifax and Casablanca about 312 km apart, compared with about 4,884 km today. This is a worked example. Reference-city coverage, useful thresholds and how often the feature appears remain open.
 
+## Atlas spread
+
+Atlas spread is the selected baseline. The location label sits beneath its globe. The period and age share a block above the story. Small panels keep the date and a complete sentence. The path setting controls the route line on the globe.
+
+The [design preview](../prototypes/layout-studies.html) compares two optional panels for a full-screen X with the extra panel switched off as a reference. Both panels fit either orientation. The OG and mashups use the core composition.
+
+- **Ancient neighbours.** A diamond marks a reference city’s reconstructed site on the main globe. Two bars compare its great-circle distance from the user’s pin at the displayed stop and on a modern map. The Munich example follows St. John’s, Newfoundland, using modern coordinates 47.56° N, 52.71° W and PALEOMAP plate 108. Against Munich on plate 305, the model gives about 1,848 km at 300 million years, 4,213 km at 20 million years and 4,652 km on a modern map. Display values round to the nearest 50 km. This is a fixed pair for comparing layouts.
+- **Local coastlines.** Two north-up, azimuthal equidistant maps centre on the selected site at the displayed age and in modern geography. Both use the same scale and the same PALEOMAP coastline series. Hatching marks water. The 500 km scale is calibrated at the centre of each map.
+
 ## Hosting proposal
 
 Keep the source in GitHub and serve a versioned, prebuilt atlas from Cloudflare Pages. Shared assets would contain maps by age, a plate-region lookup, rotations and editorial content. TRMNL would use installation settings and a start date to select the stop and draw the pin and optional trail. A small static day-of-year polling file could trigger the daily refresh. This approach would avoid a per-install database and live geology API calls. The render and automatic next-day rollover still need testing on TRMNL.
@@ -29,6 +38,6 @@ Keep the source in GitHub and serve a versioned, prebuilt atlas from Cloudflare 
 ## Open decisions
 
 1. Read the integrated journeys at device scale. The review catalogue has 77 captions across 65 ages. Each story can carry a modern evidence site and plate ID separately from the region the event affected. A location-based selector is a later design decision. The four longest sequences now reach 540 million years with at most two location captions between older science stories. Extending an itinerary beyond 540 requires both dated coverage and a checked reconstruction for the added stops.
-2. Choose the age, place name, globe, trail, and caption layout at device scale. The initial concepts repeat latitude and age in several places.
+2. Compare the revised Atlas spread on physical OG and X displays. Decide when the X benefits from a neighbour comparison, a local coastline comparison or the globe and story alone.
 3. Select reference cities and verify more neighbour pairings, including locations close to plate boundaries.
 4. Review the [closing captions](journey-endings.md) on the device. Playback after the final screen remains open. Verify future map assets separately from future pin coordinates.

@@ -4,7 +4,7 @@ Download an HTML file and open it in a browser. Each prototype includes its own 
 
 | Prototype | What to try |
 | --- | --- |
-| [Three layout studies](layout-studies.html) | Compare Atlas spread, Field notes and Latitude log at two Munich stops. Switch between OG and X, both orientations and all four standard views. Toggle the path to compare the same map. [Full-screen and quadrant examples](previews/layout-studies.png). |
+| [Atlas spread and X detail](layout-studies.html) | The revised baseline opens on TRMNL X. Compare Ancient neighbours, Local coastlines, or Globe and story only for Munich at 20 and 300 million years ago. Try the OG, either orientation, and all four standard views. [Revised X example](previews/atlas-x.png) · [Earlier layout studies](previews/layout-studies.png). |
 | [Coordinate globe](coordinate-globe.html) | Enter coordinates, move through nine stops from today to 40 million years ago, and toggle the trail. Reston and Portland are provided as shortcuts. |
 | [Your final stop](your-ending.html) | Enter any latitude and longitude and choose a direction. The preview reconstructs the supported path locally and shows its closing caption. |
 | [Science story review](science-story-review.html) | Review 24 new captions and 15 rewrites, or browse all 77. Each story has its own vote and note, including alternatives at the same age. The same text with sources is [readable directly on GitHub](../docs/science-stories.md). |
