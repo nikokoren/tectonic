@@ -37,9 +37,13 @@ The [earlier design preview](../prototypes/layout-studies.html) compares two opt
 
 Keep the source in GitHub and serve a versioned, prebuilt atlas from Cloudflare Pages. Shared assets would contain maps by age, a plate-region lookup, rotations and editorial content. TRMNL would use installation settings and a start date to select the stop and draw the pin and optional trail. A small static day-of-year polling file could trigger the daily refresh. This approach would avoid a per-install database and live geology API calls. The render and automatic next-day rollover still need testing on TRMNL.
 
-## Open decisions
+## Publication status
 
-1. Read the integrated journeys at device scale. The review catalogue has 77 captions across 65 ages. Each story can carry a modern evidence site and plate ID separately from the region the event affected. A location-based selector is a later design decision. The four longest sequences now reach 540 million years with at most two location captions between older science stories. Extending an itinerary beyond 540 requires both dated coverage and a checked reconstruction for the added stops.
-2. Compare the revised Atlas spread on physical OG and X displays. Use exported workshop arrangements to choose the extra information and label placement.
-3. Select reference cities and verify more neighbour pairings, including locations close to plate boundaries.
-4. Review the [closing captions](journey-endings.md) on the device. Playback after the final screen remains open. Verify future map assets separately from future pin coordinates.
+The Atlas layout and the 77 science stories across 65 ages are approved. In the landscape horizontal half, let the story use the available column height and reduce caption type only when the headline and body still need more room. Across both title bar settings, the browser trial fit all 77 bodies on OG and X. Test the other published views with the complete catalogue too. The two Munich samples alone do not establish coverage.
+
+1. Package the full, horizontal half, vertical half and quadrant renderers as a private TRMNL plugin. Wire latitude, longitude, location name, time direction, trail, map labels and title bar to the installation settings.
+2. Build and host the versioned atlas. Connect arbitrary coordinates to plate lookup, rotations, age-appropriate geography and the narrator. Document the source licences and attributions. The prototype has exact coastlines for 81 of 109 past stops. Supply an explicit fallback for missing dates and verify which future map layers are available before offering future travel. Continent labels need anchors for the rendered hemisphere and age.
+3. Prove a new installation starts at the present and advances once per local day across retries and extra refreshes. Verify changing coordinates or direction, the final screen, and a location with no journey beyond the present.
+4. Test the private plugin in TRMNL's renderer and on OG and X. Prepare a demo installation, icon, listing copy, and previews. Run Chef and submit for TRMNL review.
+
+Ancient neighbours and the extra X detail panels can follow the first release.

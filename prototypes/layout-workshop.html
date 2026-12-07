@@ -492,11 +492,42 @@ function drawPieces(){
   applyBox(el,v,i);el.innerHTML='<div class="piece-content">'+content(id)+'</div><span class="handle" aria-hidden="true"></span>';
   el.addEventListener('focus',()=>{if(!$('preview').checked&&selected!==id)selectPart(id)});
   board.append(el);
-  if(id==='caption'&&isLandscapeStrip()){
-   const caption=el.firstElementChild;
-   if(caption.scrollHeight>caption.clientHeight+1)caption.textContent=stories[age()].short;
-  }
  }
+ if(isLandscapeStrip())fitStripStory();
+}
+function fitStripStory(){
+ const caption=board.querySelector('.piece[data-id=caption]');
+ if(!caption)return;
+ const headline=board.querySelector('.piece[data-id=headline]');
+ const overflow=piece=>piece&&piece.firstElementChild.scrollHeight>piece.clientHeight+1;
+ if(!overflow(caption)&&!overflow(headline))return;
+ const initial=baseline(board.clientWidth,board.clientHeight).items;
+ const followsAtlas=[caption,headline].filter(Boolean).every(piece=>{
+  const id=piece.dataset.id,box=active.items[id],original=initial[id];
+  return original&&['x','y','w','h'].every(k=>Math.abs(box[k]-original[k])<.1);
+ });
+ const body=caption.firstElementChild;
+ let size=parseFloat(getComputedStyle(body).fontSize);
+ if(!followsAtlas){
+  while(size>12&&overflow(caption)){size=Math.ceil(size)-1;body.style.fontSize=size+'px'}
+  return;
+ }
+ const margin=Math.max(5,Math.round(Math.min(board.clientWidth,board.clientHeight)*.022));
+ const gap=headline?Math.round(Math.max(6,Math.round(margin*1.25))*.85):0;
+ const available=board.clientHeight-2*margin;
+ function measure(piece){
+  const text=piece.firstElementChild;text.style.height='auto';
+  return Math.max(text.offsetHeight,text.scrollHeight)+2;
+ }
+ const titleHeight=headline?measure(headline):0;
+ let bodyHeight=measure(caption);
+ while(titleHeight+gap+bodyHeight>available&&size>12){
+  body.style.fontSize=(size=Math.ceil(size)-1)+'px';
+  bodyHeight=measure(caption);
+ }
+ const top=(board.clientHeight-titleHeight-gap-bodyHeight)/2;
+ if(headline)Object.assign(headline.style,{top:top+'px',height:titleHeight+'px'});
+ Object.assign(caption.style,{top:(top+titleHeight+gap)+'px',height:bodyHeight+'px'});
 }
 function selectPart(id){selected=id;for(const e of board.children)e.classList.toggle('on',e.dataset.id===id);inspector()}
 function inspector(){
