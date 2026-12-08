@@ -1,6 +1,7 @@
 {% assign fields = trmnl.plugin_settings.custom_fields_values %}
+{% assign title_bar_value = fields.title_bar | downcase %}
 {% assign place = fields.location_name | default: 'Selected location' %}
-{% capture tectonic_title_bar %}{% if fields.title_bar == 'yes' %}<div class="title_bar"><span class="title">Tectonic Time Machine</span><span class="instance">{{ place | escape }}</span></div>{% endif %}{% endcapture %}
+{% capture tectonic_title_bar %}{% if title_bar_value == 'true' or title_bar_value == 'yes' %}<div class="title_bar"><span class="title">Tectonic Time Machine</span><span class="instance">{{ place | escape }}</span></div>{% endif %}{% endcapture %}
 {% capture tectonic_panel %}
 <style>
 .layout.tectonic-frame { position:relative; container-type:size; padding:0; flex:1 1 0; min-height:0; }
@@ -29,7 +30,7 @@
 }
 </style>
 <script src="https://tectonic-time-machine.pages.dev/atlas/v1/render-v2.js"></script>
-<div class="tectonic-panel" data-lat="{{ fields.latitude | default: '48.1374' | escape }}" data-lon="{{ fields.longitude | default: '11.5755' | escape }}"
+<div class="tectonic-panel" data-coordinates="{{ fields.lat_lon | strip | escape }}" data-lat="{{ fields.latitude | default: '48.1374' | escape }}" data-lon="{{ fields.longitude | default: '11.5755' | escape }}"
  data-place="{{ place | escape }}" data-direction="{{ fields.direction | downcase | escape }}" data-trail="{{ fields.trail | downcase | escape }}" data-label="{{ fields.location_label | downcase | escape }}"
  data-grid="{{ fields.show_grid | downcase | escape }}" data-equator="{{ fields.show_equator | downcase | escape }}"
  data-continents="{{ fields.continent_labels | downcase | escape }}" data-start="{{ fields.start_date | escape }}" data-offset="{{ trmnl.user.utc_offset | default: 0 | escape }}">
@@ -41,6 +42,7 @@
 (function(panel) {
  const settings=panel.dataset;
  const field=name=>panel.querySelector('.tectonic-'+name);
+ const enabled=(value,fallback)=>value ? ['true','yes'].includes(value) : fallback;
  const rad=Math.PI/180;
  function interval(age,future) {
    if (!age) return 'Holocene';
@@ -96,18 +98,18 @@
        visible=!!point;
      }
    }
-   if(settings.grid!=='no') {
+   if(enabled(settings.grid,true)) {
      g.beginPath();
      for(let lat=-60;lat<=60;lat+=30) if(lat!==0)curve(true,lat);
      for(let lon=-180;lon<180;lon+=30)curve(false,lon);
      g.strokeStyle='rgba(0,0,0,.38)';g.lineWidth=1;g.stroke();
    }
-   if(settings.equator!=='no') {
+   if(enabled(settings.equator,true)) {
      g.beginPath();curve(true,0);g.strokeStyle='#222';g.lineWidth=1.6;
      g.setLineDash([5,3]);g.stroke();g.setLineDash([]);
    }
    g.strokeStyle='#111';g.lineWidth=2;g.beginPath();g.arc(mid,mid,r,0,Math.PI*2);g.stroke();
-   if(settings.trail!=='no') {
+   if(enabled(settings.trail,true)) {
      for(const [color,width] of [['white',4],['black',2]]) {
        g.beginPath();let previous=null;
        for(const s of trail){const p=project(s.lat,s.lon);if(p){if(previous)g.lineTo(...p);else g.moveTo(...p);}previous=p;}
@@ -143,14 +145,16 @@
        g.fillStyle=site?'white':'black';g.fillText(text,x+4,y+h/2,w-8);break;
      }
    }
-   if(settings.label!=='no') label(settings.place,stop.lat,stop.lon,true);
-   if(settings.continents==='yes') if(tex) for(const a of labels) label(a.name,a.lat,a.lon,false);
+   if(enabled(settings.label,true)) label(settings.place,stop.lat,stop.lon,true);
+   if(tex && enabled(settings.continents,false)) for(const a of labels) label(a.name,a.lat,a.lon,false);
    g.beginPath();g.arc(mid,mid,Math.max(3,r*.023),0,2*Math.PI);g.fillStyle='black';g.fill();g.strokeStyle='white';g.lineWidth=2;g.stroke();
  }
  try {
    const {atlas,visibleLabels}=window.tectonicAtlasV2;
    const future=settings.direction==='future';
-   const route=atlas.journey(Number(settings.lat),Number(settings.lon),future);
+   const coords=settings.coordinates ? settings.coordinates.split(',') : [settings.lat,settings.lon];
+   if(coords.length!==2 || coords.some(v=>!v.trim())) throw new RangeError();
+   const route=atlas.journey(Number(coords[0]),Number(coords[1]),future);
    if(!route) throw Error('No plate region matched these coordinates. Try another location.');
    const i=Math.min(dayIndex(),route.steps.length-1),s=route.steps[i];
    let tex=null;

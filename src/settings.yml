@@ -5,22 +5,20 @@ refresh_interval: 60
 no_screen_padding: 'yes'
 framework_version: 3.4.7
 custom_fields:
+- keyname: lat_lon
+  name: Starting location
+  field_type: lat_lon
+  description: Search for a place or enter coordinates to follow that spot through time.
 - keyname: location_name
-  name: Location name
+  name: Name on the map
   field_type: string
-  default: Munich
-- keyname: latitude
-  name: Latitude
-  field_type: string
-  default: '48.1374'
-- keyname: longitude
-  name: Longitude
-  field_type: string
-  default: '11.5755'
+  optional: true
+  description: Give your pin a name, such as Graz or Home, to use on the globe and in the title bar.
 - keyname: start_date
-  name: First day of journey
+  name: First day of the journey
   field_type: date
   default: today
+  description: Choose the day your journey begins, or pick an earlier date to skip ahead a few stops.
 - keyname: direction
   name: Travel direction
   field_type: select
@@ -28,45 +26,34 @@ custom_fields:
   options:
   - Past
   - Future
+  description: Explore reconstructed coastlines in the past or follow your pin into one possible future.
 - keyname: trail
   name: Show trail
-  field_type: select
-  default: 'yes'
-  options:
-  - 'Yes'
-  - 'No'
+  field_type: boolean
+  default: true
+  description: Trace the stops your pin has visited to see how far it has travelled.
 - keyname: location_label
-  name: Label the location
-  field_type: select
-  default: 'yes'
-  options:
-  - 'Yes'
-  - 'No'
+  name: Name beside the pin
+  field_type: boolean
+  default: true
+  description: Show your chosen name beside the pin, or switch it off to leave just the dot.
 - keyname: continent_labels
-  name: Label continents
-  field_type: select
-  default: 'no'
-  options:
-  - 'Yes'
-  - 'No'
+  name: Name the landmasses
+  field_type: boolean
+  default: false
+  description: Add names to visible landmasses when you want help recognising ancient geography.
 - keyname: show_grid
-  name: Show latitude and longitude lines
-  field_type: select
-  default: 'yes'
-  options:
-  - 'Yes'
-  - 'No'
+  name: Latitude and longitude lines
+  field_type: boolean
+  default: true
+  description: Use the 30-degree grid to judge distance and direction, or hide it for a simpler globe.
 - keyname: show_equator
-  name: Show equator
-  field_type: select
-  default: 'yes'
-  options:
-  - 'Yes'
-  - 'No'
+  name: Mark the equator
+  field_type: boolean
+  default: true
+  description: Use a dashed line to see which hemisphere your pin is in, even with the grid off.
 - keyname: title_bar
   name: Show title bar
-  field_type: select
-  default: 'no'
-  options:
-  - 'Yes'
-  - 'No'
+  field_type: boolean
+  default: false
+  description: Add the recipe and location names along the bottom, or leave more room for the globe.
