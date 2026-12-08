@@ -55,7 +55,9 @@ try {
   const anchor = pangaea.anchors[0];
   assert.ok(visibleLabels(pangaea, anchor.lat, anchor.lon).some(p => p.name === "Pangaea"));
   assert.equal(visibleLabels({anchors: [anchor]}, -anchor.lat, anchor.lon + 180).length, 0);
-  assert.deepEqual(visibleLabels(atlas.manifest.maps[55], 0, 0), []);
+  for (const layer of layers) assert.ok(layer.anchors.length, 'Missing anchors at '+layer.age);
+  for (const [age,name] of [[55,'Africa'],[250,'Pangaea'],[400,'Gondwana'],[500,'Laurentia']])
+    assert.ok(atlas.manifest.maps[age].anchors.some(a=>a.name===name));
 } finally {
   server.closeAllConnections();
   server.close();

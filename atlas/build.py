@@ -104,7 +104,6 @@ def build(cache, public):
     out = public / "atlas/v1"
     (out / "maps").mkdir(parents=True, exist_ok=True)
     write_model_and_stories(out)
-    candidates = json.loads(subprocess.check_output(["node", HERE / "reference-points.mjs", out / "model.json"]))
     maps = {}
     with ZipFile(coast) as z, ZipFile(dem) as elevation, tempfile.TemporaryDirectory() as scratch:
         dates = {int(m[1]) for name in z.namelist() if (m := re.fullmatch(r"CS/(\d+)Ma_CS_v7.shp", name))}
@@ -117,21 +116,16 @@ def build(cache, public):
                 kind, grid = "elevation-estimate", relief_grid(elevation, levels[age], scratch)
             if set(np.unique(grid)) != {0, 1, 2}:
                 raise ValueError(f"Unexpected global map at {age} Ma")
-            anchors = []
-            for p in candidates.get(str(age), []):
-                x = int((p["lon"] + 180) * WIDTH / 360) % WIDTH
-                y = min(HEIGHT - 1, int((90 - p["lat"]) * HEIGHT / 180))
-                if np.all(grid[max(0, y-1):y+2, [(x-1) % WIDTH, x, (x+1) % WIDTH]] == 2):
-                    anchors.append(dict(name=p["name"], lat=round(p["lat"], 5), lon=round(p["lon"], 5)))
             filename = f"maps/{age}.png"
             image = Image.fromarray(grid, "P")
             image.putpalette([255, 255, 255, 183, 183, 183, 32, 32, 32])
             image.save(out / filename, bits=2, optimize=True)
-            maps[age] = dict(age=age, kind=kind, file=filename, anchors=anchors)
+            maps[age] = dict(age=age, kind=kind, file=filename, anchors=[])
     write_json(out / "manifest.json", dict(version=1, model="model.json", stories="stories.json",
                credits="credits.txt", width=WIDTH, height=HEIGHT, maps=maps))
     for file in ("client.mjs", "model.mjs", "credits.txt"):
         shutil.copyfile(HERE / file, out / file)
+    subprocess.run(["python3", HERE / "render-assets.py", out], check=True)
     shutil.copyfile(HERE / "index.html", public / "index.html")
     shutil.copyfile(HERE / "_headers", public / "_headers")
 

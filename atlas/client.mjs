@@ -10,6 +10,10 @@ export async function loadAtlas(base = new URL("./", import.meta.url)) {
   };
   const manifest = await read("manifest.json");
   const [encoded, stories] = await Promise.all([read(manifest.model), read(manifest.stories)]);
+  return createAtlas(root, manifest, encoded, stories);
+}
+
+export function createAtlas(root, manifest, encoded, stories) {
   const model = decodeModel(encoded);
   const byAge = {};
   for (const story of stories) byAge[story.age] ??= story;

@@ -28,16 +28,17 @@
  .tectonic-panel {grid-template-columns:42% 1fr;} .tectonic-head {display:none;}
 }
 </style>
+<script src="https://tectonic-time-machine.pages.dev/atlas/v1/render-v2.js"></script>
 <div class="tectonic-panel" data-lat="{{ fields.latitude | default: '48.1374' | escape }}" data-lon="{{ fields.longitude | default: '11.5755' | escape }}"
- data-place="{{ place | escape }}" data-direction="{{ fields.direction | escape }}" data-trail="{{ fields.trail | escape }}" data-label="{{ fields.location_label | escape }}"
+ data-place="{{ place | escape }}" data-direction="{{ fields.direction | downcase | escape }}" data-trail="{{ fields.trail | downcase | escape }}" data-label="{{ fields.location_label | downcase | escape }}"
  data-grid="{{ fields.show_grid | downcase | escape }}" data-equator="{{ fields.show_equator | downcase | escape }}"
- data-continents="{{ fields.continent_labels | escape }}" data-start="{{ fields.start_date | escape }}" data-offset="{{ trmnl.user.utc_offset | default: 0 | escape }}">
+ data-continents="{{ fields.continent_labels | downcase | escape }}" data-start="{{ fields.start_date | escape }}" data-offset="{{ trmnl.user.utc_offset | default: 0 | escape }}">
  <div class="tectonic-map"><canvas aria-label="Reconstructed globe"></canvas></div>
  <div class="tectonic-copy"><div><div class="tectonic-period"></div><div class="tectonic-age"></div><div class="tectonic-unit"></div></div>
  <div class="tectonic-story"><div class="tectonic-head"></div><div class="tectonic-body">Loading the atlas…</div><div class="tectonic-note"></div></div></div>
 </div>
 <script>
-(async function(panel) {
+(function(panel) {
  const settings=panel.dataset;
  const field=name=>panel.querySelector('.tectonic-'+name);
  const rad=Math.PI/180;
@@ -54,9 +55,7 @@
    if (!Number.isFinite(start)) throw Error('Choose a valid first day in recipe settings.');
    return Math.max(0,Math.floor((Date.now()+Number(settings.offset)*1000)/86400000)-Math.floor(start/86400000));
  }
- async function texture(url) {
-   if (!url) return null;
-   const img=new Image();img.crossOrigin='anonymous';img.src=url;await img.decode();
+ function texture(img) {
    const c=document.createElement('canvas');c.width=img.width;c.height=img.height;
    const g=c.getContext('2d');g.drawImage(img,0,0);
    return g.getImageData(0,0,c.width,c.height);
@@ -84,7 +83,7 @@
        const sample=tex.data[4*(row*tex.width+col)];
        value=sample<80?240:sample<230?((x+y)%5===0?108:215):((x+2*y)%7===0?100:178);
       }
-     const i=4*(y*size+x);pixels.data.set([value,value,value,255],i);
+     const i=4*(y*size+x);pixels.data[i]=pixels.data[i+1]=pixels.data[i+2]=value;pixels.data[i+3]=255;
    }
    g.putImageData(pixels,0,0);
    // Project the same meridians and parallels over every map and break at the horizon.
@@ -120,25 +119,41 @@
    function label(text,lat,lon,site) {
      const p=project(lat,lon);if(!p) return;
      const [ax,ay]=p,h=font+6,w=Math.min(size-4,g.measureText(text).width+8);
-     for(const [dx,dy] of [[8,-h-4],[8,5],[-w-8,-h-4],[-w-8,5]]) {
-       const x=Math.max(2,Math.min(size-w-2,ax+dx)),y=Math.max(2,Math.min(size-h-2,ay+dy));
-       if(used.some(([u,v,a,b])=>x<u+a+1&&x+w+1>u&&y<v+b+1&&y+h+1>v))continue;
+     // Closest readable position first. Search both sides and several rows when crowded.
+     const candidates=[];
+     for(let row=0; row<=Math.ceil(size/h); row++) {
+       for(const yOffset of row ? [-row*h,row*h] : [0]) {
+         for(const dx of [8,-w-8,-w/2]) {
+           for(const dy of [-h-5,5]) {
+             const x=Math.max(2,Math.min(size-w-2,ax+dx));
+             const y=Math.max(2,Math.min(size-h-2,ay+dy+yOffset));
+             const endX=Math.max(x,Math.min(x+w,ax)),endY=Math.max(y,Math.min(y+h,ay));
+             const length=Math.hypot(ax-endX,ay-endY);
+             if(length<3 || length>size*.4) continue;
+             candidates.push({x,y,length});
+           }
+         }
+       }
+     }
+     candidates.sort((a,b)=>a.length-b.length);
+     for(const {x,y} of candidates) {
+       if(used.some(([u,v,a,b])=>x<u+a+2&&x+w+2>u&&y<v+b+2&&y+h+2>v))continue;
        used.push([x,y,w,h]);g.strokeStyle='black';g.lineWidth=1;g.beginPath();g.moveTo(ax,ay);g.lineTo(Math.max(x,Math.min(x+w,ax)),Math.max(y,Math.min(y+h,ay)));g.stroke();
        g.fillStyle=site?'black':'white';g.fillRect(x,y,w,h);g.strokeRect(x,y,w,h);
        g.fillStyle=site?'white':'black';g.fillText(text,x+4,y+h/2,w-8);break;
      }
    }
    if(settings.label!=='no') label(settings.place,stop.lat,stop.lon,true);
-   if(settings.continents==='yes') for(const a of labels) label(a.name,a.lat,a.lon,false);
+   if(settings.continents==='yes') if(tex) for(const a of labels) label(a.name,a.lat,a.lon,false);
    g.beginPath();g.arc(mid,mid,Math.max(3,r*.023),0,2*Math.PI);g.fillStyle='black';g.fill();g.strokeStyle='white';g.lineWidth=2;g.stroke();
  }
  try {
-   const {loadAtlas,visibleLabels}=await import('https://tectonic-time-machine.pages.dev/atlas/v1/client.mjs');
+   const {atlas,visibleLabels}=window.tectonicAtlasV2;
    const future=settings.direction==='future';
-   const atlas=await loadAtlas(), route=atlas.journey(Number(settings.lat),Number(settings.lon),future);
+   const route=atlas.journey(Number(settings.lat),Number(settings.lon),future);
    if(!route) throw Error('No plate region matched these coordinates. Try another location.');
    const i=Math.min(dayIndex(),route.steps.length-1),s=route.steps[i];
-   const tex=await texture(s.mapUrl);
+   let tex=null;
    field('period').textContent=interval(s.age,future);field('age').textContent=s.age;
    field('unit').textContent=s.age?(future?'million years ahead':'million years ago'):'present day';
    field('head').textContent=s.caption.title;field('body').textContent=s.caption.body;
@@ -150,7 +165,26 @@
      while(field('copy').scrollHeight>panel.clientHeight && font>11){font--;story.style.fontSize=font+'px';}
      paint();
    }
-   fit(); new ResizeObserver(fit).observe(panel);document.fonts.ready.then(fit);
+   let lastGeometry='';
+   function fitIfChanged() {
+     const key=[panel.clientWidth,panel.clientHeight,field('map').clientWidth,field('map').clientHeight].join('/');
+     if(key===lastGeometry)return;
+     lastGeometry=key;
+     fit();
+   }
+   fitIfChanged();
+   new ResizeObserver(fitIfChanged).observe(panel);
+   if(document.fonts.status==='loading')document.fonts.ready.then(fit);
+   if(s.mapUrl) {
+     const img=new Image();
+     img.crossOrigin='anonymous';
+     img.onload=()=>{
+       try { tex=texture(img);paint(); }
+       catch { field('note').textContent='Coastline unavailable'; }
+     };
+     img.onerror=()=>{field('note').textContent='Coastline unavailable';};
+     img.src=s.mapUrl;
+   }
  }catch(e){field('body').textContent=e instanceof RangeError?'Check latitude and longitude in recipe settings.':e.message.startsWith('No plate')||e.message.startsWith('Choose a valid')?e.message:'The atlas could not be loaded. Try refreshing this recipe.';}
 })(document.currentScript.previousElementSibling);
 </script>
