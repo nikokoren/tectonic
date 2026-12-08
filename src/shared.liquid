@@ -82,10 +82,28 @@
        const row=Math.min(tex.height-1,Math.floor((90-lat)*tex.height/180));
        const sample=tex.data[4*(row*tex.width+col)];
        value=sample<80?240:sample<230?((x+y)%5===0?108:215):((x+2*y)%7===0?100:178);
-     } else if(Math.abs(lat/15-Math.round(lat/15))<.035 || Math.abs(lon/15-Math.round(lon/15))<.035) value=158;
+      }
      const i=4*(y*size+x);pixels.data.set([value,value,value,255],i);
    }
-   g.putImageData(pixels,0,0);g.strokeStyle='#111';g.lineWidth=2;g.beginPath();g.arc(mid,mid,r,0,Math.PI*2);g.stroke();
+   g.putImageData(pixels,0,0);
+   // Project the same meridians and parallels over every map and break at the horizon.
+   function curve(parallel, fixed) {
+     let visible=false;
+     const limit=parallel?180:90;
+     for(let t=-limit;t<=limit;t++) {
+       const point=parallel?project(fixed,t):project(t,fixed);
+       if(point){if(visible)g.lineTo(...point);else g.moveTo(...point);}
+       visible=!!point;
+     }
+   }
+   const spacing=size<220?30:10;
+   g.beginPath();
+   for(let lat=-90+spacing;lat<90;lat+=spacing) if(lat!==0)curve(true,lat);
+   for(let lon=-180;lon<180;lon+=spacing)curve(false,lon);
+   g.strokeStyle='rgba(0,0,0,.38)';g.lineWidth=1;g.stroke();
+   g.beginPath();curve(true,0);g.strokeStyle='#222';g.lineWidth=1.6;
+   g.setLineDash([5,3]);g.stroke();g.setLineDash([]);
+   g.strokeStyle='#111';g.lineWidth=2;g.beginPath();g.arc(mid,mid,r,0,Math.PI*2);g.stroke();
    if(settings.trail!=='no') {
      for(const [color,width] of [['white',4],['black',2]]) {
        g.beginPath();let previous=null;
