@@ -1,0 +1,28 @@
+# Renderer and publication handoff, 8 December 2026
+
+## What the device receives
+
+TRMNL generates a single screen image from the recipe. Firmware uses the Display API to obtain its image URL. The device never executes Shared Liquid, atlas JavaScript or the coastline image handler. A picture containing “Loading the atlas…” or a globe without coastlines can therefore be a **complete download of an incomplete server capture**. A later canvas repaint cannot change the image on the device. Device download latency is a separate stage. [TRMNL Display API](https://docs.trmnl.com/go/private-api/screens)
+
+## What is live
+
+The static atlas is deployed at [Cloudflare Pages](https://tectonic-time-machine.pages.dev). This project uses direct upload and has no Git connection. The [private TRMNL recipe](https://trmnl.com/plugin_settings/563122/markup/edit?size=markup_shared) has the Shared template from [4fa794b](https://github.com/nikokoren/tectonic/commit/4fa794b3834b7ef08d6e65ab1325f7608435a26f). A GitHub push alone does not deploy this setup. Regenerate the bundle and manifest, run the atlas checks, deploy the contents of public/ to the existing Pages project, then sync the Shared template. The build commands and model credits are in the [atlas guide](../atlas/README.md).
+
+The original template used a dynamic import, fetched the manifest, model and stories, then waited for the map image to decode before setting any caption text. That ordering made a placeholder capture possible. The exact cause and capture time of the reported failures were never measured.
+
+The revised template uses one parser-blocking classic script containing the model, captions, anchors and route logic (1.63 MB uncompressed, about 579 kB with local gzip). It computes the current stop, sets the text and paints the grid, pin and optional trail. For a mapped stop it then requests one PNG. The image load handler reads the pixels, reprojects the coastline and draws the enabled labels. There is still a period when the caption is present and the coastline is absent. If the image fails, the panel adds “Coastline unavailable”. Neither a blocking script nor an image load handler establishes when TRMNL's production screenshot service captures the canvas. No device transfer speed or guaranteed capture deadline has been established.
+
+## Evidence and remaining test
+
+- Local Chromium loaded the template with a deliberate 650 ms delay on the coastline. Captions were present by DOMContentLoaded and map labels were drawn by window load in five Munich cases (0, 55, 250, 400 and 500 Ma, spanning full, strip, small and portrait sizes). Total local page-load times were approximately 0.79 to 0.89 seconds. These timings include the injected delay and are specific to the local harness.
+- The private editor showed the 220 Ma Triassic caption across all four layouts, saved the updated template, and reported no issues. The editor preview and an actual on-device screen are separate checks. No production capture series, failure rate, or physical-device result was obtained.
+- First reproduce on the private plugin at **220 Ma in the past**, with continent labels on. A complete Munich frame should have the dated caption, textured coastline, location pin and Pangaea label. Verify the small and full layouts. Future frames and an irregular endpoint without a dated map intentionally have no coastline and make poor diagnostic cases.
+- Trigger fresh screen generations. Record the layout, stop, generation time and whether each **generated bitmap** contains the caption, coastline and expected label. Compare a bitmap to the physical X at the matching refresh. Use the actual image from the Display API if available. Keep device access tokens and signed image URLs out of this repository. A partial bitmap implicates the upstream render. If the bitmap is complete, verify the displayed frame identity, device refresh and transfer separately.
+- If partial captures persist, prepare the complete globe **before** TRMNL starts capture. One option is a polling endpoint that computes the stop, renders and caches the complete globe, and only then returns caption fields plus the URL of that finished image. Render it as an ordinary image in Liquid. This removes the late canvas repaint, though image delivery and screenshot timing still require verification. If the requirement is strictly a complete frame or the previous complete frame, evaluate serving an already composed screen image and confirm compatibility with mashups, orientations and installation settings before changing architecture. This is proposed follow-up work.
+
+## Other project state
+
+- Continent anchors now cover all 109 past and present five-million-year maps. Each candidate must lie on land in the dated raster. Only visible anchors can be labelled. The location label gets priority, followed by nearby non-overlapping callout boxes. Some stops label continental interiors during breakup. Future stops show projected positions only.
+- Current UI includes the optional grid, independent equator, location label, continent labels and native bottom title bar. The grid uses 30-degree spacing.
+- Ancient neighbours is a [reproducible coverage trial](../trials/neighbours/README.md) with 35 reference cities, including Graz, Rome and Quito. It has not been integrated into everyday captions. The trial reserves every dated science slot. The editorial decision for production allows an especially strong encounter to replace a dated science story.
+- The live recipe is private. The [publication checklist](recipe-brief.md#publication-status) records the remaining device validation and marketplace work.

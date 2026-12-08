@@ -6,6 +6,8 @@ A TRMNL recipe concept. Enter a location, start on present-day Earth, and follow
 
 ## Start here
 
+- [Current deployment, incomplete-screen diagnosis and Codex handoff](docs/renderer-handoff.md)
+
 - [Approved design and publication checklist](docs/recipe-brief.md)
 - [Science captions through 540 million years ago, with sources](docs/science-stories.md)
 - [Try your own coordinates in the offline final-stop preview](prototypes/your-ending.html)
@@ -13,4 +15,4 @@ A TRMNL recipe concept. Enter a location, start on present-day Earth, and follow
 - [Worldwide coordinate tests, local endings, and model limits](docs/model-notes.md)
 - [Globe prototype, caption reviewers, and sample screens](prototypes/README.md)
 
-The early prototypes carry the working title *Before Here*. This repository currently contains the design and editorial prototypes. The public TRMNL recipe and hosting setup are still to be built.
+The early prototypes carry the working title *Before Here*. The repository also contains the deployed static atlas and the four layouts for the private TRMNL recipe. Marketplace publication is pending.
