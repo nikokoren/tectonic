@@ -11,9 +11,10 @@ City and origin rows contain name, latitude, longitude and GeoNames ID. Coordina
 | Catalogue | Radius | Routes with a close approach | Routes with a screen | Screens |
 |---:|---:|---:|---:|---:|
 | 18 | 750 | 2 | 2 | 2 |
-| 32 | 500 | 0 | 0 | 0 |
 | 32 | 750 | 2 | 2 | 2 |
-| 32 | 1000 | 4 | 4 | 4 |
+| 35 | 500 | 0 | 0 | 0 |
+| 35 | 750 | 2 | 2 | 2 |
+| 35 | 1000 | 4 | 4 | 4 |
 
 ### All routes at 750 km
 
@@ -62,9 +63,10 @@ Distances in each encounter are rounded to the nearest 10 km, reconstructed / mo
 | Catalogue | Radius | Routes with a close approach | Routes with a screen | Screens |
 |---:|---:|---:|---:|---:|
 | 18 | 750 | 1 | 1 | 1 |
-| 32 | 500 | 1 | 1 | 1 |
 | 32 | 750 | 1 | 1 | 1 |
-| 32 | 1000 | 2 | 2 | 2 |
+| 35 | 500 | 1 | 1 | 1 |
+| 35 | 750 | 1 | 1 | 1 |
+| 35 | 1000 | 2 | 2 | 2 |
 
 ### All routes at 750 km
 

@@ -56,7 +56,7 @@ for (const future of [false,true]) {
   const cities = refs.map(row=>track(row,future));
   const routes = origins.map(row=>track(row,future));
   report.push('## '+direction,'','| Catalogue | Radius | Routes with a close approach | Routes with a screen | Screens |','|---:|---:|---:|---:|---:|');
-  for (const [count,radius] of [[18,750],[32,500],[32,750],[32,1000]]) {
+  for (const [count,radius] of [[18,750],[32,750],[refs.length,500],[refs.length,750],[refs.length,1000]]) {
     const results = routes.map(o=>evaluate(o,cities.slice(0,count),future,radius));
     report.push('| '+[count,radius,results.filter(r=>r.geometric).length,results.filter(r=>r.shown.length).length,results.flatMap(r=>r.shown).length].join(' | ')+' |');
   }
