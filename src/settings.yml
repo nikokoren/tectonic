@@ -1,4 +1,5 @@
 name: Tectonic Time Machine
+description: Follow the ground beneath your feet through Earth’s past or possible future, five million years each day.
 strategy: static
 static_data: '{}'
 refresh_interval: 60
@@ -30,36 +31,43 @@ custom_fields:
 - keyname: trail
   name: Show trail
   field_type: boolean
+  group: Display
   default: true
   description: Trace the stops your pin has visited to see how far it has travelled.
 - keyname: location_label
   name: Name beside the pin
   field_type: boolean
+  group: Display
   default: true
   description: Show your chosen name beside the pin, or switch it off to leave just the dot.
 - keyname: continent_labels
   name: Name the landmasses
   field_type: boolean
+  group: Display
   default: false
   description: Add names to visible landmasses when you want help recognising ancient geography.
 - keyname: show_grid
   name: Latitude and longitude lines
   field_type: boolean
+  group: Display
   default: true
   description: Use the 30-degree grid to judge distance and direction, or hide it for a simpler globe.
 - keyname: show_equator
   name: Mark the equator
   field_type: boolean
+  group: Display
   default: true
   description: Use a dashed line to see which hemisphere your pin is in, even with the grid off.
 - keyname: globe_legend
   name: Globe legend
   field_type: boolean
+  group: Display
   default: false
   description: Show a key beneath the globe to tell land, submerged shelf and deep ocean apart.
 - keyname: title_bar
   name: Show title bar
   field_type: boolean
+  group: Display
   default: false
   description: Add the recipe and location names along the bottom, or leave more room for the globe.
 - keyname: author_bio
