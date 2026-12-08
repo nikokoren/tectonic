@@ -52,6 +52,11 @@ custom_fields:
   field_type: boolean
   default: true
   description: Use a dashed line to see which hemisphere your pin is in, even with the grid off.
+- keyname: globe_legend
+  name: Globe legend
+  field_type: boolean
+  default: false
+  description: Show a key beneath the globe to tell land, submerged shelf and deep ocean apart.
 - keyname: title_bar
   name: Show title bar
   field_type: boolean
