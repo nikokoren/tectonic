@@ -38,7 +38,7 @@
 </style>
 <script src="https://tectonic-time-machine.pages.dev/atlas/v1/render-v2.js"></script>
 <div class="tectonic-panel" data-coordinates="{{ fields.lat_lon | strip | escape }}" data-lat="{{ fields.latitude | default: '48.1374' | escape }}" data-lon="{{ fields.longitude | default: '11.5755' | escape }}"
- data-place="{{ place | escape }}" data-direction="{{ fields.direction | downcase | escape }}" data-trail="{{ fields.trail | downcase | escape }}" data-label="{{ fields.location_label | downcase | escape }}"
+ data-location-name="{{ fields.location_name | strip | escape }}" data-place="{{ place | escape }}" data-direction="{{ fields.direction | downcase | escape }}" data-trail="{{ fields.trail | downcase | escape }}" data-label="{{ fields.location_label | downcase | escape }}"
  data-grid="{{ fields.show_grid | downcase | escape }}" data-equator="{{ fields.show_equator | downcase | escape }}"
  data-legend="{{ fields.globe_legend | downcase | escape }}" data-continents="{{ fields.continent_labels | downcase | escape }}" data-start="{{ fields.start_date | escape }}" data-offset="{{ trmnl.user.utc_offset | default: 0 | escape }}">
  <div class="tectonic-map"><div class="tectonic-stack"><canvas class="tectonic-globe" aria-label="Reconstructed globe"></canvas><div class="tectonic-key description" aria-label="Globe legend" hidden><span><canvas width="12" height="8" aria-hidden="true"></canvas>Land</span><span><canvas width="12" height="8" aria-hidden="true"></canvas>Shelf</span><span><canvas width="12" height="8" aria-hidden="true"></canvas>Deep ocean</span></div></div></div>
@@ -205,7 +205,7 @@
    const future=settings.direction==='future';
    const coords=settings.coordinates ? settings.coordinates.split(',') : [settings.lat,settings.lon];
    if(coords.length!==2 || coords.some(v=>!v.trim())) throw new RangeError();
-   const route=atlas.journey(Number(coords[0]),Number(coords[1]),future);
+   const route=atlas.journey(Number(coords[0]),Number(coords[1]),future,settings.locationName);
    if(!route) throw Error('No plate region matched these coordinates. Try another location.');
    const i=Math.min(dayIndex(),route.steps.length-1),s=route.steps[i];
    let tex=null;

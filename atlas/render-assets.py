@@ -12,6 +12,8 @@ here = Path(__file__).parent
 manifest_file = out / "manifest.json"
 manifest = json.loads(manifest_file.read_text())
 manifest["referenceCities"] = json.loads((here.parent / "trials/neighbours/cities.json").read_text())
+manifest["futureCaptions"] = json.loads(subprocess.check_output(
+    ["node", here / "future-stories.mjs", out / "model.json"]))
 for direction, layers in [("past", manifest["maps"]), ("future", manifest.get("futureMaps", {}))]:
     candidates = json.loads(subprocess.check_output(["node", here / "reference-points.mjs", out / "model.json", direction]))
     for age, layer in layers.items():

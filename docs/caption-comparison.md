@@ -122,54 +122,54 @@ Every stop from the shipped renderer. Central Pacific is 0° N, 140° W.
 | Million years | Munich | Portland | Central Pacific |
 |---:|---|---|---|
 | 0 | **Your starting point** Each day, follow this spot five million years farther into one possible future. | **Your starting point** Each day, follow this spot five million years farther into one possible future. | **Your story ends here** The projection gives this spot a position only on the modern map. Choose a different location in the recipe settings to start a new journey. |
-| 5 | **Projected position** 48.1°N, 12°E | **Projected position** 46.4°N, 126.2°W |  |
-| 10 | **Projected position** 48°N, 12.4°E | **Projected position** 47.2°N, 129.8°W |  |
-| 15 | **Projected position** 47.9°N, 12.7°E | **Projected position** 47.8°N, 133.4°W |  |
-| 20 | **Projected position** 47.8°N, 13°E | **Far from home** On this map your pin would be about 1,100 kilometres from its present coordinates. |  |
+| 5 | **Listening to bedrock** A GPS receiver bolted to bedrock moves along with the plate. Years of readings reveal motion too slow to see in a single day. | **Listening to bedrock** A GPS receiver bolted to bedrock moves along with the plate. Years of readings reveal motion too slow to see in a single day. |  |
+| 10 | **Australia heads north** The ground beneath Perth would already be closer to Beijing. The gap on this map is about 6,900 km, down from 8,000 km today. | **Australia heads north** The ground beneath Perth would already be closer to Beijing. The gap on this map is about 6,900 km, down from 8,000 km today. |  |
+| 15 | **A compass baked into rock** As lava cools, magnetic minerals record the direction of Earth’s magnetic field. A piece of ocean floor can keep that reading long after the field reverses. | **A compass baked into rock** As lava cools, magnetic minerals record the direction of Earth’s magnetic field. A piece of ocean floor can keep that reading long after the field reverses. |  |
+| 20 | **An equatorial city heads north** Quito sits almost on the equator today. In this scenario its patch of Ecuador would already be at 5.1° north. | **Far from home** On this map your pin would be about 1,100 kilometres from its present coordinates. |  |
 | 25 | **Projected position** 47.6°N, 13.3°E | **Projected position** 48.9°N, 141°W |  |
-| 30 | **Projected position** 47.5°N, 13.5°E | **Projected position** 49.3°N, 144.9°W |  |
-| 35 | **Projected position** 47.3°N, 13.6°E | **Projected position** 49.5°N, 148.8°W |  |
-| 40 | **Projected position** 47.2°N, 13.7°E | **Projected position** 49.6°N, 152.7°W |  |
+| 30 | **Across the South Atlantic** Stand at Rio de Janeiro today and Accra is about 5,600 km away across the Atlantic. This map would put their two patches of ground 6,800 km apart. | **Across the South Atlantic** Stand at Rio de Janeiro today and Accra is about 5,600 km away across the Atlantic. This map would put their two patches of ground 6,800 km apart. |  |
+| 35 | **A trail of extinct volcanoes** The Hawaiian Islands are the visible end of a much longer chain. Older volcanoes trail away beneath the Pacific, recording the plate’s passage over a hotspot. | **A trail of extinct volcanoes** The Hawaiian Islands are the visible end of a much longer chain. Older volcanoes trail away beneath the Pacific, recording the plate’s passage over a hotspot. |  |
+| 40 | **Chicago north of the 49th parallel** Chicago lies at 41.9° north today. This projection puts the ground beneath the city at 50.2° north, farther north than the modern US border along the 49th parallel. | **Chicago north of the 49th parallel** Chicago lies at 41.9° north today. This projection puts the ground beneath the city at 50.2° north, farther north than the modern US border along the 49th parallel. |  |
 | 45 | **Projected position** 47°N, 13.8°E | **Projected position** 49.7°N, 156.6°W |  |
-| 50 | **Still close to home** After 50 million years, this projection puts your pin about 220 kilometres from its starting point. | **Projected position** 49.6°N, 160.6°W |  |
-| 55 | **Projected position** 46.7°N, 13.7°E | **Far from home** On this map your pin would be about 3,100 kilometres from its present coordinates. |  |
-| 60 | **Projected position** 46.5°N, 13.6°E | **Projected position** 49.1°N, 168.3°W |  |
-| 65 | **Projected position** 46.3°N, 13.5°E | **Projected position** 48.7°N, 172.1°W |  |
-| 70 | **Projected position** 46.2°N, 13.2°E | **Projected position** 48.2°N, 175.8°W |  |
-| 75 | **Projected position** 46°N, 13°E | **Projected position** 47.6°N, 179.4°W |  |
-| 80 | **Projected position** 46.5°N, 13.2°E | **Projected position** 46.9°N, 177°E |  |
-| 85 | **Projected position** 46.9°N, 13.4°E | **Projected position** 46.2°N, 173.5°E |  |
-| 90 | **Projected position** 47.4°N, 13.6°E | **Projected position** 45.4°N, 170.1°E |  |
-| 95 | **Projected position** 47.8°N, 13.8°E | **Projected position** 44.5°N, 166.7°E |  |
-| 100 | **Projected position** 48.3°N, 14°E | **Projected position** 43.5°N, 163.5°E |  |
-| 105 | **Projected position** 48.7°N, 14.3°E | **Projected position** 43.3°N, 168.5°E |  |
-| 110 | **Projected position** 49.1°N, 14.6°E | **Projected position** 42.8°N, 173.4°E |  |
-| 115 | **Projected position** 49.5°N, 14.9°E | **Projected position** 42.3°N, 178.2°E |  |
-| 120 | **Projected position** 50°N, 15.2°E | **Projected position** 41.6°N, 177.1°W |  |
-| 125 | **Projected position** 50.4°N, 15.5°E | **Projected position** 40.9°N, 172.4°W |  |
-| 130 | **Projected position** 50.8°N, 15.9°E | **Projected position** 40.1°N, 167.9°W |  |
-| 135 | **Projected position** 51.2°N, 16.2°E | **Projected position** 39.3°N, 163.4°W |  |
-| 140 | **Projected position** 51.6°N, 16.6°E | **Projected position** 38.4°N, 159.1°W |  |
-| 145 | **Projected position** 52°N, 17°E | **Projected position** 37.4°N, 154.8°W |  |
-| 150 | **Projected position** 52.4°N, 17.5°E | **Projected position** 36.5°N, 150.6°W |  |
-| 155 | **Projected position** 52.7°N, 17.9°E | **Projected position** 35.6°N, 146.5°W |  |
-| 160 | **Projected position** 53.1°N, 18.4°E | **Projected position** 34.6°N, 142.4°W |  |
-| 165 | **Projected position** 53.5°N, 18.9°E | **Projected position** 33.7°N, 138.4°W |  |
-| 170 | **Projected position** 53.8°N, 19.4°E | **Projected position** 32.8°N, 134.5°W |  |
-| 175 | **Projected position** 54.1°N, 19.9°E | **Projected position** 31.9°N, 130.5°W |  |
-| 180 | **Projected position** 54.5°N, 20.5°E | **Projected position** 31°N, 126.7°W |  |
-| 185 | **Projected position** 54.8°N, 21.1°E | **Projected position** 30.2°N, 122.8°W |  |
-| 190 | **Far from home** On this map your pin would be about 1,000 kilometres from its present coordinates. | **Projected position** 29.4°N, 118.9°W |  |
-| 195 | **Projected position** 55.4°N, 22.3°E | **Projected position** 28.6°N, 115.1°W |  |
+| 50 | **Still close to home** After 50 million years, the ground at Munich would lie about 220 kilometres from its starting point. That’s roughly twice the distance from Munich to Salzburg as the crow flies. | **Peru reaches the equator** The ground beneath Lima would have moved from 12° south to 0.2° north. The equator would run close to the site of Peru’s modern capital. |  |
+| 55 | **A ship that drilled through the seabed** The Glomar Challenger drilled into the deep ocean floor. Samples from farther away from a spreading ridge turned out to be older, just as a growing ocean floor would require. | **Far from home** On this map your pin would be about 3,100 kilometres from its present coordinates. |  |
+| 60 | **Across the Indian Ocean** Today about 7,300 km separate Mumbai and Perth. In this scenario the ground beneath the two cities would be about 6,400 km apart. | **Across the Indian Ocean** Today about 7,300 km separate Mumbai and Perth. In this scenario the ground beneath the two cities would be about 6,400 km apart. |  |
+| 65 | **Projected position** 46.3°N, 13.5°E | **A ship that drilled through the seabed** The Glomar Challenger drilled into the deep ocean floor. Samples from farther away from a spreading ridge turned out to be older, just as a growing ocean floor would require. |  |
+| 70 | **Fossils on opposite shores** Mesosaurus fossils turn up in both southern Africa and South America. Put the continents back together and the two fossil regions meet. | **Projected position** 48.2°N, 175.8°W |  |
+| 75 | **Sydney on the equator** Sydney and Cape Town share almost the same latitude today. On this map the ground beneath Sydney would sit at 0.5° north, almost on the equator. | **Sydney on the equator** Sydney and Cape Town share almost the same latitude today. On this map the ground beneath Sydney would sit at 0.5° north, almost on the equator. |  |
+| 80 | **Projected position** 46.5°N, 13.2°E | **Fossils on opposite shores** Mesosaurus fossils turn up in both southern Africa and South America. Put the continents back together and the two fossil regions meet. |  |
+| 85 | **India changes latitude** At 5.6° north, the ground beneath Mumbai would be much closer to the equator than it is today. Modern Mumbai lies at 19.1° north. | **India changes latitude** At 5.6° north, the ground beneath Mumbai would be much closer to the equator than it is today. Modern Mumbai lies at 19.1° north. |  |
+| 90 | **Mountains under the Atlantic** Echo soundings revealed a mountain chain running down the Atlantic seafloor. Along its crest, the plates pull apart and new ocean crust forms. | **Projected position** 45.4°N, 170.1°E |  |
+| 95 | **Projected position** 47.8°N, 13.8°E | **Mountains under the Atlantic** Echo soundings revealed a mountain chain running down the Atlantic seafloor. Along its crest, the plates pull apart and new ocean crust forms. |  |
+| 100 | **A wider South Atlantic** The ground beneath Cape Town and Buenos Aires would be about 10,900 km apart. Today the distance between them is about 6,900 km. | **A wider South Atlantic** The ground beneath Cape Town and Buenos Aires would be about 10,900 km apart. Today the distance between them is about 6,900 km. |  |
+| 105 | **Earthquakes draw a cross section** Near some ocean trenches, earthquakes get deeper in one direction. Plot their depths and the line of quakes traces a slab of ocean floor sinking beneath another plate. | **Projected position** 43.3°N, 168.5°E |  |
+| 110 | **Brazil turns south** Ten million years earlier in this scenario, the ground beneath Rio lay at 1.3° south. This map puts it back at 5.6° south, heading away from the equator. | **Brazil turns south** Ten million years earlier in this scenario, the ground beneath Rio lay at 1.3° south. This map puts it back at 5.6° south, heading away from the equator. |  |
+| 115 | **Projected position** 49.5°N, 14.9°E | **Earthquakes draw a cross section** Near some ocean trenches, earthquakes get deeper in one direction. Plot their depths and the line of quakes traces a slab of ocean floor sinking beneath another plate. |  |
+| 120 | **Matching stripes across a ridge** Tow a magnetometer across a spreading ridge and it picks up bands of alternating magnetism. The same sequence appears on both sides, where new crust formed in pairs. | **Projected position** 41.6°N, 177.1°W |  |
+| 125 | **The Atlantic gap narrows again** On the 100-million-year map, the sites of Boston and Dakar were about 7,700 km apart. In the next 25 million years that gap would shrink to about 6,400 km. | **The Atlantic gap narrows again** On the 100-million-year map, the sites of Boston and Dakar were about 7,700 km apart. In the next 25 million years that gap would shrink to about 6,400 km. |  |
+| 130 | **Reading the youngest islands** At one end of the Hawaiian chain, volcanoes are still building islands. Farther along it, the rocks are older. Their ages help geologists work out which way the Pacific Plate moved. | **Matching stripes across a ridge** Tow a magnetometer across a spreading ridge and it picks up bands of alternating magnetism. The same sequence appears on both sides, where new crust formed in pairs. |  |
+| 135 | **Projected position** 51.2°N, 16.2°E | **Reading the youngest islands** At one end of the Hawaiian chain, volcanoes are still building islands. Farther along it, the rocks are older. Their ages help geologists work out which way the Pacific Plate moved. |  |
+| 140 | **Back across the equator** In this scenario the ground beneath Quito would reach 17.9° north before turning south. At this stop it would be at 1.2° south. | **Back across the equator** In this scenario the ground beneath Quito would reach 17.9° north before turning south. At this stop it would be at 1.2° south. |  |
+| 145 | **The same fossil leaves on distant continents** Fossil leaves of Glossopteris turn up on continents as far apart as India and Antarctica. On a reconstruction of Gondwana, the scattered finds line up. | **Projected position** 37.4°N, 154.8°W |  |
+| 150 | **London moves north** London is at 51.5° north on a modern globe. In this scenario the ground beneath it would reach 60.4° north, farther north than modern Edinburgh. | **London moves north** London is at 51.5° north on a modern globe. In this scenario the ground beneath it would reach 60.4° north, farther north than modern Edinburgh. |  |
+| 155 | **Projected position** 52.7°N, 17.9°E | **The same fossil leaves on distant continents** Fossil leaves of Glossopteris turn up on continents as far apart as India and Antarctica. On a reconstruction of Gondwana, the scattered finds line up. |  |
+| 160 | **How fast did the seabed grow?** Find a magnetic stripe of known age and measure its distance from the ridge. Those two measurements give the average speed at which that side of the seabed moved away. | **Projected position** 34.6°N, 142.4°W |  |
+| 165 | **A longer way across the Pacific** The shortest route between Vancouver and Tokyo today is about 7,600 km. Between their projected sites on this globe it would be about 13,100 km. | **A longer way across the Pacific** The shortest route between Vancouver and Tokyo today is about 7,600 km. Between their projected sites on this globe it would be about 13,100 km. |  |
+| 170 | **Projected position** 53.8°N, 19.4°E | **How fast did the seabed grow?** Find a magnetic stripe of known age and measure its distance from the ridge. Those two measurements give the average speed at which that side of the seabed moved away. |  |
+| 175 | **Tokyo changes hemispheres** Modern Tokyo lies at 35.7° north. This map puts its patch of Japan just across the equator at 0.7° south. | **Tokyo changes hemispheres** Modern Tokyo lies at 35.7° north. This map puts its patch of Japan just across the equator at 0.7° south. |  |
+| 180 | **Why old ocean floor is rare** Ocean crust forms at spreading ridges. At trenches it can sink back into the mantle, taking part of the record of ancient plate motion with it. | **Projected position** 31°N, 126.7°W |  |
+| 185 | **Almost opposite sides of Earth** The sites of Mexico City and Tokyo would be about 19,000 km apart. Halfway around the globe is roughly 20,000 km. | **Almost opposite sides of Earth** The sites of Mexico City and Tokyo would be about 19,000 km apart. Halfway around the globe is roughly 20,000 km. |  |
+| 190 | **Far from home** On this map your pin would be about 1,000 kilometres from its present coordinates. | **Why old ocean floor is rare** Ocean crust forms at spreading ridges. At trenches it can sink back into the mantle, taking part of the record of ancient plate motion with it. |  |
+| 195 | **The equator reaches eastern India** The ground beneath Kolkata would lie at the equator, close to the equator. On a modern globe the city is at 22.6° north. | **The equator reaches eastern India** The ground beneath Kolkata would lie at the equator, close to the equator. On a modern globe the city is at 22.6° north. |  |
 | 200 | **Projected position** 55.7°N, 22.9°E | **Projected position** 27.9°N, 111.3°W |  |
-| 205 | **Projected position** 56°N, 23.6°E | **Projected position** 27.2°N, 107.5°W |  |
-| 210 | **Projected position** 56.3°N, 24.3°E | **Projected position** 26.6°N, 103.7°W |  |
-| 215 | **Projected position** 56.5°N, 25°E | **Projected position** 26°N, 99.9°W |  |
+| 205 | **An equatorial latitude for Beijing** On a globe of Earth today, Beijing is at 39.9° north. This scenario would bring the ground beneath it to 0.7° north. | **An equatorial latitude for Beijing** On a globe of Earth today, Beijing is at 39.9° north. This scenario would bring the ground beneath it to 0.7° north. |  |
+| 210 | **A bend beneath the Pacific** The Hawaiian chain of volcanoes makes a sharp bend beneath the ocean. The two arms preserve different directions of motion between the plate and the hotspot. | **A bend beneath the Pacific** The Hawaiian chain of volcanoes makes a sharp bend beneath the ocean. The two arms preserve different directions of motion between the plate and the hotspot. |  |
+| 215 | **West Africa closer to New England** The sites of Dakar and Boston would be about 2,500 km apart. That is less than half their present separation of roughly 5,900 km. | **West Africa closer to New England** The sites of Dakar and Boston would be about 2,500 km apart. That is less than half their present separation of roughly 5,900 km. |  |
 | 220 | **Projected position** 56.8°N, 25.7°E | **Projected position** 25.5°N, 96.1°W |  |
-| 225 | **Projected position** 57°N, 26.4°E | **Projected position** 24.9°N, 92.3°W |  |
-| 230 | **Projected position** 57.2°N, 27.2°E | **Projected position** 24.4°N, 88.4°W |  |
-| 235 | **Projected position** 57.4°N, 28°E | **Projected position** 24°N, 84.6°W |  |
+| 225 | **Senegal far to the north** Dakar is at 14.7° north today. At 57.2° north in this scenario, its ground would lie farther north than Edinburgh does today. | **A familiar latitude** At 24.9°N, the ground at Portland would share almost the same latitude as Karachi does today. |  |
+| 230 | **A clue older than satellites** Long before GPS, geologists compared rocks on opposite sides of the Atlantic. Matching rocks and fossils gave them a way to test how the continents once fitted together. | **A clue older than satellites** Long before GPS, geologists compared rocks on opposite sides of the Atlantic. Matching rocks and fossils gave them a way to test how the continents once fitted together. |  |
+| 235 | **The equator reaches the Cape** Cape Town stands at 33.9° south today. Its patch of southern Africa would lie at 0.6° north on this map. | **The equator reaches the Cape** Cape Town stands at 33.9° south today. Its patch of southern Africa would lie at 0.6° north on this map. |  |
 | 240 | **Projected position** 57.6°N, 28.8°E | **Projected position** 23.5°N, 80.8°W |  |
-| 245 | **Projected position** 57.8°N, 29.6°E | **Projected position** 23.1°N, 76.9°W |  |
+| 245 | **Almost back to Sydney’s latitude** The ground beneath Sydney was near the equator on the 75-million-year map. By this stop it would be at 32.3° south, close to its modern latitude of 33.9° south. | **Almost back to Sydney’s latitude** The ground beneath Sydney was near the equator on the 75-million-year map. By this stop it would be at 32.3° south, close to its modern latitude of 33.9° south. |  |
 | 250 | **Your story ends here** You’ve reached the last map in this possible future, 250 million years ahead. Open the recipe settings to travel into the past or start again from a different location. | **Your story ends here** You’ve reached the last map in this possible future, 250 million years ahead. Open the recipe settings to travel into the past or start again from a different location. |  |
 

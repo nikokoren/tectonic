@@ -187,7 +187,7 @@ const BeforeHere = (() => {
     return null;
   }
 
-  function selectJourney(route, storiesByAge = {}, cities = []) {
+  function selectJourney(route, storiesByAge = {}, cities = [], futureCaptions, locationName = '') {
     const points = route.steps;
     if (!points.length) return [];
     const home = points[0], last = points.length - 1, future = route.future;
@@ -238,13 +238,35 @@ const BeforeHere = (() => {
       scheduled.push(i);
     }
 
+    const name = typeof locationName === 'string' ? locationName.trim() : '';
+    const subject = name && name.length <= 40 ? 'the ground at ' + name : 'your pin';
     // Compare endpoints once, without equating displacement with distance travelled.
     const fifty = points.findIndex(p => p.age === 50);
     if (future && fifty > 0 && fifty < last && !events.has(fifty)) {
       const displacement = distance(home, points[fifty]);
-      if (displacement < 500) place(fifty, 'nearHome', 'Still close to home',
-        'After 50 million years, this projection puts your pin ' +
-        (displacement < 10 ? 'less than 10' : 'about ' + km(displacement)) + ' kilometres from its starting point.');
+      if (displacement < 500) {
+        let scale = '';
+        // Great-circle lengths, compared with unrounded displacement. Prefer
+        // a familiar regional scale when the starting point is nearby.
+        const scales = [
+          ['Munich','Salzburg',48.1374,11.575,47.80,13.04],
+          ['Portland','Seattle',45.52,-122.68,47.61,-122.33],
+          ['London','Paris',51.51,-0.13,48.86,2.35]
+        ];
+        for (const [a,b,lat,lon,endLat,endLon] of scales) {
+          if (distance(home,{lat,lon}) > 300) continue;
+          const ratio = displacement / distance({lat,lon},{lat:endLat,lon:endLon});
+          const n = Math.round(ratio);
+          if (n >= 1 && n <= 3 && Math.abs(ratio-n) < 0.13*n) {
+            scale = ' That’s roughly ' + ['','the distance','twice the distance','three times the distance'][n] +
+              ' from ' + a + ' to ' + b + ' as the crow flies.';
+            break;
+          }
+        }
+        place(fifty, 'nearHome', 'Still close to home',
+          'After 50 million years, ' + subject + ' would lie ' +
+          (displacement < 10 ? 'less than 10' : 'about ' + km(displacement)) + ' kilometres from its starting point.' + scale);
+      }
     }
 
     // First sampled stop beyond each major distance, spaced away from better events.
@@ -257,6 +279,46 @@ const BeforeHere = (() => {
       place(i, 'separation', 'Far from home', future
         ? 'On this map your pin would be about ' + separation + ' kilometres from its present coordinates.'
         : 'On this map the ground beneath your pin lay about ' + separation + ' kilometres from its present coordinates.');
+    }
+
+    if (future && futureCaptions) {
+      // Overlay the projected pin on a modern globe. Keep the best new
+      // landmark and latitude match, and distinguish them from moving cities.
+      let nearestCity, latitudeMatch;
+      for (let i=1; i<last; i++) {
+        if (events.has(i)) continue;
+        const p=points[i];
+        for (const city of cities) {
+          const gap=distance(p,city);
+          if (distance(home,city)>1000 && gap<350 && (!nearestCity || gap<nearestCity.gap))
+            nearestCity={i,city,gap};
+          const delta=Math.abs(p.lat-city.lat);
+          if (Math.abs(home.lat-city.lat)>10 && delta<0.7 && (!latitudeMatch || delta<latitudeMatch.delta))
+            latitudeMatch={i,city,delta};
+        }
+      }
+      if (nearestCity) {
+        const {i,city,gap}=nearestCity;
+        place(i,'modernLandmark','On a modern globe',
+          'Plot this projected position on a map of Earth today and it falls ' +
+          (gap<10 ? 'within 10' : 'about '+km(gap)) + ' kilometres from ' + city.name + '.');
+      }
+      if (latitudeMatch && ![...events.keys()].some(j=>Math.abs(latitudeMatch.i-j)<3)) {
+        const {i,city}=latitudeMatch;
+        place(i,'modernLatitude','A familiar latitude',
+          'At '+coordinate(points[i].lat,'N','S')+', '+subject+' would share almost the same latitude as '+city.name+' does today.');
+      }
+      for (let i=1; i<last; i++) {
+        const story=futureCaptions.world[points[i].age];
+        if (!events.has(i) && story) events.set(i,{...story,id:'world.'+points[i].age});
+      }
+      const quiet=[];
+      for (let i=1; i<last; i++) if (!events.has(i)) quiet.push(i);
+      const count=Math.min(quiet.length,futureCaptions.evidence.length);
+      for (let n=0;n<count;n++) {
+        const i=quiet[Math.floor(n*quiet.length/count)];
+        events.set(i,{...futureCaptions.evidence[n],id:'evidence.'+n});
+      }
     }
 
     return points.map((p, i) => {

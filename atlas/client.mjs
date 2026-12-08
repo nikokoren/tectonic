@@ -29,10 +29,10 @@ export function createAtlas(root, manifest, encoded, stories) {
     return cityTracks.get(future);
   }
 
-  return {manifest, stories, journey(lat, lon, future = false) {
+  return {manifest, stories, journey(lat, lon, future = false, locationName = "") {
     const route = makeRoute(model, lat, lon, future);
     if (!route) return null;
-    const captions = selectJourney(route, byAge, referenceCities(future));
+    const captions = selectJourney(route, byAge, referenceCities(future), manifest.futureCaptions, locationName);
     const stops = route.steps.map((point, i) => {
       const layer = geography(manifest, point.age, future);
       return {...point, caption: captions[i], geography: layer,
