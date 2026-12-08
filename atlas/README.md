@@ -26,13 +26,14 @@ Use a third argument of `true` for the future scenario. Both directions start at
 | coastline | Draw the dated Kocsis and Scotese land and continental margin polygons. |
 | elevation-estimate | Draw land above model sea level from the nominally dated one-degree Scotese and Wright grid. Mark the map as an elevation estimate. |
 | position-only | At an irregular endpoint without a same-date map, draw the graticule, pin and trail. |
+| scenario-land | Draw projected modern land with a single land swatch and the scenario caption. |
 | scenario-positions | Draw the graticule, scenario pin and optional trail. Indicate the future is a scenario. |
 
 There are 109 five-million-year stops from 0 to 540 Ma. Eighty-one have a polygon map and 28 have an elevation estimate. The two archives describe the past and present. The v19o_r1c rotations reach up to 250 Ma into one possible future, depending on the region. All `mapUrl` values resolve relative to the release, and position-only layers return null. Render `caption.title` and `caption.body` at each stop.
 
 Maps are 720 by 360 equirectangular PNGs, north up. The top-left corner is 180° W, 90° N. At the antimeridian wrap longitude. Pixel values are ocean (white), submerged continental margin (grey) and land (dark). The grey band extends to the modeled 1,400 m depth contour. Local environment and distance-to-shore captions require separate shore observations. The general coordinate path currently draws from dated science, position, movement and endpoint observations. The catalogue retains same-age story alternatives and their sources. The narrator uses the first at each age as in the reviewer.
 
-Reference sites travel with the model. The build rejects anchors outside the interior of mapped land, and the client chooses the most face-on candidate per name. The renderer can then place a callout and leader and resolve text collisions. Names now span all 109 past and present maps. During breakup some labels identify constituent interiors. Display windows in `reference-points.mjs` use the [Scotese palaeogeographic atlas](https://doi.org/10.1146/annurev-earth-081320-064052) as a guide. They are editorial boundaries on a five-million-year grid. Future positions and irregular endpoints without a mapped surface have no continent labels. The display setting defaults to off.
+Reference sites travel with the model. The build rejects anchors outside the interior of mapped land, and the client chooses the most face-on candidate per name. The renderer can then place a callout and leader and resolve text collisions. Names now span all 109 past and present maps. During breakup some labels identify constituent interiors. Display windows in `reference-points.mjs` use the [Scotese palaeogeographic atlas](https://doi.org/10.1146/annurev-earth-081320-064052) as a guide. They are editorial boundaries on a five-million-year grid. Future labels follow modern continental interiors and use the same land and visibility checks. Irregular endpoints without a mapped surface have no continent labels. The display setting defaults to off.
 
 The shared TRMNL template loads `render-v2.js` as a regular blocking script. This bundles the model, captions, anchors and client logic into one cacheable request before the panel is rendered. The dated map is the only subsequent request. Its image load handler paints the coastline synchronously, and captions are available even if it fails. Run `python3 atlas/render-assets.py public/atlas/v1` after changing those inputs. Deploy the static assets before syncing Shared to TRMNL.
 
@@ -50,3 +51,10 @@ The build pins and verifies the two upstream archive checksums. The source of pl
 For Cloudflare Pages, select `nikokoren/tectonic`, production branch `main`, no framework, no build command and output directory `public`. The built files are checked in. Pages can deploy the directory on each push. See the [Cloudflare setup guide](https://developers.cloudflare.com/pages/get-started/git-integration/).
 
 The runtime entry is `/atlas/v1/client.mjs` and the machine-readable catalogue is `/atlas/v1/manifest.json`. Include a credits link in the recipe listing. [Dataset credits](credits.txt)
+
+
+## Future land
+
+The 50 future PNGs transport the land pixels in the age-zero atlas with the same regional rotations as the user pin. Each output pixel is inverse-sampled on the sphere using each applicable rotation. At collisions a pixel is land if any contributing region carries land there. Gaps, unmapped crust and regions without a rotation contribute no land. The outlines illustrate the existing plate scenario. They do not model changing sea level, uplift, erosion, shelf depths or newly formed terrain. Only projected land is keyed in the legend. To rebuild from checked-in inputs run `python3 atlas/future-maps.py public/atlas/v1` before the render-assets command above.
+
+[Munich globe previews at 5, 100 and 250 million years ahead](../docs/munich-future.png)

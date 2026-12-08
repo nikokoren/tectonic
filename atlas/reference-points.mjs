@@ -28,11 +28,13 @@ const groups = [
   ['Australian interior',85,150,australia], ['East Antarctica',85,150,antarctica],
   ['Baltic Shield',65,150,baltica], ['Siberian Platform',65,150,siberia],
 ];
+const future = process.argv[3] === 'future';
 const dates = {};
 for (const [name,young,old,sites] of groups) {
+  if (future && young !== 0) continue;
   for (const [lat,lon] of sites) {
-    for (const stop of makeRoute(model,lat,lon)?.steps || []) {
-      if (stop.age < young || stop.age > old) continue;
+    for (const stop of makeRoute(model,lat,lon,future)?.steps || []) {
+      if (!future && (stop.age < young || stop.age > old)) continue;
       (dates[stop.age] ??= []).push({name, lat:stop.lat, lon:stop.lon});
     }
   }

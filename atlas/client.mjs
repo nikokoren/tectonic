@@ -32,7 +32,7 @@ export function createAtlas(root, manifest, encoded, stories) {
 }
 
 export function geography(manifest, age, future) {
-  if (future && age > 0) return {kind: "scenario-positions", age, anchors: []};
+  if (future && age > 0) return manifest.futureMaps?.[age] ?? {kind: "scenario-positions", age, anchors: []};
   return manifest.maps[age] ?? {kind: "position-only", age, anchors: []};
 }
 

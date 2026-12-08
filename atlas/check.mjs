@@ -21,7 +21,9 @@ try {
   assert.equal(layers.filter(x => x.kind === "elevation-estimate").length, 28);
   assert.equal(atlas.stories.length, 77);
   assert.equal(new Set(atlas.stories.map(s => s.age)).size, 65);
-  for (const layer of layers) {
+  const futureLayers=Object.values(atlas.manifest.futureMaps);
+  assert.equal(futureLayers.length,50);
+  for (const layer of [...layers,...futureLayers]) {
     const bytes = Buffer.from(await (await fetch(new URL(layer.file, base))).arrayBuffer());
     assert.equal(bytes.readUInt32BE(), 0x89504e47);
     assert.deepEqual([bytes.readUInt32BE(16), bytes.readUInt32BE(20)], [720, 360]);
@@ -39,8 +41,8 @@ try {
       for (const p of route.steps) {
         assert.ok(Number.isFinite(p.lat) && Number.isFinite(p.lon) && p.caption.body);
         if (future && p.age) {
-          assert.equal(p.geography.kind, "scenario-positions");
-          assert.equal(p.mapUrl, null);
+          assert.equal(p.geography.kind, "scenario-land");
+          assert.ok(p.mapUrl.endsWith("/future/"+p.age+".png"));
         }
       }
       if (!future && site === "Portland") assert.equal(route.steps.at(-1).geography.kind, "position-only");

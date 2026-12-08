@@ -82,6 +82,9 @@
  }
  function draw(stop,trail,labels,tex) {
    const box=field('map'), c=field('globe'), stack=field('stack');
+   const scenario=stop.geography.kind==='scenario-land';
+   key.children[0].lastChild.textContent=scenario?'Projected land':'Land';
+   for(const entry of [...key.children].slice(1))entry.style.display=scenario?'none':'';
    key.hidden=!(tex && enabled(settings.legend,false));
    let size=Math.floor(Math.min(box.clientWidth,box.clientHeight));
    stack.style.width=size+'px';
@@ -196,7 +199,7 @@
    field('period').textContent=interval(s.age,future);field('age').textContent=s.age;
    field('unit').textContent=s.age?(future?'million years ahead':'million years ago'):'present day';
    field('head').textContent=s.caption.title;field('body').textContent=s.caption.body;
-   field('note').textContent=s.geography.kind==='elevation-estimate'?'Land estimated from elevation':s.geography.kind==='position-only'?'Position only':'';
+   field('note').textContent=s.geography.kind==='scenario-land'?'Modern land moved by the plate model':s.geography.kind==='elevation-estimate'?'Land estimated from elevation':s.geography.kind==='position-only'?'Position only':'';
    const paint=()=>draw(s,route.steps.slice(0,i+1),visibleLabels(s.geography,s.lat,s.lon),tex);
    function fit() {
      const story=field('story');story.style.fontSize='';

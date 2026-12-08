@@ -125,6 +125,7 @@ def build(cache, public):
                credits="credits.txt", width=WIDTH, height=HEIGHT, maps=maps))
     for file in ("client.mjs", "model.mjs", "credits.txt"):
         shutil.copyfile(HERE / file, out / file)
+    subprocess.run(["python3", HERE / "future-maps.py", out], check=True)
     subprocess.run(["python3", HERE / "render-assets.py", out], check=True)
     shutil.copyfile(HERE / "index.html", public / "index.html")
     shutil.copyfile(HERE / "_headers", public / "_headers")

@@ -62,3 +62,7 @@ custom_fields:
   field_type: boolean
   default: false
   description: Add the recipe and location names along the bottom, or leave more room for the globe.
+- keyname: author_bio
+  name: Contact the author
+  field_type: author_bio
+  email_address: isarworks@gmail.com
