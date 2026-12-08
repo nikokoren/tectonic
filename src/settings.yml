@@ -1,0 +1,58 @@
+name: Tectonic Time Machine
+strategy: static
+static_data: '{}'
+refresh_interval: 60
+no_screen_padding: 'yes'
+framework_version: 3.4.7
+custom_fields:
+- keyname: location_name
+  name: Location name
+  field_type: string
+  default: Munich
+- keyname: latitude
+  name: Latitude
+  field_type: string
+  default: '48.1374'
+- keyname: longitude
+  name: Longitude
+  field_type: string
+  default: '11.5755'
+- keyname: start_date
+  name: First day of journey
+  field_type: date
+  default: today
+- keyname: direction
+  name: Travel direction
+  field_type: select
+  default: past
+  options:
+  - Past
+  - Future
+- keyname: trail
+  name: Show trail
+  field_type: select
+  default: 'yes'
+  options:
+  - 'Yes'
+  - 'No'
+- keyname: location_label
+  name: Label the location
+  field_type: select
+  default: 'yes'
+  options:
+  - 'Yes'
+  - 'No'
+- keyname: continent_labels
+  name: Label continents
+  field_type: select
+  default: 'no'
+  options:
+  - 'Yes'
+  - 'No'
+- keyname: title_bar
+  name: Show title bar
+  field_type: select
+  default: 'no'
+  options:
+  - 'Yes'
+  - 'No'
