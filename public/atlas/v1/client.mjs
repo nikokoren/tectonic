@@ -18,10 +18,21 @@ export function createAtlas(root, manifest, encoded, stories) {
   const byAge = {};
   for (const story of stories) byAge[story.age] ??= story;
 
+  const cityTracks = new Map();
+  function referenceCities(future) {
+    if (!cityTracks.has(future)) {
+      cityTracks.set(future, (manifest.referenceCities || []).map(([name, lat, lon]) => {
+        const steps = makeRoute(model, lat, lon, future)?.steps || [];
+        return {name, lat, lon, byAge:new Map(steps.map(p => [p.age, p]))};
+      }));
+    }
+    return cityTracks.get(future);
+  }
+
   return {manifest, stories, journey(lat, lon, future = false) {
     const route = makeRoute(model, lat, lon, future);
     if (!route) return null;
-    const captions = selectJourney(route, byAge);
+    const captions = selectJourney(route, byAge, referenceCities(future));
     const stops = route.steps.map((point, i) => {
       const layer = geography(manifest, point.age, future);
       return {...point, caption: captions[i], geography: layer,

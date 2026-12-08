@@ -7,3 +7,4 @@ Both dataset records specify Creative Commons Attribution 4.0 International. htt
 
 Processing by Tectonic Time Machine: rasterized coastline and continental margin polygons, resampled elevation relative to model sea level, encoded present-day region lookup and rotation matrices, sampled reference positions, and selected land anchors. The grey margin band extends to the modeled -1400 m contour. The authors have not endorsed this adaptation.
 Story sources are listed per entry in stories.json. Future positions follow the model scenario. The two geography datasets packaged here contain modern and reconstructed past landscapes.
+City coordinates: GeoNames (https://www.geonames.org/), CC BY 4.0, via geonamescache.

@@ -126,384 +126,6 @@ const BeforeHere = (() => {
     "lines": [
       "There is one jump on this trail. The next map takes us straight to the final stop."
     ]
-  },
-  "equator": {
-    "title": "Across the equator",
-    "lines": [
-      "We have crossed the equator on our way back. This stop lies in the {hem} Hemisphere.",
-      "Between these two maps we have changed hemispheres. The equator now lies to the {toEq}.",
-      "Our last stop and this one lie on opposite sides of the equator. We are now {eqDist} kilometres into the {hem} Hemisphere.",
-      "From this stop, the equator lies to the {toEq} of us. We have crossed into the {hem} Hemisphere."
-    ]
-  },
-  "coastIn": {
-    "title": "On dry land",
-    "lines": [
-      "We have come ashore on our journey back. At the previous stop, this patch lay beneath the sea.",
-      "There is land beneath our feet here. Our last glimpse of the sea belongs to a later chapter.",
-      "Rewind {gap} million years and the shore is behind us. Our last stop was at sea.",
-      "These two maps place us on opposite sides of a shoreline. On the older one, we could stand on land.",
-      "Between visits, our surroundings have changed. Our previous stop was at sea. This one is on dry land."
-    ]
-  },
-  "coastOut": {
-    "title": "Beneath the sea",
-    "lines": [
-      "At our last stop we stood on land. Rewind another {gap} million years and this spot lies beneath the sea.",
-      "The land we saw on the previous map is still in the future. Here the sea covers our little patch of Earth.",
-      "We have followed the same dot out to sea. On our last visit, the nearest water lay somewhere beyond it.",
-      "On the younger of these two maps we could stand here. On the older one, we would need a boat.",
-      "We last met this place on dry land. A step further back finds it offshore."
-    ]
-  },
-  "edge": {
-    "title": "At the water’s edge",
-    "lines": [
-      "Somewhere close to here ran a shoreline. A map of the whole Earth can only tell us so much about which side we would have stood on.",
-      "Land and sea meet very near this point. A small shift in the drawn coastline would put us on the other side.",
-      "The shore runs close to our position. The exact line of the shore is finer than this map can show.",
-      "Even on a world map, the shore nearly touches our dot. We could follow the coast on this map. Finding the beach would take a finer one."
-    ]
-  },
-  "reach": {
-    "title": "A journey to the coast",
-    "lines": [
-      "Set out roughly {shoreDir} from here. The nearest coast lies some {shoreKm} kilometres away.",
-      "Between this place and the nearest shore lie about {shoreKm} kilometres of land.",
-      "The shortest route to salt water runs {shoreDir}, a journey of roughly {shoreKm} kilometres.",
-      "If the coast were our destination, we would head {shoreDir}. It is some {shoreKm} kilometres away.",
-      "This is the interior. Even the nearest stretch of coast is about {shoreKm} kilometres from here."
-    ]
-  },
-  "offshore": {
-    "title": "Looking for land",
-    "lines": [
-      "The nearest land lies roughly {shoreKm} kilometres away, to the {shoreDir}.",
-      "For a traveller at sea here, the shortest way ashore would be {shoreDir}. Even that is about {shoreKm} kilometres.",
-      "Look {shoreDir} across the water. Land lies in that direction, some {shoreKm} kilometres off.",
-      "There is room here for a sea voyage of {shoreKm} kilometres just to reach the nearest coast.",
-      "We are well away from shore. The shortest crossing back to land is roughly {shoreKm} kilometres."
-    ]
-  },
-  "shoreShift": {
-    "title": "The shifting shore",
-    "lines": [
-      "The nearest coast is roughly {shoreDiff} kilometres {shoreChange} than it was on the last map.",
-      "Our last stop lay some {prevShore} kilometres from land’s edge. Here the distance is closer to {shoreKm}.",
-      "Follow the shoreline across these two maps. The shortest distance to it has {shoreVerb} by about {shoreDiff} kilometres.",
-      "On the previous map the coast lay about {prevShore} kilometres away. One step back puts it some {shoreKm} kilometres from here."
-    ]
-  },
-  "modernSea": {
-    "title": "Under today’s ocean",
-    "lines": [
-      "Find these coordinates on a modern globe and you’ll find water. Here, you could have stood on dry land.",
-      "A ship could pass over these coordinates today. On this map its course would take it over land.",
-      "Lay today’s coastline over this one. Our patch of dry land falls well out at sea on the modern map.",
-      "At this latitude and longitude today, there is open water. The older map has us ashore.",
-      "Look at the same spot on two globes. One gives us land underfoot. The globe on your desk gives us sea."
-    ]
-  },
-  "modernLand": {
-    "title": "On today’s land",
-    "lines": [
-      "A modern atlas puts these coordinates on land. At this stop they lie well out in the water.",
-      "We’d need a boat here. Visit this latitude and longitude today and you could go on foot.",
-      "Lay the modern coastline over this sea. Our dot falls inland on the younger map.",
-      "Stand at these coordinates today and the nearest sea is some way off. On this map the water is right here."
-    ]
-  },
-  "stretch": {
-    "title": "A long spell",
-    "lines": [
-      "Across {span} million years of maps, every one of our last {n} stops has been {terrain}.",
-      "Count back through the last {n} stops. The continents have changed shape, but each map has placed us {terrain}.",
-      "We first picked up this run {span} million years closer to the present. The dot has been {terrain} on every map since.",
-      "One map gives us a glimpse. Here we have {n} glimpses spanning {span} million years, each placing us {terrain}."
-    ]
-  },
-  "eastwest": {
-    "title": "Along a parallel",
-    "lines": [
-      "Some {dist} kilometres {dir} of home, and almost exactly at its latitude.",
-      "Set the ancient globe beside a modern one. Home is roughly {dist} kilometres away, yet both dots sit near the same parallel.",
-      "To get from the modern position to this one, we would travel almost due {dir}. The latitude has scarcely changed.",
-      "The difference is easy to miss if you look only at latitude. They are some {dist} kilometres apart.",
-      "Our dot lies about {dist} kilometres {dir} of home. For all that distance, we are almost exactly at our starting latitude."
-    ]
-  },
-  "band": {
-    "title": "A narrow band",
-    "lines": [
-      "Our last {bandN} stops all fit within a band of latitude about {bandKm} kilometres wide.",
-      "Draw two parallels around our last {bandN} stops. About {bandKm} kilometres from north to south would hold them all.",
-      "For {bandSpan} million years of this journey, our dots have kept to a narrow strip of the globe. The parallel at {bandLat} runs through the middle of it.",
-      "Seen together, the last {bandN} dots have very little spread from north to south, only about {bandKm} kilometres."
-    ]
-  },
-  "latitude": {
-    "title": "North and south",
-    "lines": [
-      "Home lies at {homeLat}. On this older Earth, we find the same region at {lat}.",
-      "In latitude alone, this place lies about {nsKm} kilometres {ns} of its modern position.",
-      "Start at the latitude of home and head {ns}. It takes about {nsKm} kilometres just to reach the parallel that passes through here.",
-      "Follow this parallel around the globe. At {lat}, it runs {degrees} degrees {ns} of the one through home today.",
-      "If you drew home and this stop on a classroom globe, the older dot would sit {degrees} degrees farther {ns}."
-    ]
-  },
-  "homedist": {
-    "title": "Measured from home",
-    "lines": [
-      "On a modern globe, the shortest route from home to this point measures about {dist} kilometres.",
-      "The shortest route from this dot back to home runs for some {dist} kilometres across the surface of the globe.",
-      "Place a finger on home and another on this stop. The shortest line between them would run about {dist} kilometres.",
-      "If home were marked on this map as well, it would lie about {dist} kilometres away, to the {back}.",
-      "From here the shortest way to the coordinates you entered starts {back}. It is a journey of about {dist} kilometres."
-    ]
-  },
-  "step": {
-    "title": "Between two stops",
-    "lines": [
-      "The last two positions sit about {leg} kilometres apart. There are {gap} million years between them.",
-      "Put the younger dot back on the map. We have stepped about {leg} kilometres {stepDir} from it.",
-      "At the scale of a world map, two dots can look quite close. These two lie about {leg} kilometres apart.",
-      "The dot from our last stop lies {returnDir} of here. The shortest line back to it runs about {leg} kilometres.",
-      "Follow the line from the previous dot to this one. It covers roughly {leg} kilometres in {gap} million years of the rewind."
-    ]
-  },
-  "turn": {
-    "title": "A bend in the trail",
-    "lines": [
-      "Trace the last two legs. The first headed {oldDir}. The next took us {stepDir}.",
-      "There’s a bend in our trail. On the way back in time, the last two steps have led in quite different directions.",
-      "From the middle of these three dots, the line turns. On our rewind, the younger leg ran {oldDir} and the older one runs {stepDir}.",
-      "Our last step took us {stepDir}. A look at the previous leg, heading {oldDir}, shows how the trail has turned."
-    ]
-  },
-  "equatorDist": {
-    "title": "The equator from here",
-    "lines": [
-      "The equator runs some {eqDist} kilometres to the {toEq}. We are at {lat}.",
-      "Travel {toEq} from here and you would reach the equator after roughly {eqDist} kilometres.",
-      "Our dot sits in the {hem} Hemisphere. Its shortest route to the other half of the globe measures about {eqDist} kilometres.",
-      "Take the meridian through this spot. It meets the equator some {eqDist} kilometres away."
-    ]
-  },
-  "tropics": {
-    "title": "Into another latitude band",
-    "lines": [
-      "The equator is {eqDist} kilometres away. By the latitude lines on a modern globe, we are now {trop}.",
-      "At the last stop we were on the other side of a tropic. The rewind has brought us {trop}, at {lat}.",
-      "Mark the tropics on these two globes. Our dots fall on opposite sides of the line."
-    ]
-  },
-  "pole": {
-    "title": "Towards the pole",
-    "lines": [
-      "From here, the {pole} Pole lies nearer than the equator.",
-      "At {lat}, the shorter journey is poleward. The {pole} Pole lies about {poleKm} kilometres away.",
-      "Follow this meridian toward the {pole} Pole. It is a journey of some {poleKm} kilometres.",
-      "At this latitude, the nearest pole is the {pole} Pole, about {poleKm} kilometres away."
-    ]
-  },
-  "nearHome": {
-    "title": "Close to home",
-    "lines": [
-      "After {age} million years of rewinding, this stop still lies within about {nearKm} kilometres of our starting coordinates.",
-      "On a globe, a fingertip could cover both dots. We are still within about {nearKm} kilometres of home.",
-      "Put the modern pin back for a moment. Our reconstructed stop sits close beside it on a world map."
-    ]
-  },
-  "water": {
-    "title": "The drowned margin",
-    "lines": [
-      "The water here covers the edge of a continent. The deep ocean basin lies beyond that submerged margin.",
-      "The coastline tells only half the story. Under the water here, the continent continues.",
-      "Look beneath the sea on this map. The dot sits over the submerged continental margin.",
-      "The edge of dry land and the edge of a continent are two different lines. Here we lie between them."
-    ]
-  },
-  "ocean": {
-    "title": "In the ocean basin",
-    "lines": [
-      "Far from the nearest coast, our position falls in the ocean basin, beyond the submerged continental margin.",
-      "Here the map takes us out over an ocean basin. The closest shore lies about {shoreKm} kilometres away.",
-      "This is open ocean on the reconstruction. A course for the nearest land would begin {shoreDir}."
-    ]
-  },
-  "latitudeOnly": {
-    "title": "On the globe",
-    "lines": [
-      "To find this stop, start with the parallel at {lat}. That is where the reconstruction places us.",
-      "At this stop our position is {lat}, {lon}. Those two lines meet at a single point on the globe.",
-      "Look for the {hem} half of the globe. The parallel through our dot runs at {lat}.",
-      "The lines through this point on the ancient globe read {lat} and {lon}."
-    ]
-  },
-  "scenario": {
-    "title": "One possible Earth",
-    "lines": [
-      "In this scenario the dot reaches {lat}. Its modern parallel is {homeLat}.",
-      "This possible route places home near {lat}, {lon}.",
-      "At this point in the scenario, home would be some {dist} kilometres from its present coordinates.",
-      "On this imagined globe, the equator passes roughly {eqDist} kilometres from our dot."
-    ]
-  },
-  "futureStep": {
-    "title": "The next leg",
-    "lines": [
-      "In this scenario the next {gap} million years carry the dot about {leg} kilometres {stepDir}.",
-      "The distance between these two projected stops is some {leg} kilometres.",
-      "Following this possible route, we would find the previous dot about {leg} kilometres to the {returnDir}."
-    ]
-  },
-  "futureHome": {
-    "title": "Looking back towards home",
-    "lines": [
-      "In this possible future, the shortest line back to today’s coordinates begins {back}.",
-      "Place both dots on the globe. The projected one lies roughly {dist} kilometres from home.",
-      "Today’s position and this possible one are separated by about {nsKm} kilometres in latitude alone."
-    ]
-  },
-  "futureCross": {
-    "title": "A possible crossing",
-    "lines": [
-      "Between these two projected stops, the path crosses the equator into the {hem} Hemisphere.",
-      "On this possible route the equator changes sides. It now lies to our {toEq}."
-    ]
-  },
-  "trail": {
-    "title": "Along the dotted line",
-    "lines": [
-      "Join the dots from home to here and their lengths add up to about {trailKm} kilometres. The direct route measures some {dist}.",
-      "Our trail has taken the long way round. Its sampled legs add up to about {trailKm} kilometres, against {dist} in a straight line around the globe.",
-      "The dotted trail bends across the map. Add its legs together and the result is roughly {trailKm} kilometres."
-    ]
-  },
-  "interval": {
-    "title": "One leg of the journey",
-    "lines": [
-      "The last two dots lie about {leg} kilometres apart. Averaged over the interval, that is roughly {rate} centimetres a year.",
-      "Only {rate} centimetres a year, on average. Given {gap} million years, that adds up to a visible step on the globe.",
-      "The gap between these dots spans {gap} million years. The distance between them works out to about {rate} centimetres of movement per year."
-    ]
-  },
-  "futureParallel": {
-    "title": "Along a parallel",
-    "lines": [
-      "The two dots would sit close to the same parallel. About {dist} kilometres would separate them, almost due {dir}.",
-      "In this projection, a traveller could go roughly {dist} kilometres {dir} from today’s position and arrive near the same latitude."
-    ]
-  },
-  "futureLatitude": {
-    "title": "A change of latitude",
-    "lines": [
-      "Home lies at {homeLat}. On this possible Earth, the parallel through it reads {lat}.",
-      "In latitude alone, the projected dot would lie about {nsKm} kilometres {ns} of its starting point.",
-      "The line at {homeLat} passes through home today. Here the dot would be {degrees} degrees farther {ns}."
-    ]
-  },
-  "futureEquator": {
-    "title": "Finding the equator",
-    "lines": [
-      "Travel {toEq} from the projected dot and the equator would be some {eqDist} kilometres away.",
-      "In this possible future we would need to go about {eqDist} kilometres to reach the equator.",
-      "At {lat}, this projected stop would fall in the {hem} Hemisphere."
-    ]
-  },
-  "futurePace": {
-    "title": "A continent’s pace",
-    "lines": [
-      "Covering the distance between these projected dots in {gap} million years would take about {rate} centimetres a year on average.",
-      "These two positions may look close together. The implied movement over this interval averages about {rate} centimetres a year."
-    ]
-  },
-  "futureModern": {
-    "title": "On today’s globe",
-    "lines": [
-      "On a modern map these coordinates fall {modernTerrain}. The projected dot tells us where to look on the globe of the future.",
-      "Place this possible position on a map of today’s Earth. You would find yourself {modernTerrain}.",
-      "Today there is {modernSurface} at this latitude and longitude. In the projection, this is where home would lie."
-    ]
-  },
-  "futureTrail": {
-    "title": "The longer way round",
-    "lines": [
-      "By this point the projected trail would measure some {trailKm} kilometres along its sampled legs.",
-      "Join the dots of this possible route. It would take about {trailKm} kilometres to follow them, against {dist} kilometres straight back to the start."
-    ]
-  },
-  "futureTropic": {
-    "title": "At a tropic",
-    "lines": [
-      "The projected route passes across a tropic. By the latitude lines used today, this stop would fall {trop}.",
-      "These two possible positions straddle a tropic. The later stop would sit at {lat}."
-    ]
-  },
-  "futureTurn": {
-    "title": "A possible turn",
-    "lines": [
-      "The preceding leg of this projection headed {oldDir}. The next points {stepDir}.",
-      "Join these three projected stops and a bend appears. At the middle dot the route would swing towards the {stepDir}."
-    ]
-  },
-  "futureBand": {
-    "title": "A narrow band",
-    "lines": [
-      "All of the last {bandN} projected stops would fit between two parallels about {bandKm} kilometres apart.",
-      "Over this stretch of the projection, the dot would keep close to the parallel at {bandLat}."
-    ]
-  },
-  "shoreSide": {
-    "title": "Just offshore",
-    "lines": [
-      "Follow the shoreline and you’ll find our dot just on its seaward side. The two are very close at this scale.",
-      "A little water lies between us and the coast on this map. The precise line of that ancient shore is harder to place.",
-      "On this reconstruction our dot falls just offshore. Land is near enough that a finer coastline could change the picture."
-    ]
-  },
-  "parallelHome": {
-    "title": "Home’s parallel",
-    "lines": [
-      "The parallel through home runs just to our {toHomeLat}. From here, it lies only about {homeLatKm} kilometres away.",
-      "The shortest route to home’s parallel is a short one, some {homeLatKm} kilometres {toHomeLat}. Reaching home itself would be a much longer journey."
-    ]
-  },
-  "futureArc": {
-    "title": "A share of the globe",
-    "lines": [
-      "A great circle right around Earth measures 360 degrees. The projected position is about {arc} degrees from home along that circle.",
-      "Put the modern and projected positions on the same globe. The angle between them, measured at Earth’s centre, is about {arc} degrees."
-    ]
-  },
-  "equinoxSun": {
-    "title": "The midday sun",
-    "lines": [
-      "Look {toEq} at noon on an equinox. From this latitude the sun would stand about {sun} degrees above a level horizon.",
-      "At noon on an equinox, the sun here would climb about {sun} degrees above the horizon. That height follows from latitude alone."
-    ]
-  },
-  "shadow": {
-    "title": "A shadow at noon",
-    "lines": [
-      "Stand a metre-long stick upright here at noon on an equinox. Its shadow on level ground would be about {shadow} centimetres long.",
-      "On an equinox at noon, a metre-high post would cast a shadow about {shadow} centimetres long. The shadow would point {awayEq}.",
-      "A shadow gives this place away. At noon on an equinox a vertical metre of wood would cast about {shadow} centimetres of shade across level ground."
-    ]
-  },
-  "stars": {
-    "title": "The turning sky",
-    "lines": [
-      "Look {skyDir} on a clear night. The stars would appear to wheel around a point about {angle} degrees above the horizon.",
-      "Earth’s spin gives the night sky a pivot. From here it would sit about {angle} degrees above the {skyAdj} horizon."
-    ]
-  },
-  "futureSun": {
-    "title": "Under a possible sky",
-    "lines": [
-      "At this projected latitude, the equinox sun at noon would stand about {sun} degrees above the horizon.",
-      "On an equinox at noon, an observer at the projected position would find the sun to the {toEq}, about {sun} degrees up."
-    ]
   }
 };
   const rad = Math.PI / 180;
@@ -513,16 +135,6 @@ const BeforeHere = (() => {
     const h=Math.sin(dLat/2)**2 + Math.cos(a.lat*rad)*Math.cos(b.lat*rad)*Math.sin(dLon/2)**2;
     return earth*2*Math.asin(Math.sqrt(Math.min(1,h)));
   }
-  function bearing(a,b) {
-    const p=a.lat*rad,q=b.lat*rad,l=(b.lon-a.lon)*rad;
-    return (Math.atan2(Math.sin(l)*Math.cos(q),Math.cos(p)*Math.sin(q)-Math.sin(p)*Math.cos(q)*Math.cos(l))/rad+360)%360;
-  }
-  const compass = a => ['north','northeast','east','southeast','south','southwest','west','northwest'][Math.round(a/45)%8];
-  const nice = (v,unit=v>=1000?100:v>=100?50:10) => (Math.round(v/unit)*unit).toLocaleString('en-US');
-  const coord = (v,a,b) => Math.round(Math.abs(v))+'°'+(Math.round(Math.abs(v))===0?'':v>0?' '+a:' '+b);
-  const initials = s => s.toLowerCase().match(/[\p{L}]+/gu).slice(0,3).join(' ');
-  const shape = s => s.toLowerCase().replace(/[\d,.]+/g,'#').replace(/\s+/g,' ').trim();
-  const hash = s => Array.from(s).reduce((h,c)=>Math.imul(h^c.charCodeAt(0),16777619)>>>0,2166136261);
   const localEndings = new Map([
     ['siletzia', 'endSiletzia'], ['surtsey', 'endSurtsey'], ['ridge', 'endRidge'],
     ['island', 'endIsland'], ['accretion', 'endAccretion']
@@ -558,122 +170,120 @@ const BeforeHere = (() => {
     }
     return 'endUnspecified';
   }
-  function selectJourney(route, storiesByAge = {}) {
-    const result=[], used=new Map(), families=new Map(), openers=new Map(), wordings=new Map();
-    const spoken=new Set();
-    const points=route.steps, home={lat:route.home[0],lon:route.home[1]};
-    if (!points.length) return result;
-    const final = points.at(-1), ending = finalPassage(route, final);
-    const localEvent = route.reason === 'regional' && route.ending && localEndings.get(route.ending.kind) === ending;
-    const finalDate = (localEvent && route.ending.dateLabel) || ageLabel(final.age, route.future);
-    const direction = route.future ? 'past' : 'future';
+  function coordinate(value, positive, negative) {
+    const degrees = Math.round(Math.abs(value) * 10) / 10;
+    return degrees + '°' + (degrees ? (value > 0 ? positive : negative) : '');
+  }
+
+  function km(value) {
+    const unit = value < 500 ? 10 : 100;
+    return (Math.round(value / unit) * unit).toLocaleString('en-US');
+  }
+
+  function surface(map) {
+    if (!map || !Number.isFinite(map.shore) || map.shore < 100) return null;
+    if (map.env === 'land') return 'on land';
+    if (['shelf','ocean'].includes(map.env)) return 'at sea';
+    return null;
+  }
+
+  function selectJourney(route, storiesByAge = {}, cities = []) {
+    const points = route.steps;
+    if (!points.length) return [];
+    const home = points[0], last = points.length - 1, future = route.future;
+    const final = points[last], ending = finalPassage(route, final);
+    const localEnd = route.ending && localEndings.get(route.ending.kind) === ending;
+    const finalDate = (localEnd && route.ending.dateLabel) || ageLabel(final.age, future);
+    const dir = future ? 'past' : 'future';
     const invitation = route.canReverse === true
-      ? 'Open the recipe settings to travel into the ' + direction + ' or start again from a different location.'
+      ? 'Open the recipe settings to travel into the ' + dir + ' or start again from a different location.'
       : 'Choose a different location in the recipe settings to start a new journey.';
-    let trail=0;
-    for(const [i,p] of points.entries()) {
-      const prev=points[Math.max(0,i-1)], prev2=points[Math.max(0,i-2)], m=p.map, old=prev.map;
-      const d=distance(home,p), leg=distance(prev,p), course=bearing(prev,p), gap=p.age-prev.age;
-      trail+=leg;
-      const window=points.slice(Math.max(0,i-4),i+1), lats=window.map(s=>s.lat);
-      const width=(Math.max(...lats)-Math.min(...lats))*111.2, ns=Math.abs(p.lat-home.lat)*111.2;
-      const stable=s=>s.map && s.map.shore>=100 ? (s.map.env==='land'?'on land':'at sea') : null;
-      const terrain=stable(p);let first=i;
-      while(terrain && first>0 && stable(points[first-1])===terrain)first--;
-      const equator=i>0 && Math.sign(p.lat)!==Math.sign(prev.lat) && Math.min(Math.abs(p.lat),Math.abs(prev.lat))>=0.25;
-      const pace=gap?leg/(gap*10):0;
-      const inTrop=x=>Math.abs(x)<23.44;
-      const values={finalDate,invitation,
-        age:p.age,next:points[1]?.age,gap,lat:coord(p.lat,'N','S'),lon:coord(p.lon,'E','W'),homeLat:coord(home.lat,'N','S'),
-        hem:p.lat>=0?'Northern':'Southern',toEq:p.lat>=0?'south':'north',pole:p.lat>=0?'North':'South',poleKm:nice((90-Math.abs(p.lat))*111.2),
-        eqDist:nice(Math.abs(p.lat)*111.2),trop:inTrop(p.lat)?'inside the tropics':'outside the tropics',
-        dist:nice(d),ns:p.lat>=home.lat?'north':'south',degrees:Math.round(ns/111.2),nsKm:nice(ns),nearKm:Math.max(50,Math.ceil(d/50)*50),
-        sun:Math.round(90-Math.abs(p.lat)),shadow:nice(100*Math.tan(Math.abs(p.lat)*rad),5),awayEq:p.lat>=0?'north':'south',skyDir:p.lat>=0?'north':'south',skyAdj:p.lat>=0?'northern':'southern',angle:Math.round(Math.abs(p.lat)),arc:Math.round(d/111.2),toHomeLat:p.lat>home.lat?'south':'north',homeLatKm:nice(ns,10),dir:compass(bearing(home,p)),back:compass(bearing(p,home)),leg:nice(leg),stepDir:compass(course),returnDir:compass(bearing(p,prev)),
-        oldDir:compass(bearing(prev2,prev)),rate:pace.toFixed(1),trailKm:nice(trail),
-        shoreDir:m?compass(m.az):'',shoreKm:m?nice(m.shore):'',prevShore:old?nice(old.shore):'',
-        shoreDiff:m&&old?nice(Math.abs(m.shore-old.shore)):'',shoreChange:m&&old&&m.shore>old.shore?'farther away':'closer',
-        shoreVerb:m&&old&&m.shore>old.shore?'grown':'shrunk',span:p.age-points[first].age,n:i-first+1,terrain,
-        modernTerrain:p.modern?.env==='land'?'on land':'at sea',modernSurface:p.modern?.env==='land'?'dry land':'open water',bandN:window.length,bandSpan:p.age-window[0].age,bandKm:Math.max(25,Math.ceil(width/25)*25),
-        bandLat:coord((Math.max(...lats)+Math.min(...lats))/2,'N','S')
-      };
-      const candidates=[];
-      function add(id,priority,eligible=true){if(eligible)candidates.push({id,priority});}
-      if(i===points.length-1) add(ending,100);
-      else if(i===0 && points.length===2) add('startShort',100);
-      else if(i===0) add(route.future?'startfuture':'start',100);
-      else if(route.future){
-        add('futureSun',54,Math.abs(p.lat)>5&&Math.abs(p.lat)<85);add('futureArc',49,d>1300);add('futureModern',59,p.modern&&p.modern.shore>120);
-        add('futurePace',51,pace>=.15&&pace<25);add('futureLatitude',58,ns>450);
-        add('futureTropic',80,inTrop(p.lat)!==inTrop(prev.lat)&&Math.min(Math.abs(Math.abs(p.lat)-23.44),Math.abs(Math.abs(prev.lat)-23.44))>.4);
-        add('futureEquator',48,Math.abs(p.lat)>1);add('futureTrail',57,i>=5&&trail>d*1.25&&trail-d>400);
-        add('futureBand',60,window.length>=4&&width<170&&distance(window[0],p)>210);
-        add('futureParallel',61,ns<200&&d>300&&ns<d*.23&&['east','west'].includes(values.dir));
-        add('futureTurn',68,i>=2&&leg>125&&distance(prev2,prev)>125&&Math.cos((course-bearing(prev2,prev))*rad)<.45);
-        add('futureCross',90,equator);add('futureStep',45,leg>=30);add('futureHome',44,d>150 && ns>=50);add('scenario',40);
-      }else{
-        const shoreSwitch=terrain&&stable(prev)&&terrain!==stable(prev);
-        add('equator',91,equator);
-        add('coastIn',85,shoreSwitch&&terrain==='on land');add('coastOut',85,shoreSwitch&&terrain==='at sea');
-        add('tropics',78,inTrop(p.lat)!==inTrop(prev.lat) && Math.min(Math.abs(Math.abs(p.lat)-23.44),Math.abs(Math.abs(prev.lat)-23.44))>.4);
-        add('modernSea',65,terrain==='on land'&&p.modern&&p.modern.env!=='land'&&p.modern.shore>100);
-        add('modernLand',65,terrain==='at sea'&&p.modern&&p.modern.env==='land'&&p.modern.shore>100);
-        add('shoreShift',64,m&&old&&terrain&&stable(prev)===terrain&&Math.abs(m.shore-old.shore)>Math.max(125,m.shore*.3));
-        add('stretch',70,terrain&&i-first>=4&&[5,8,12,16,24,32,48,64,96].includes(i-first+1));
-        add('turn',63,i>=2&&leg>125&&distance(prev2,prev)>125&&Math.cos((course-bearing(prev2,prev))*rad)<.45);
-        add('trail',60,i>=5&&trail>d*1.35&&trail-d>400);
-        add('parallelHome',53,ns>=30&&ns<=180&&d>=600&&ns<d*.2);add('eastwest',63,ns<200 && d>300 && ns<d*.23 && ['east','west'].includes(values.dir));
-        add('band',62,window.length>=4&&width<170&&distance(window[0],p)>210);
-        add('latitude',56,ns>600);add('pole',62,Math.abs(p.lat)>55&&Math.abs(p.lat)<89);
-        add('water',58,m?.env==='shelf'&&terrain);add('ocean',58,m?.env==='ocean'&&terrain);
-        add('shoreSide',82,m&&m.shore<90&&m.env!=='land'&&old?.env==='land');add('edge',60,m&&m.shore<75);add('reach',52,m?.env==='land'&&m.shore>=100);add('offshore',52,m&&m.env!=='land'&&m.shore>=100);
-        add('shadow',66,i>=6&&terrain==='on land'&&Math.abs(p.lat)>12&&Math.abs(p.lat)<68);add('equinoxSun',55,i>=4&&Math.abs(p.lat)>5&&Math.abs(p.lat)<82);add('stars',55,i>=8&&Math.abs(p.lat)>8&&Math.abs(p.lat)<85);add('nearHome',62,d<140);add('step',46,leg>=40&&leg<5000);
-        add('interval',50,pace>=.15&&pace<25);add('homedist',52,d>160);
-        add('equatorDist',49,Math.abs(p.lat)>1);add('latitudeOnly',23);
-      }
-      const seed=route.home.join(',')+'|'+i;
-      let best;
-      for(const {id,priority} of candidates){
-        const family=bank[id], since=i-(families.get(id)??-1000);
-        for(const [variant,template] of family.lines.entries()){
-          const body=template.replace(/\{(\w+)\}/g,(_,key)=>String(values[key]));
-          const key=id+'.'+(variant+1), op=initials(body), skeleton=shape(body);
-          const lastUsed=used.get(key), lastOpening=openers.get(op), lastShape=wordings.get(skeleton);
-          let score=priority + (hash(seed+'|'+key)%1000)/1000;
-          score-= Math.max(0,7-since)*14;
-          const sky=['shadow','stars','equinoxSun','futureSun'], measures=['homedist','step','interval','trail','futureHome','futureStep','futurePace','futureArc','futureTrail'];
-          const recent=result.slice(-3);
-          if(sky.includes(id)&&recent.some(r=>sky.includes(r.id)))score-=50;
-          if(measures.includes(id)&&recent.slice(-2).every(r=>measures.includes(r.id))&&recent.length>=2)score-=50;
-          if(spoken.has(body))score-=160;
-          if(lastUsed!==undefined)score-=22+Math.max(0,26-(i-lastUsed))*2;
-          if(lastOpening!==undefined)score-=Math.max(0,12-(i-lastOpening))*4;
-          if(lastShape!==undefined)score-=Math.max(0,28-(i-lastShape))*3;
-          if(!best||score>best.score)best={score,id,key,op,skeleton,body,title:family.title};
-        }
-      }
-      const last = i === points.length - 1;
-      const story = !route.future && i > 0 && !last
-        ? storiesByAge[p.age] : undefined;
-      if (story) {
-        const key = 'science.' + p.age;
-        best = {id:key, key, title:story.title, body:story.body,
-          op:initials(story.body), skeleton:shape(story.body)};
-      }
-      const flags=[];
-      if(i-(families.get(best.id)??-1000)<=3)flags.push('Observation repeated within 3 stops');
-      if(i-(openers.get(best.op)??-1000)<=7)flags.push('Opening repeated within 7 stops');
-      if(i-(wordings.get(best.skeleton)??-1000)<=21)flags.push('Wording repeated within 21 stops');
-      if(i>=2 && result.slice(-2).every(r=>shape(r.body)===best.skeleton))flags.push('Three stops with only numbers or punctuation changing');
-      if(spoken.has(best.body))flags.push('Exact caption repeated on this journey');
-      spoken.add(best.body);
-      families.set(best.id,i);used.set(best.key,i);openers.set(best.op,i);wordings.set(best.skeleton,i);
-      result.push({day:i+1,age:p.age,id:best.id,variant:best.key,title:best.title,body:best.body,flags,
-        ...(story ? {sources:story.sources} : {}),
-        ...(last ? {endpoint:true,dateLabel:finalDate} : {}),
-        ...(last && localEvent ? {sources:route.ending.sources} : {}),
-        ...(i === points.length - 2 ? {nextFinal:finalDate} : {})});
+    const events = new Map();
+    function place(i, id, title, body) { events.set(i, {id, title, body}); }
+
+    // One screen where the route comes closest to the equator. A sampled point
+    // almost exactly on the line deserves the same treatment as a crossing.
+    let nearest = 0;
+    for (let i = 1; i < points.length; i++) {
+      if (Math.abs(points[i].lat) < Math.abs(points[nearest].lat)) nearest = i;
     }
-    return result;
+    if (nearest > 0 && nearest < last && Math.abs(home.lat) >= 15 && Math.abs(points[nearest].lat) <= 2) {
+      const modern = coordinate(home.lat, 'N', 'S');
+      place(nearest, 'equator', 'Near the equator', future
+        ? 'In this projection, your location would lie within two degrees of the equator. Its latitude today is ' + modern + '.'
+        : 'At this point the ground beneath your pin lay within two degrees of the equator. Its latitude today is ' + modern + '.');
+    }
+
+    const encounters = [];
+    for (const city of cities) {
+      const modern = distance(home, city);
+      if (modern < 3000) continue;
+      let best;
+      for (let i = 1; i < last; i++) {
+        const other = city.byAge.get(points[i].age);
+        if (!other) continue;
+        const then = distance(points[i], other);
+        if (then <= 750 && then <= modern / 4 && (!best || then < best.then)) best = {i, then, modern, city};
+      }
+      if (best) encounters.push(best);
+    }
+    const scheduled = [];
+    for (const {i, then, modern, city} of encounters.sort((a,b) => a.then/a.modern - b.then/b.modern)) {
+      if (events.has(i) || scheduled.some(j => Math.abs(i-j) < 5)) continue;
+      const separation = then < 10 ? 'less than 10' : 'about ' + km(then);
+      const subject = 'The ground beneath your pin and the ground beneath modern ' + city.name;
+      place(i, 'neighbour', 'Close to ' + city.name, subject +
+        (future ? ' would be ' : ' were ') + separation + ' kilometres apart' +
+        (future ? ' in this projection.' : '.') + ' Today they are about ' + km(modern) + ' kilometres apart.');
+      scheduled.push(i);
+    }
+
+    // Compare endpoints once, without equating displacement with distance travelled.
+    const fifty = points.findIndex(p => p.age === 50);
+    if (future && fifty > 0 && fifty < last && !events.has(fifty)) {
+      const displacement = distance(home, points[fifty]);
+      if (displacement < 500) place(fifty, 'nearHome', 'Still close to home',
+        'After 50 million years, this projection puts your pin ' +
+        (displacement < 10 ? 'less than 10' : 'about ' + km(displacement)) + ' kilometres from its starting point.');
+    }
+
+    // First sampled stop beyond each major distance, spaced away from better events.
+    // These are separations between coordinates, not lengths of the plate's path.
+    for (const threshold of [1000, 3000, 6000, 10000]) {
+      const i = points.findIndex(p => distance(home,p) >= threshold);
+      if (i <= 0 || i >= last || [...events.keys()].some(j => Math.abs(i-j) < 5)) continue;
+      if (!future && storiesByAge[points[i].age]) continue;
+      const separation = km(distance(home,points[i]));
+      place(i, 'separation', 'Far from home', future
+        ? 'On this map your pin would be about ' + separation + ' kilometres from its present coordinates.'
+        : 'On this map the ground beneath your pin lay about ' + separation + ' kilometres from its present coordinates.');
+    }
+
+    return points.map((p, i) => {
+      let caption = events.get(i);
+      if (i === last) {
+        const body = bank[ending].lines[0].replace('{invitation}', invitation).replace('{finalDate}', finalDate);
+        caption = {id:ending, title:bank[ending].title, body, endpoint:true, dateLabel:finalDate,
+          ...(localEnd ? {sources:route.ending.sources} : {})};
+      } else if (i === 0) {
+        caption = {id:'start', title:'Your starting point', body:future
+          ? 'Each day, follow this spot five million years farther into one possible future.'
+          : 'Each day, follow this spot back through another five million years of Earth’s history.'};
+      } else if (!caption && !future && storiesByAge[p.age]) {
+        const story = storiesByAge[p.age];
+        caption = {id:'science.' + p.age, title:story.title, body:story.body, sources:story.sources};
+      } else if (!caption && !future) {
+        const older = surface(p.map), younger = surface(points[i-1].map);
+        if (older && younger && older !== younger) place(i, 'shoreChange', 'A different shoreline',
+          'The map for ' + ageLabel(p.age,false) + ' places this spot ' + older + '. On the map for ' +
+          (points[i-1].age ? ageLabel(points[i-1].age,false) : 'today') + ', it lies ' + younger + '.');
+        caption = events.get(i);
+      }
+      if (!caption) caption = {id:'position', title:future ? 'Projected position' : 'Reconstructed position',
+        body:coordinate(p.lat,'N','S') + ', ' + coordinate(p.lon,'E','W')};
+      return {...caption, age:p.age, day:i+1, variant:caption.id, flags:[],
+        ...(i === last-1 ? {nextFinal:finalDate} : {})};
+    });
   }
   return {bank,selectJourney,ageLabel};
 })();
