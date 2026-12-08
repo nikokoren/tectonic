@@ -30,6 +30,7 @@
 </style>
 <div class="tectonic-panel" data-lat="{{ fields.latitude | default: '48.1374' | escape }}" data-lon="{{ fields.longitude | default: '11.5755' | escape }}"
  data-place="{{ place | escape }}" data-direction="{{ fields.direction | escape }}" data-trail="{{ fields.trail | escape }}" data-label="{{ fields.location_label | escape }}"
+ data-grid="{{ fields.show_grid | downcase | escape }}" data-equator="{{ fields.show_equator | downcase | escape }}"
  data-continents="{{ fields.continent_labels | escape }}" data-start="{{ fields.start_date | escape }}" data-offset="{{ trmnl.user.utc_offset | default: 0 | escape }}">
  <div class="tectonic-map"><canvas aria-label="Reconstructed globe"></canvas></div>
  <div class="tectonic-copy"><div><div class="tectonic-period"></div><div class="tectonic-age"></div><div class="tectonic-unit"></div></div>
@@ -96,13 +97,16 @@
        visible=!!point;
      }
    }
-   const spacing=size<220?30:10;
-   g.beginPath();
-   for(let lat=-90+spacing;lat<90;lat+=spacing) if(lat!==0)curve(true,lat);
-   for(let lon=-180;lon<180;lon+=spacing)curve(false,lon);
-   g.strokeStyle='rgba(0,0,0,.38)';g.lineWidth=1;g.stroke();
-   g.beginPath();curve(true,0);g.strokeStyle='#222';g.lineWidth=1.6;
-   g.setLineDash([5,3]);g.stroke();g.setLineDash([]);
+   if(settings.grid!=='no') {
+     g.beginPath();
+     for(let lat=-60;lat<=60;lat+=30) if(lat!==0)curve(true,lat);
+     for(let lon=-180;lon<180;lon+=30)curve(false,lon);
+     g.strokeStyle='rgba(0,0,0,.38)';g.lineWidth=1;g.stroke();
+   }
+   if(settings.equator!=='no') {
+     g.beginPath();curve(true,0);g.strokeStyle='#222';g.lineWidth=1.6;
+     g.setLineDash([5,3]);g.stroke();g.setLineDash([]);
+   }
    g.strokeStyle='#111';g.lineWidth=2;g.beginPath();g.arc(mid,mid,r,0,Math.PI*2);g.stroke();
    if(settings.trail!=='no') {
      for(const [color,width] of [['white',4],['black',2]]) {

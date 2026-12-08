@@ -49,6 +49,20 @@ custom_fields:
   options:
   - 'Yes'
   - 'No'
+- keyname: show_grid
+  name: Show latitude and longitude lines
+  field_type: select
+  default: 'yes'
+  options:
+  - 'Yes'
+  - 'No'
+- keyname: show_equator
+  name: Show equator
+  field_type: select
+  default: 'yes'
+  options:
+  - 'Yes'
+  - 'No'
 - keyname: title_bar
   name: Show title bar
   field_type: select
