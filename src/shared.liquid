@@ -146,10 +146,11 @@
      }
    }
    const used=[[mid-5,mid-5,10,10]],font=Math.max(10,Math.round(size*.039));
-   g.font='bold '+font+'px Barlow,sans-serif';g.textBaseline='middle';
+   g.font='bold '+font+'px Barlow,sans-serif';g.textBaseline='alphabetic';g.textAlign='left';
    function label(text,lat,lon,site) {
      const p=project(lat,lon);if(!p) return;
-     const [ax,ay]=p,h=font+7,pad=Math.max(5,Math.round(font*.45)),w=Math.min(size-4,Math.ceil(g.measureText(text).width)+pad*2);
+     const metrics=g.measureText(text);
+     const [ax,ay]=p,h=font+7,pad=Math.max(5,Math.round(font*.45)),w=Math.min(size-4,Math.ceil(metrics.width)+pad*2);
      // Closest readable position first. Search both sides and several rows when crowded.
      const candidates=[];
      for(let row=0; row<=Math.ceil(size/h); row++) {
@@ -171,7 +172,12 @@
        if(used.some(([u,v,a,b])=>x<u+a+2&&x+w+2>u&&y<v+b+2&&y+h+2>v))continue;
        used.push([x,y,w,h]);g.strokeStyle='black';g.lineWidth=1;g.beginPath();g.moveTo(ax,ay);g.lineTo(Math.max(x+3,Math.min(x+w-3,ax)),Math.max(y+3,Math.min(y+h-3,ay)));g.stroke();
        g.fillStyle=site?'black':'white';g.beginPath();g.roundRect(x,y,w,h,Math.min(6,h*.25));g.fill();g.stroke();
-       g.fillStyle=site?'white':'black';g.fillText(text,x+pad,y+h/2,w-pad*2);break;
+       // Center the visible ink, including side bearings and descenders.
+       const maxWidth=w-pad*2,scale=Math.min(1,maxWidth/(metrics.width || 1));
+       const inkCenterX=(metrics.actualBoundingBoxRight-metrics.actualBoundingBoxLeft)*scale/2;
+       const baseline=y+(h+metrics.actualBoundingBoxAscent-metrics.actualBoundingBoxDescent)/2;
+       g.fillStyle=site?'white':'black';
+       g.fillText(text,x+w/2-inkCenterX,baseline,maxWidth);break;
      }
    }
    if(enabled(settings.label,true)) label(settings.place,stop.lat,stop.lon,true);
