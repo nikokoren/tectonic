@@ -74,3 +74,4 @@ custom_fields:
   name: Contact the author
   field_type: author_bio
   email_address: isarworks@gmail.com
+  category: "education,discovery"
