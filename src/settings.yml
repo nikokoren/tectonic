@@ -1,5 +1,5 @@
 name: Tectonic Time Machine
-description: Follow the ground beneath your feet through Earth’s past or possible future, five million years each day.
+description: Travel 5 million years every day
 strategy: static
 static_data: '{}'
 refresh_interval: 60
