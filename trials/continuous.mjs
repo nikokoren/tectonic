@@ -45,3 +45,19 @@ for(const futureOnly of [true,false]) {
   }
 }
 console.log('Continuous journey and one-way checks passed');
+
+const back='We’ve traveled back to', forward='We’ve traveled forward to';
+for(const [run,period] of [[munich,316],[portland,122]]) {
+  for(const mode of ['continuous','past','future']) {
+    let previous=0, expected='';
+    for(let d=0;d<=2*period;d++) {
+      const current=run(d,mode);
+      const signed=current.stop.age*(current.future?1:-1);
+      if(signed!==previous) expected=signed>previous?forward:back;
+      assert.equal(current.phase,expected,mode+' day '+d);
+      previous=signed;
+    }
+  }
+}
+assert.equal(simulate(0,-140)(999).phase,'');
+console.log('Arrival labels passed for both cycles and held endpoints');
