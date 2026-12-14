@@ -26,9 +26,8 @@ for(let day=0;day<632;day++) {
   assert.ok(current.stop.caption.body && !current.stop.caption.body.includes('recipe settings'));
   assert.equal(current.stop.age,munich(day+316).stop.age);
 }
-assert.notEqual(munich(1).stop.caption.body,munich(215).stop.caption.body);
-assert.notEqual(munich(217).stop.caption.body,munich(315).stop.caption.body);
-assert.equal(munich(203).stop.caption.title,'After the impact');
+assert.equal(munich(203).stop.caption.title,'The dinosaurs that survived');
+assert.equal(munich(0).stop.caption.body,munich(216).stop.caption.body);
 for(const mode of ['past','future']) assert.ok(munich(999,mode).stop.caption.endpoint);
 const portland=simulate(45.52,-122.68);
 assert.deepEqual([10,11,12].map(i=>portland(i).stop.age),[50,54,50]);

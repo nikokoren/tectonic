@@ -105,6 +105,20 @@
    }
    const distance=imperial?'miles':'kilometres';
    const byTitle={
+     'Footprints in the ash':['Footprints in the ash','In about 1.4 million years, three of our early relatives will walk through wet volcanic ash at Laetoli, in what is now Tanzania. A fresh fall of ash will cover their footprints and preserve them for millions of years.'],
+     'The ice takes hold':['The ice takes hold','A permanent ice sheet covers East Antarctica. It has been growing for about four million years, but the western coast is still free of ice.'],
+     'The dinosaurs that survived':['The dinosaurs that survived','A million years have passed since an asteroid struck what is now Mexico. Birds are the only dinosaurs left. Every sparrow, penguin and hummingbird alive today descends from those survivors.'],
+     'The dinosaurs are still here':['Four million years before impact','Giant plant eaters roam the land and pterosaurs fly overhead. In four million years, an asteroid will strike what is now Mexico. Of all the dinosaurs, only birds will survive.'],
+     'A compass that keeps pointing north':['A compass that keeps pointing north','Sometimes Earth’s magnetic field reverses and a compass needle points south. For nearly 40 million years, including this moment in the Cretaceous, the needle points north.'],
+     'The dinosaurs are newcomers':['The dinosaurs are newcomers','Some of the earliest known dinosaurs live in what will become Argentina and Brazil. More than 160 million years separate these animals from the asteroid impact that ends the reign of the giant dinosaurs.'],
+     'After the greatest extinction':['After the greatest extinction','Two million years have passed since the greatest mass extinction in Earth’s history. Enormous eruptions in Siberia helped trigger it. Among the victims were the last trilobites, after nearly 270 million years in the oceans.'],
+     'Twice around the Milky Way':['Twice around the Milky Way','The Sun carries Earth around the centre of our galaxy roughly once every 230 million years. By the time humans appear, our planet will have made almost two more complete circuits.'],
+     'An ocean between Scotland and England':['An ocean between Scotland and England','The Scottish Highlands and England lie on opposite shores of an ocean called Iapetus. The rift that opened it began roughly 155 million years before this scene, long before either coast looked like Britain.'],
+     'Before the Cambrian explosion':['Before the Cambrian explosion','Animals move across the sea floor, leaving tracks in the mud. During the Cambrian explosion, the fossil record will fill with early relatives of animals as different as shrimp and snails.'],
+     'Brazil turns south':['Brazil turns south','In this projection, the site of Rio de Janeiro lies 5.6° south of the equator. On the map for 100 million years from now, it lies just 1.3° south.'],
+     'Back across the equator':['Quito south of the equator','In this scenario the ground beneath Quito reaches 17.9° north before turning south. On the map for 140 million years from now, it lies 1.2° south of the equator.'],
+     'Almost back to Sydney’s latitude':['Sydney’s looping path','The model places Sydney near the equator 75 million years from now. On the map for 245 million years, it lies at 32.3° south, close to its modern latitude of 33.9° south.'],
+     'The equator reaches eastern India':['The equator reaches eastern India','The ground beneath Kolkata lies at 22.6° north today. In this projection the equator passes close to the site of the city.'],
      'Sea monsters in the middle of Kansas':['Sea monsters in Kansas','Marine reptiles swim over Kansas. Their bones settle into chalky mud, hundreds of [distance] from the modern coast.'],
      'Australia begins to leave Antarctica':['Australia drifts north','Australia begins to pull away from Antarctica. Each year the ocean between them widens by '+(imperial?'a fraction of an inch.':'a few millimetres.')],
      'Halifax has a Moroccan neighbour':['Across a narrow divide','The sites of Halifax and Casablanca lie about [km:300] apart. The Atlantic is about to open between them.'],
@@ -131,10 +145,9 @@
    const boundary=caption.id==='nearHome'?body.lastIndexOf(' would lie '):-1;
    let rendered=boundary<0?format(body):body.slice(0,boundary)+format(body.slice(boundary));
    if(caption.id==='neighbour') rendered=rendered.replace('The ground beneath your pin and the ground beneath modern ','Your site and the site of modern ');
-   if(boundary>=0 && rendered.length>140) {
-     const tail=format(body.slice(boundary)).replace(' from its starting point.',' from home.').replace(' as the crow flies.','.');
-     rendered='Your pin'+tail;
-     if(rendered.length>140) rendered=rendered.split(' That’s roughly')[0];
+   if(boundary>=0) {
+     const subject=body.slice(0,boundary).replace('After 50 million years, ','In this projection, ');
+     rendered=subject+format(body.slice(boundary)).replace(' from its starting point.',' from its present position.');
    }
    return {title:format(title),body:rendered};
  }
@@ -155,6 +168,7 @@
  function journeyFrame(atlas,lat,lon,mode,name,day) {
    const arrival=forward=>forward?'We’ve traveled forward to':'We’ve traveled back to';
    const continuous=mode==='continuous';
+   const today={title:'The ground in motion',body:'The ground beneath your pin moves with a tectonic plate. The pin marks its position today. Even a slow drift can carry a continent across an ocean.'};
    const past=mode==='future' ? null : atlas.journey(lat,lon,false,name);
    const ahead=mode==='past' ? null : atlas.journey(lat,lon,true,name);
    const backSteps=past ? past.steps.length-1 : 0;
@@ -164,7 +178,8 @@
      const route=past || ahead;
      if(!route) return null;
      const index=Math.min(day,route.steps.length-1);
-     return {route,index,stop:route.steps[index],future:mode==='future',phase:index ? arrival(mode==='future') : ''};
+     const stop=route.steps[index];
+     return {route,index,stop:index===0 && cycle ? {...stop,caption:today} : stop,future:mode==='future',phase:index ? arrival(mode==='future') : ''};
    }
    const offset=day%cycle;
    const future=offset>=2*backSteps;
@@ -179,12 +194,7 @@
    const phase=day ? arrival(forward) : '';
    let caption=stop.caption;
    if(index===0) {
-     const next=future ? 'into one possible future' : 'back into the past';
-     const first=route.steps[1].age;
-     const jump=first===5 ? 'five million years' : first+' million years';
-     caption={title:day ? 'Back home' : 'Your starting point',
-       body:(day ? 'Your pin is back at its present-day location.' : 'Your journey begins here.')+
-         ' Tomorrow we travel '+jump+' '+next+'.'};
+     caption=today;
    } else if(index===limit) {
      let reason='The model can trace this spot no further into the past.';
      if(future) reason=route.reason==='scenario' ? 'This is the last map in our projection.' :
@@ -194,18 +204,6 @@
      else if(route.limit==='rotation') reason='Older maps lack the record of plate motion we need to place your pin.';
      caption={title:future ? 'As far ahead as we can go' : 'As far back as we can go',
        body:reason+(limit===1 ? ' Tomorrow we return to the present.' : ' Tomorrow we start back towards the present.')};
-   } else if(!future && returning) {
-     const alternatives=atlas.stories.filter(story=>story.age===stop.age && story.body!==caption.body && story.id!=='s5');
-     if(alternatives.length) caption=alternatives[Math.floor(day/cycle)%alternatives.length];
-     if(stop.age===65 && route.steps[index+1].age>=70)
-       caption={title:'After the impact',body:'Since our last stop, an asteroid has struck what is now Mexico. Of all the dinosaurs that roamed Earth, only birds have survived.'};
-   } else if(!future && stop.age===70 && route.steps[index-1].age===65) {
-     caption={title:'Before the impact',body:'We’ve travelled back past the asteroid impact. Giant dinosaurs still roam the land, and the asteroid is four million years away.'};
-   } else if(future && returning && caption.id.startsWith('evidence.')) {
-     // Shift the undated stories by half the catalogue. Dated forecasts stay put.
-     const evidence=atlas.manifest.futureCaptions.evidence;
-     const original=Number(caption.id.split('.')[1]);
-     caption=evidence[(original+Math.ceil(evidence.length/2))%evidence.length];
    }
    return {route,index,stop:{...stop,caption},future,phase};
  }

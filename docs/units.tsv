@@ -1,6 +1,6 @@
 Source	Units	Title length	Body length	Title	Body
-pool	metric	21	257	Footprints in the ash	Our first jump takes us past the oldest known footprints of early humans. Some 3.6 million years ago, three of our relatives walked through wet volcanic ash in what is now Tanzania. Another layer of ash buried their tracks and preserved them for us to find.
-pool	imperial	21	257	Footprints in the ash	Our first jump takes us past the oldest known footprints of early humans. Some 3.6 million years ago, three of our relatives walked through wet volcanic ash in what is now Tanzania. Another layer of ash buried their tracks and preserved them for us to find.
+pool	metric	21	217	Footprints in the ash	In about 1.4 million years, three of our early relatives will walk through wet volcanic ash at Laetoli, in what is now Tanzania. A fresh fall of ash will cover their footprints and preserve them for millions of years.
+pool	imperial	21	217	Footprints in the ash	In about 1.4 million years, three of our early relatives will walk through wet volcanic ash at Laetoli, in what is now Tanzania. A fresh fall of ash will cover their footprints and preserve them for millions of years.
 pool	metric	33	234	The last gap between the Americas	Shallow water still separates North and South America at Panama. In about two million years the last gap will close, giving land animals a route between the continents and cutting off the passage between the Pacific and the Caribbean.
 pool	imperial	33	234	The last gap between the Americas	Shallow water still separates North and South America at Panama. In about two million years the last gap will close, giving land animals a route between the continents and cutting off the passage between the Pacific and the Caribbean.
 pool	metric	23	191	Before the Grand Canyon	In about five million years, the Colorado River will begin carving a continuous canyon across northern Arizona. Some of the rock it cuts through will already be more than a billion years old.
@@ -11,8 +11,8 @@ pool	metric	30	120	A giant shark roams the oceans	A giant shark called megalodon
 pool	imperial	30	120	A giant shark roams the oceans	A giant shark called megalodon hunts whales. Hold up your hand and you have a fair idea of the size of one of its teeth.
 pool	metric	26	141	Japan pulls away from Asia	The land that will become Japan is pulling away from mainland Asia. Water is filling the widening gap between them, forming the Sea of Japan.
 pool	imperial	26	141	Japan pulls away from Asia	The land that will become Japan is pulling away from mainland Asia. Water is filling the widening gap between them, forming the Sea of Japan.
-pool	metric	18	145	The ice takes hold	East Antarctica already has a permanent ice sheet. It began growing about four million years ago, and the ice has yet to reach the western coast.
-pool	imperial	18	145	The ice takes hold	East Antarctica already has a permanent ice sheet. It began growing about four million years ago, and the ice has yet to reach the western coast.
+pool	metric	18	139	The ice takes hold	A permanent ice sheet covers East Antarctica. It has been growing for about four million years, but the western coast is still free of ice.
+pool	imperial	18	139	The ice takes hold	A permanent ice sheet covers East Antarctica. It has been growing for about four million years, but the western coast is still free of ice.
 pool	metric	33	176	A crack where the Red Sea will be	Arabia is beginning to pull away from Africa. Along the line that will become the Red Sea, the ground stretches and sinks. Seawater will reach the rift millions of years later.
 pool	imperial	33	176	A crack where the Red Sea will be	Arabia is beginning to pull away from Africa. Along the line that will become the Red Sea, the ground stretches and sinks. Seawater will reach the rift millions of years later.
 pool	metric	34	178	Antarctica before the great freeze	East Antarctica is about a million years away from growing a permanent ice sheet. Snow will begin to survive one summer after another, building up into ice that stays year-round.
@@ -31,10 +31,10 @@ pool	metric	35	262	The stones on both sides of the sea	Lava is spreading across 
 pool	imperial	35	262	The stones on both sides of the sea	Lava is spreading across what is now Northern Ireland and western Scotland. As it cools, it cracks into columns. You can walk across their tops at the Giant’s Causeway in Northern Ireland and see them towering over Fingal’s Cave on the Scottish island of Staffa.
 pool	metric	41	129	Greenland opens a sea on its western side	Greenland is pulling away from eastern Canada. New ocean floor is beginning to form in the gap that will become the Labrador Sea.
 pool	imperial	41	129	Greenland opens a sea on its western side	Greenland is pulling away from eastern Canada. New ocean floor is beginning to form in the gap that will become the Labrador Sea.
-pool	metric	27	207	The dinosaurs that survived	A million years ago, an asteroid struck what is now Mexico and wiped out every dinosaur group except birds. Every sparrow, penguin and hummingbird alive in the modern world descends from birds that survived.
-pool	imperial	27	207	The dinosaurs that survived	A million years ago, an asteroid struck what is now Mexico and wiped out every dinosaur group except birds. Every sparrow, penguin and hummingbird alive in the modern world descends from birds that survived.
-pool	metric	28	160	The dinosaurs are still here	Giant plant-eating dinosaurs still roam the land, and pterosaurs fly overhead. The asteroid that ends the age of the great dinosaurs is four million years away.
-pool	imperial	28	160	The dinosaurs are still here	Giant plant-eating dinosaurs still roam the land, and pterosaurs fly overhead. The asteroid that ends the age of the great dinosaurs is four million years away.
+pool	metric	27	189	The dinosaurs that survived	A million years have passed since an asteroid struck what is now Mexico. Birds are the only dinosaurs left. Every sparrow, penguin and hummingbird alive today descends from those survivors.
+pool	imperial	27	189	The dinosaurs that survived	A million years have passed since an asteroid struck what is now Mexico. Birds are the only dinosaurs left. Every sparrow, penguin and hummingbird alive today descends from those survivors.
+pool	metric	32	175	Four million years before impact	Giant plant eaters roam the land and pterosaurs fly overhead. In four million years, an asteroid will strike what is now Mexico. Of all the dinosaurs, only birds will survive.
+pool	imperial	32	175	Four million years before impact	Giant plant eaters roam the land and pterosaurs fly overhead. In four million years, an asteroid will strike what is now Mexico. Of all the dinosaurs, only birds will survive.
 pool	metric	40	189	New Zealand’s continent leaves Australia	A strip of new ocean floor is widening off eastern Australia. On the far side is Zealandia, the continent that carries modern New Zealand. The water between them will become the Tasman Sea.
 pool	imperial	40	189	New Zealand’s continent leaves Australia	A strip of new ocean floor is widening off eastern Australia. On the far side is Zealandia, the continent that carries modern New Zealand. The water between them will become the Tasman Sea.
 pool	metric	22	115	Sea monsters in Kansas	Marine reptiles swim over Kansas. Their bones settle into chalky mud, hundreds of kilometres from the modern coast.
@@ -47,8 +47,8 @@ pool	metric	37	207	India is still attached to Madagascar	Within a few million ye
 pool	imperial	37	207	India is still attached to Madagascar	Within a few million years, India will break away from Madagascar and continue north. Tens of millions of years later it will collide with Asia and push up the highest mountain range on Earth, the Himalayas.
 pool	metric	23	234	Cliffs made by plankton	The white cliffs of Dover are taking shape on the floor of a sea. Microscopic algae shed tiny chalk plates that settle in the mud. Layer by layer, those plates will become much of the chalk you can hold in your hand in modern England.
 pool	imperial	23	234	Cliffs made by plankton	The white cliffs of Dover are taking shape on the floor of a sea. Microscopic algae shed tiny chalk plates that settle in the mud. Layer by layer, those plates will become much of the chalk you can hold in your hand in modern England.
-pool	metric	35	183	A compass that keeps pointing north	Sometimes Earth’s magnetic field flips and a compass needle points south. A compass at this stop would point north, partway through a stretch of nearly 40 million years between flips.
-pool	imperial	35	183	A compass that keeps pointing north	Sometimes Earth’s magnetic field flips and a compass needle points south. A compass at this stop would point north, partway through a stretch of nearly 40 million years between flips.
+pool	metric	35	171	A compass that keeps pointing north	Sometimes Earth’s magnetic field reverses and a compass needle points south. For nearly 40 million years, including this moment in the Cretaceous, the needle points north.
+pool	imperial	35	171	A compass that keeps pointing north	Sometimes Earth’s magnetic field reverses and a compass needle points south. For nearly 40 million years, including this moment in the Cretaceous, the needle points north.
 pool	metric	27	220	What colour was a dinosaur?	A small dinosaur in what is now China runs on two legs, its tail covered in fine feathers. Traces of pigment will survive in the fossil, letting scientists work out even the pattern of light and dark stripes on its tail.
 pool	imperial	27	220	What colour was a dinosaur?	A small dinosaur in what is now China runs on two legs, its tail covered in fine feathers. Traces of pigment will survive in the fossil, letting scientists work out even the pattern of light and dark stripes on its tail.
 pool	metric	30	220	India leaves Antarctica behind	New ocean floor is growing between India and Antarctica as India begins its long journey north. Geologists have traced matching bands of magnetised rock in the seabed off Antarctica to work out when the two pulled apart.
@@ -75,14 +75,14 @@ pool	metric	24	242	Before the Eye of Quebec	In about a million years, an asteroi
 pool	imperial	24	242	Before the Eye of Quebec	In about a million years, an asteroid will strike what is now Quebec. Erosion will wear away much of the crater, but its circular outline will survive. In modern Canada, a ring-shaped reservoir traces it so clearly that astronauts can see it.
 pool	metric	32	229	Trees that will break like glass	Rivers in what is now Arizona carry fallen trees into channels where sediment buries them. Dissolved silica seeps into the wood and crystallizes. In the modern Petrified Forest, these trunks break clean across like rods of glass.
 pool	imperial	32	229	Trees that will break like glass	Rivers in what is now Arizona carry fallen trees into channels where sediment buries them. Dissolved silica seeps into the wood and crystallizes. In the modern Petrified Forest, these trunks break clean across like rods of glass.
-pool	metric	27	177	The dinosaurs are newcomers	Some of the earliest dinosaurs we know live in what will become Argentina and Brazil. From here, the asteroid that ends their reign is more than 160 million years in the future.
-pool	imperial	27	177	The dinosaurs are newcomers	Some of the earliest dinosaurs we know live in what will become Argentina and Brazil. From here, the asteroid that ends their reign is more than 160 million years in the future.
+pool	metric	27	203	The dinosaurs are newcomers	Some of the earliest known dinosaurs live in what will become Argentina and Brazil. More than 160 million years separate these animals from the asteroid impact that ends the reign of the giant dinosaurs.
+pool	imperial	27	203	The dinosaurs are newcomers	Some of the earliest known dinosaurs live in what will become Argentina and Brazil. More than 160 million years separate these animals from the asteroid impact that ends the reign of the giant dinosaurs.
 pool	metric	19	154	When the rains come	Much of Pangaea is dry. In about a million years, a series of wetter spells will interrupt that dry climate. Together they span roughly two million years.
 pool	imperial	19	154	When the rains come	Much of Pangaea is dry. In about a million years, a series of wetter spells will interrupt that dry climate. Together they span roughly two million years.
 pool	metric	38	208	A riverbank forest near the South Pole	Trees grow along Antarctic rivers so far south that winter brings months of darkness. In the modern Transantarctic Mountains, researchers found 99 trunks turned to stone, still standing where the forest grew.
 pool	imperial	38	208	A riverbank forest near the South Pole	Trees grow along Antarctic rivers so far south that winter brings months of darkness. In the modern Transantarctic Mountains, researchers found 99 trunks turned to stone, still standing where the forest grew.
-pool	metric	29	246	After the greatest extinction	Two million years ago, enormous volcanic eruptions in Siberia helped trigger the greatest mass extinction in Earth’s history. Most species in the oceans died out, including the last trilobites, whose fossils fill almost 270 million years of rock.
-pool	imperial	29	246	After the greatest extinction	Two million years ago, enormous volcanic eruptions in Siberia helped trigger the greatest mass extinction in Earth’s history. Most species in the oceans died out, including the last trilobites, whose fossils fill almost 270 million years of rock.
+pool	metric	29	223	After the greatest extinction	Two million years have passed since the greatest mass extinction in Earth’s history. Enormous eruptions in Siberia helped trigger it. Among the victims were the last trilobites, after nearly 270 million years in the oceans.
+pool	imperial	29	223	After the greatest extinction	Two million years have passed since the greatest mass extinction in Earth’s history. Enormous eruptions in Siberia helped trigger it. Among the victims were the last trilobites, after nearly 270 million years in the oceans.
 pool	metric	22	212	Before the great dying	Trilobites still crawl across the seabed. In about three million years, volcanic activity in what is now Siberia will release enough greenhouse gas to help trigger a mass extinction. No trilobite will survive it.
 pool	imperial	22	212	Before the great dying	Trilobites still crawl across the seabed. In about three million years, volcanic activity in what is now Siberia will release enough greenhouse gas to help trigger a mass extinction. No trilobite will survive it.
 pool	metric	41	158	When India and Antarctica shared a forest	India and Antarctica are joined, and the same trees grow on both. Fossil leaves that Captain Scott’s team collected in Antarctica match leaves found in India.
@@ -131,8 +131,8 @@ pool	metric	42	191	What could burn before there were forests?	Wildfires burn thr
 pool	imperial	42	191	What could burn before there were forests?	Wildfires burn through a landscape dotted with small plants and strange growths made of tiny tubes. In Wales, some of those tubes survive as charcoal, so we can see what actually caught fire.
 pool	metric	17	188	Ice on the Sahara	An ice sheet is moving across the land that will become the Sahara. In the modern Algerian desert you can still find the grooves it carved into the rock and trace which way the ice flowed.
 pool	imperial	17	188	Ice on the Sahara	An ice sheet is moving across the land that will become the Sahara. In the modern Algerian desert you can still find the grooves it carved into the rock and trace which way the ice flowed.
-pool	metric	26	156	Twice around the Milky Way	The Sun carries Earth around the centre of our galaxy about once every 230 million years. Between this stop and the modern world, we have time for two laps.
-pool	imperial	26	156	Twice around the Milky Way	The Sun carries Earth around the centre of our galaxy about once every 230 million years. Between this stop and the modern world, we have time for two laps.
+pool	metric	26	179	Twice around the Milky Way	The Sun carries Earth around the centre of our galaxy roughly once every 230 million years. By the time humans appear, our planet will have made almost two more complete circuits.
+pool	imperial	26	179	Twice around the Milky Way	The Sun carries Earth around the centre of our galaxy roughly once every 230 million years. By the time humans appear, our planet will have made almost two more complete circuits.
 pool	metric	32	221	The seabed at the top of Everest	Tiny sea creatures live on a tropical seafloor. Pieces of their skeletons collect in the mud that will become limestone. Hundreds of millions of years later, climbers on the summit of Everest will stand on that very rock.
 pool	imperial	32	221	The seabed at the top of Everest	Tiny sea creatures live on a tropical seafloor. Pieces of their skeletons collect in the mud that will become limestone. Hundreds of millions of years later, climbers on the summit of Everest will stand on that very rock.
 pool	metric	30	240	Meteorites in a Swedish quarry	An asteroid has broken apart between Mars and Jupiter, sending fragments down onto a seabed in what is now Sweden. Scientists will recover more than a hundred fossil meteorites from a single quarry where that seabed is cut into floor tiles.
@@ -141,8 +141,8 @@ pool	metric	30	211	The first green traces on land	Some of the earliest evidence 
 pool	imperial	30	211	The first green traces on land	Some of the earliest evidence of plants on land is small enough to fit on a microscope slide. Tiny spores preserved in rocks in Argentina tell us plants were already growing on land long before there were trees.
 pool	metric	23	183	A feast in the open sea	Plankton are flourishing in the oceans. They provide food for a growing variety of animals that strain tiny meals out of the water, helping to transform who eats whom in the open sea.
 pool	imperial	23	183	A feast in the open sea	Plankton are flourishing in the oceans. They provide food for a growing variety of animals that strain tiny meals out of the water, helping to transform who eats whom in the open sea.
-pool	metric	37	191	An ocean between Scotland and England	The Scottish Highlands and England lie on opposite sides of an ocean called Iapetus. The rift that opened it began roughly 650 million years ago, long before either coast looked like Britain.
-pool	imperial	37	191	An ocean between Scotland and England	The Scottish Highlands and England lie on opposite sides of an ocean called Iapetus. The rift that opened it began roughly 650 million years ago, long before either coast looked like Britain.
+pool	metric	37	206	An ocean between Scotland and England	The Scottish Highlands and England lie on opposite shores of an ocean called Iapetus. The rift that opened it began roughly 155 million years before this scene, long before either coast looked like Britain.
+pool	imperial	37	206	An ocean between Scotland and England	The Scottish Highlands and England lie on opposite shores of an ocean called Iapetus. The rift that opened it began roughly 155 million years before this scene, long before either coast looked like Britain.
 pool	metric	32	232	A seabed in the Canadian Rockies	A seabed from around this time will end up high in the Canadian Rockies. Its mud preserves even the soft bodies of animals that usually vanish after death, giving scientists a glimpse of all the life that shells and bones leave out.
 pool	imperial	32	232	A seabed in the Canadian Rockies	A seabed from around this time will end up high in the Canadian Rockies. Its mud preserves even the soft bodies of animals that usually vanish after death, giving scientists a glimpse of all the life that shells and bones leave out.
 pool	metric	20	203	Eyes made of crystal	Some trilobites look out at the sea through tiny lenses made of calcite, the same mineral that makes up limestone. The lenses can survive as fossils, so scientists can study how these eyes focused light.
@@ -151,8 +151,8 @@ pool	metric	25	200	Before corals built reefs	In shallow seas over what is now Si
 pool	imperial	25	200	Before corals built reefs	In shallow seas over what is now Siberia, sponges with cup-shaped skeletons grow close together. Their skeletons build some of the earliest animal reefs on Earth, creating shelter for other creatures.
 pool	metric	33	243	Before Pangaea, there is Gondwana	A series of collisions has brought India, Madagascar, Australia and parts of Antarctica together with Africa. They are becoming part of Gondwana, a continent so large that much of the land in the modern Southern Hemisphere once belonged to it.
 pool	imperial	33	243	Before Pangaea, there is Gondwana	A series of collisions has brought India, Madagascar, Australia and parts of Antarctica together with Africa. They are becoming part of Gondwana, a continent so large that much of the land in the modern Southern Hemisphere once belonged to it.
-pool	metric	29	216	Before the Cambrian explosion	Animals are already moving across the sea floor, leaving tracks in the mud. The Cambrian explosion still lies ahead, when the fossil record will fill with early relatives of animals as different as shrimp and snails.
-pool	imperial	29	216	Before the Cambrian explosion	Animals are already moving across the sea floor, leaving tracks in the mud. The Cambrian explosion still lies ahead, when the fossil record will fill with early relatives of animals as different as shrimp and snails.
+pool	metric	29	187	Before the Cambrian explosion	Animals move across the sea floor, leaving tracks in the mud. During the Cambrian explosion, the fossil record will fill with early relatives of animals as different as shrimp and snails.
+pool	imperial	29	187	Before the Cambrian explosion	Animals move across the sea floor, leaving tracks in the mud. During the Cambrian explosion, the fossil record will fill with early relatives of animals as different as shrimp and snails.
 pool	metric	21	104	Australia heads north	In this projection, Perth and Beijing would be 6,900 kilometres apart, down from 8,000 kilometres today.
 pool	imperial	21	106	Australia heads north	In this projection, Perth and Beijing would be about 4,300 miles apart, down from about 5,000 miles today.
 pool	metric	30	109	An equatorial city heads north	Quito sits almost on the equator today. In this scenario its patch of Ecuador would already be at 5.1° north.
@@ -171,12 +171,12 @@ pool	metric	22	129	India changes latitude	At 5.6° north, the ground beneath Mum
 pool	imperial	22	129	India changes latitude	At 5.6° north, the ground beneath Mumbai would be much closer to the equator than it is today. Modern Mumbai lies at 19.1° north.
 pool	metric	22	114	A wider South Atlantic	Cape Town and Buenos Aires would be 10,900 kilometres apart in this projection. Today the gap is 6,900 kilometres.
 pool	imperial	22	115	A wider South Atlantic	Cape Town and Buenos Aires would be about 6,800 miles apart in this projection. Today the gap is about 4,300 miles.
-pool	metric	18	153	Brazil turns south	Ten million years earlier in this scenario, the ground beneath Rio lay at 1.3° south. This map puts it back at 5.6° south, heading away from the equator.
-pool	imperial	18	153	Brazil turns south	Ten million years earlier in this scenario, the ground beneath Rio lay at 1.3° south. This map puts it back at 5.6° south, heading away from the equator.
+pool	metric	18	146	Brazil turns south	In this projection, the site of Rio de Janeiro lies 5.6° south of the equator. On the map for 100 million years from now, it lies just 1.3° south.
+pool	imperial	18	146	Brazil turns south	In this projection, the site of Rio de Janeiro lies 5.6° south of the equator. On the map for 100 million years from now, it lies just 1.3° south.
 pool	metric	20	123	The Atlantic narrows	Between 100 and 125 million years from now, the Boston to Dakar gap would shrink from 7,700 kilometres to 6,400 kilometres.
 pool	imperial	20	125	The Atlantic narrows	Between 100 and 125 million years from now, the Boston to Dakar gap would shrink from about 4,800 miles to about 4,000 miles.
-pool	metric	23	127	Back across the equator	In this scenario the ground beneath Quito would reach 17.9° north before turning south. At this stop it would be at 1.2° south.
-pool	imperial	23	127	Back across the equator	In this scenario the ground beneath Quito would reach 17.9° north before turning south. At this stop it would be at 1.2° south.
+pool	metric	26	161	Quito south of the equator	In this scenario the ground beneath Quito reaches 17.9° north before turning south. On the map for 140 million years from now, it lies 1.2° south of the equator.
+pool	imperial	26	161	Quito south of the equator	In this scenario the ground beneath Quito reaches 17.9° north before turning south. On the map for 140 million years from now, it lies 1.2° south of the equator.
 pool	metric	18	144	London moves north	London is at 51.5° north on a modern globe. In this scenario the ground beneath it would reach 60.4° north, farther north than modern Edinburgh.
 pool	imperial	18	144	London moves north	London is at 51.5° north on a modern globe. In this scenario the ground beneath it would reach 60.4° north, farther north than modern Edinburgh.
 pool	metric	18	119	Across the Pacific	Vancouver and Tokyo are 7,600 kilometres apart today. Their projected positions would put them 13,100 kilometres apart.
@@ -185,8 +185,8 @@ pool	metric	25	105	Tokyo changes hemispheres	Modern Tokyo lies at 35.7° north. 
 pool	imperial	25	105	Tokyo changes hemispheres	Modern Tokyo lies at 35.7° north. This map puts its patch of Japan just across the equator at 0.7° south.
 pool	metric	16	106	Almost antipodes	Mexico City and Tokyo would be 19,000 kilometres apart. Halfway around Earth is roughly 20,000 kilometres.
 pool	imperial	16	102	Almost antipodes	Mexico City and Tokyo would be about 11,800 miles apart. Halfway around Earth is roughly 12,400 miles.
-pool	metric	33	120	The equator reaches eastern India	The ground beneath Kolkata would lie at the equator, close to the equator. On a modern globe the city is at 22.6° north.
-pool	imperial	33	120	The equator reaches eastern India	The ground beneath Kolkata would lie at the equator, close to the equator. On a modern globe the city is at 22.6° north.
+pool	metric	33	122	The equator reaches eastern India	The ground beneath Kolkata lies at 22.6° north today. In this projection the equator passes close to the site of the city.
+pool	imperial	33	122	The equator reaches eastern India	The ground beneath Kolkata lies at 22.6° north today. In this projection the equator passes close to the site of the city.
 pool	metric	34	116	An equatorial latitude for Beijing	On a globe of Earth today, Beijing is at 39.9° north. This scenario would bring the ground beneath it to 0.7° north.
 pool	imperial	34	116	An equatorial latitude for Beijing	On a globe of Earth today, Beijing is at 39.9° north. This scenario would bring the ground beneath it to 0.7° north.
 pool	metric	18	101	Dakar draws closer	Dakar and Boston would be 2,500 kilometres apart in this scenario. Today the gap is 5,900 kilometres.
@@ -195,8 +195,8 @@ pool	metric	24	125	Senegal far to the north	Dakar is at 14.7° north today. At 5
 pool	imperial	24	125	Senegal far to the north	Dakar is at 14.7° north today. At 57.2° north in this scenario, its ground would lie farther north than Edinburgh does today.
 pool	metric	28	104	The equator reaches the Cape	Cape Town stands at 33.9° south today. Its patch of southern Africa would lie at 0.6° north on this map.
 pool	imperial	28	104	The equator reaches the Cape	Cape Town stands at 33.9° south today. Its patch of southern Africa would lie at 0.6° north on this map.
-pool	metric	32	160	Almost back to Sydney’s latitude	The ground beneath Sydney was near the equator on the 75-million-year map. By this stop it would be at 32.3° south, close to its modern latitude of 33.9° south.
-pool	imperial	32	160	Almost back to Sydney’s latitude	The ground beneath Sydney was near the equator on the 75-million-year map. By this stop it would be at 32.3° south, close to its modern latitude of 33.9° south.
+pool	metric	21	170	Sydney’s looping path	The model places Sydney near the equator 75 million years from now. On the map for 245 million years, it lies at 32.3° south, close to its modern latitude of 33.9° south.
+pool	imperial	21	170	Sydney’s looping path	The model places Sydney near the equator 75 million years from now. On the map for 245 million years, it lies at 32.3° south, close to its modern latitude of 33.9° south.
 pool	metric	20	125	Listening to bedrock	A GPS receiver bolted to bedrock moves along with the plate. Years of readings reveal motion too slow to see in a single day.
 pool	imperial	20	125	Listening to bedrock	A GPS receiver bolted to bedrock moves along with the plate. Years of readings reveal motion too slow to see in a single day.
 pool	metric	25	156	A compass baked into rock	As lava cools, magnetic minerals record the direction of Earth’s magnetic field. A piece of ocean floor can keep that reading long after the field reverses.
@@ -225,8 +225,8 @@ pool	metric	26	157	A bend beneath the Pacific	The Hawaiian chain of volcanoes ma
 pool	imperial	26	157	A bend beneath the Pacific	The Hawaiian chain of volcanoes makes a sharp bend beneath the ocean. The two arms preserve different directions of motion between the plate and the hotspot.
 pool	metric	28	169	A clue older than satellites	Long before GPS, geologists compared rocks on opposite sides of the Atlantic. Matching rocks and fossils gave them a way to test how the continents once fitted together.
 pool	imperial	28	169	A clue older than satellites	Long before GPS, geologists compared rocks on opposite sides of the Atlantic. Matching rocks and fossils gave them a way to test how the continents once fitted together.
-Munich	metric	19	86	Your starting point	Each day, follow this spot back through another five million years of Earth’s history.
-Munich	imperial	19	86	Your starting point	Each day, follow this spot back through another five million years of Earth’s history.
+Munich	metric	20	147	The ground in motion	The ground beneath your pin moves with a tectonic plate. The pin marks its position today. Even a slow drift can carry a continent across an ocean.
+Munich	imperial	20	147	The ground in motion	The ground beneath your pin moves with a tectonic plate. The pin marks its position today. Even a slow drift can carry a continent across an ocean.
 Munich	metric	22	13	Reconstructed position	48.1°N, 9.2°E
 Munich	imperial	22	13	Reconstructed position	48.1°N, 9.2°E
 Munich	metric	22	13	Reconstructed position	46.4°N, 7.5°E
@@ -315,16 +315,14 @@ Munich	metric	22	15	Reconstructed position	39.8°S, 110.8°E
 Munich	imperial	22	15	Reconstructed position	39.8°S, 110.8°E
 Munich	metric	22	15	Reconstructed position	34.5°S, 108.1°E
 Munich	imperial	22	15	Reconstructed position	34.5°S, 108.1°E
-Munich	metric	20	159	Your story ends here	You’ve reached the oldest map in the atlas, 540 million years ago. Open the recipe settings to travel into the future or start again from a different location.
-Munich	imperial	20	159	Your story ends here	You’ve reached the oldest map in the atlas, 540 million years ago. Open the recipe settings to travel into the future or start again from a different location.
-Munich	metric	19	79	Your starting point	Each day, follow this spot five million years farther into one possible future.
-Munich	imperial	19	79	Your starting point	Each day, follow this spot five million years farther into one possible future.
+Munich	metric	24	91	As far back as we can go	This is the oldest reconstruction in our atlas. Tomorrow we start back towards the present.
+Munich	imperial	24	91	As far back as we can go	This is the oldest reconstruction in our atlas. Tomorrow we start back towards the present.
 Munich	metric	18	14	Projected position	47.6°N, 13.3°E
 Munich	imperial	18	14	Projected position	47.6°N, 13.3°E
 Munich	metric	18	12	Projected position	47°N, 13.8°E
 Munich	imperial	18	12	Projected position	47°N, 13.8°E
-Munich	metric	19	109	Still close to home	Your pin would lie about 220 kilometres from home. That’s roughly twice the distance from Munich to Salzburg.
-Munich	imperial	19	104	Still close to home	Your pin would lie about 140 miles from home. That’s roughly twice the distance from Munich to Salzburg.
+Munich	metric	19	175	Still close to home	In this projection, the ground at Munich would lie about 220 kilometres from its present position. That’s roughly twice the distance from Munich to Salzburg as the crow flies.
+Munich	imperial	19	170	Still close to home	In this projection, the ground at Munich would lie about 140 miles from its present position. That’s roughly twice the distance from Munich to Salzburg as the crow flies.
 Munich	metric	18	14	Projected position	46.3°N, 13.5°E
 Munich	imperial	18	14	Projected position	46.3°N, 13.5°E
 Munich	metric	18	14	Projected position	46.5°N, 13.2°E
@@ -347,26 +345,16 @@ Munich	metric	18	14	Projected position	56.8°N, 25.7°E
 Munich	imperial	18	14	Projected position	56.8°N, 25.7°E
 Munich	metric	18	14	Projected position	57.6°N, 28.8°E
 Munich	imperial	18	14	Projected position	57.6°N, 28.8°E
-Munich	metric	20	168	Your story ends here	You’ve reached the last map in this possible future, 250 million years ahead. Open the recipe settings to travel into the past or start again from a different location.
-Munich	imperial	20	168	Your story ends here	You’ve reached the last map in this possible future, 250 million years ahead. Open the recipe settings to travel into the past or start again from a different location.
-Munich	metric	19	83	Your starting point	Your journey begins here. Tomorrow we travel five million years back into the past.
-Munich	imperial	19	83	Your starting point	Your journey begins here. Tomorrow we travel five million years back into the past.
-Munich	metric	17	128	Before the impact	We’ve travelled back past the asteroid impact. Giant dinosaurs still roam the land, and the asteroid is four million years away.
-Munich	imperial	17	128	Before the impact	We’ve travelled back past the asteroid impact. Giant dinosaurs still roam the land, and the asteroid is four million years away.
-Munich	metric	24	91	As far back as we can go	This is the oldest reconstruction in our atlas. Tomorrow we start back towards the present.
-Munich	imperial	24	91	As far back as we can go	This is the oldest reconstruction in our atlas. Tomorrow we start back towards the present.
-Munich	metric	16	129	After the impact	Since our last stop, an asteroid has struck what is now Mexico. Of all the dinosaurs that roamed Earth, only birds have survived.
-Munich	imperial	16	129	After the impact	Since our last stop, an asteroid has struck what is now Mexico. Of all the dinosaurs that roamed Earth, only birds have survived.
-Munich	metric	9	109	Back home	Your pin is back at its present-day location. Tomorrow we travel five million years into one possible future.
-Munich	imperial	9	109	Back home	Your pin is back at its present-day location. Tomorrow we travel five million years into one possible future.
 Munich	metric	25	83	As far ahead as we can go	This is the last map in our projection. Tomorrow we start back towards the present.
 Munich	imperial	25	83	As far ahead as we can go	This is the last map in our projection. Tomorrow we start back towards the present.
-Munich	metric	9	103	Back home	Your pin is back at its present-day location. Tomorrow we travel five million years back into the past.
-Munich	imperial	9	103	Back home	Your pin is back at its present-day location. Tomorrow we travel five million years back into the past.
+Munich	metric	20	159	Your story ends here	You’ve reached the oldest map in the atlas, 540 million years ago. Open the recipe settings to travel into the future or start again from a different location.
+Munich	imperial	20	159	Your story ends here	You’ve reached the oldest map in the atlas, 540 million years ago. Open the recipe settings to travel into the future or start again from a different location.
+Munich	metric	20	168	Your story ends here	You’ve reached the last map in this possible future, 250 million years ahead. Open the recipe settings to travel into the past or start again from a different location.
+Munich	imperial	20	168	Your story ends here	You’ve reached the last map in this possible future, 250 million years ahead. Open the recipe settings to travel into the past or start again from a different location.
 Portland	metric	22	15	Reconstructed position	45.2°N, 114.1°W
 Portland	imperial	22	15	Reconstructed position	45.2°N, 114.1°W
-Portland	metric	20	181	Your story ends here	This trail ends with the underwater eruptions that built much of the Oregon Coast Range. Open the recipe settings to travel into the future or start again from a different location.
-Portland	imperial	20	181	Your story ends here	This trail ends with the underwater eruptions that built much of the Oregon Coast Range. Open the recipe settings to travel into the future or start again from a different location.
+Portland	metric	24	156	As far back as we can go	Underwater eruptions are building much of the Oregon Coast Range. This is as far back as we can trace this spot. Tomorrow we start back towards the present.
+Portland	imperial	24	156	As far back as we can go	Underwater eruptions are building much of the Oregon Coast Range. This is as far back as we can trace this spot. Tomorrow we start back towards the present.
 Portland	metric	13	82	Far from home	On this map your pin would be about 1,100 kilometres from its present coordinates.
 Portland	imperial	13	75	Far from home	On this map your pin would be about 680 miles from its present coordinates.
 Portland	metric	18	13	Projected position	48.9°N, 141°W
@@ -397,8 +385,8 @@ Portland	metric	19	93	A familiar latitude	At 24.9°N, the ground at Portland wou
 Portland	imperial	19	93	A familiar latitude	At 24.9°N, the ground at Portland would share almost the same latitude as Karachi does today.
 Portland	metric	18	14	Projected position	23.5°N, 80.8°W
 Portland	imperial	18	14	Projected position	23.5°N, 80.8°W
-Portland	metric	24	156	As far back as we can go	Underwater eruptions are building much of the Oregon Coast Range. This is as far back as we can trace this spot. Tomorrow we start back towards the present.
-Portland	imperial	24	156	As far back as we can go	Underwater eruptions are building much of the Oregon Coast Range. This is as far back as we can trace this spot. Tomorrow we start back towards the present.
+Portland	metric	20	181	Your story ends here	This trail ends with the underwater eruptions that built much of the Oregon Coast Range. Open the recipe settings to travel into the future or start again from a different location.
+Portland	imperial	20	181	Your story ends here	This trail ends with the underwater eruptions that built much of the Oregon Coast Range. Open the recipe settings to travel into the future or start again from a different location.
 Reston	metric	22	14	Reconstructed position	39.1°N, 71.8°W
 Reston	imperial	22	14	Reconstructed position	39.1°N, 71.8°W
 Reston	metric	22	14	Reconstructed position	38.9°N, 67.6°W
@@ -605,8 +593,8 @@ Graz	metric	18	14	Projected position	46.6°N, 16.6°E
 Graz	imperial	18	14	Projected position	46.6°N, 16.6°E
 Graz	metric	18	14	Projected position	46.1°N, 17.1°E
 Graz	imperial	18	14	Projected position	46.1°N, 17.1°E
-Graz	metric	19	98	Still close to home	After 50 million years, the ground at Graz would lie about 180 kilometres from its starting point.
-Graz	imperial	19	93	Still close to home	After 50 million years, the ground at Graz would lie about 110 miles from its starting point.
+Graz	metric	19	96	Still close to home	In this projection, the ground at Graz would lie about 180 kilometres from its present position.
+Graz	imperial	19	91	Still close to home	In this projection, the ground at Graz would lie about 110 miles from its present position.
 Graz	metric	18	14	Projected position	47.1°N, 17.8°E
 Graz	imperial	18	14	Projected position	47.1°N, 17.8°E
 Graz	metric	18	14	Projected position	48.2°N, 18.6°E
@@ -721,8 +709,8 @@ Rome	metric	18	14	Projected position	41.7°N, 12.7°E
 Rome	imperial	18	14	Projected position	41.7°N, 12.7°E
 Rome	metric	18	14	Projected position	41.6°N, 12.5°E
 Rome	imperial	18	14	Projected position	41.6°N, 12.5°E
-Rome	metric	19	97	Still close to home	After 50 million years, the ground at Rome would lie about 30 kilometres from its starting point.
-Rome	imperial	19	98	Still close to home	After 50 million years, the ground at Rome would lie about nineteen miles from its starting point.
+Rome	metric	19	95	Still close to home	In this projection, the ground at Rome would lie about 30 kilometres from its present position.
+Rome	imperial	19	96	Still close to home	In this projection, the ground at Rome would lie about nineteen miles from its present position.
 Rome	metric	18	12	Projected position	43°N, 12.5°E
 Rome	imperial	18	12	Projected position	43°N, 12.5°E
 Rome	metric	18	12	Projected position	45.3°N, 13°E
