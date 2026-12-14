@@ -1,5 +1,5 @@
 name: Tectonic Time Machine
-description: Travel 5 million years every day
+description: Watch your hometown drift through time
 strategy: static
 static_data: '{}'
 refresh_interval: 60
@@ -81,7 +81,21 @@ custom_fields:
   default: false
   description: Add the recipe and location names along the bottom, or leave more room for the globe.
 - keyname: author_bio
-  name: Contact the author
+  name: About This Plugin
   field_type: author_bio
+  description: >-
+    Where was your hometown when dinosaurs roamed the Earth?
+    <br><br>
+    Pick a spot on the map and watch it drift across the globe, five million years a day.
+    Follow the trail back to a time when you could have walked from South America to Africa.
+    Along the way, discover how we know that a rainforest once grew near the South Pole
+    and why you can find seashells high in the Himalayas.
+    <br><br>
+    When the trail runs out, the journey turns around. You’ll pass through the present,
+    explore one possible future and loop back again. How far you travel depends on where you start.
+    <br><br>
+    Maps adapted from PALEOMAP. <a href="https://github.com/nikokoren/tectonic/blob/main/atlas/credits.txt" class="underline">Map credits</a>
+    and <a href="https://github.com/nikokoren/tectonic/blob/main/docs/science-review.tsv" class="underline">story sources</a>.
+  github_url: https://github.com/nikokoren/tectonic
   email_address: isarworks@gmail.com
   category: "education,discovery"
