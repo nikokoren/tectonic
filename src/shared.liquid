@@ -18,9 +18,9 @@
 .tectonic-story {border-top:2px solid;margin-top:.5em;padding-top:.45em;}
 .tectonic-copy .tectonic-direction:empty,.tectonic-copy .tectonic-unit:empty {display:none;}
 @container (orientation: landscape) {
- .tectonic-full .tectonic-time {display:flex;align-items:last baseline;gap:.45em;}
- .tectonic-full .tectonic-age {flex:none;}
- .tectonic-full .tectonic-unit {text-wrap:balance;}
+ :is(.tectonic-full,.tectonic-quadrant) .tectonic-time {display:flex;align-items:last baseline;gap:.45em;}
+ :is(.tectonic-full,.tectonic-quadrant) .tectonic-age {flex:none;}
+ :is(.tectonic-full,.tectonic-quadrant) .tectonic-unit {text-wrap:balance;}
 }
 .tectonic-head {margin-bottom:.24em;}
 .tectonic-note:not(:empty) {margin-top:.35em;}
@@ -82,7 +82,9 @@
    : frame.contains('tectonic-half_horizontal')
    ? ['value--large lg:value--xlarge','title--base lg:title--large','description--large lg:description--xlarge','label--base lg:label--large']
    : ['value--small lg:value--base','title--small lg:title--base','description--base lg:description--large','label--small lg:label--base'];
- for(const [index,name] of ['age','head','body','period','unit','direction'].entries())
+ const quadrant=frame.contains('tectonic-quadrant');
+ field('period').classList.add(...(quadrant?'label--base lg:label--large':'label--large lg:label--xlarge').split(' '));
+ for(const [index,name] of ['age','head','body','unit','direction'].entries())
    field(name).classList.add(...sizes[Math.min(index,3)].split(' '));
  const rad=Math.PI/180;
  // Keep the existing static atlas compatible. Resolve measurements only for display.
@@ -810,12 +812,12 @@
    field('note').textContent=s.geography.kind==='scenario-land'?'Modern land moved by the plate model':s.geography.kind==='elevation-estimate'?'Land estimated from elevation':s.geography.kind==='position-only'?'Position only':'';
    const paint=()=>draw(s,route.steps.slice(0,i+1),visibleLabels(s.geography,s.lat,s.lon),tex);
    function fit() {
-     if(panel.parentElement.classList.contains('tectonic-full')) {
-       const period=field('period').classList, wide=panel.clientWidth>panel.clientHeight;
-       period.toggle('label--base',!wide);
-       period.toggle('lg:label--large',!wide);
-       period.toggle('label--large',wide);
-       period.toggle('lg:label--xlarge',wide);
+     if(quadrant) {
+       const age=field('age').classList, wide=panel.clientWidth>panel.clientHeight;
+       age.toggle('value--small',!wide);
+       age.toggle('lg:value--base',!wide);
+       age.toggle('value--base',wide);
+       age.toggle('lg:value--large',wide);
      }
      const body=field('body'), preferred=sizes[2].split(' ');
      body.classList.remove('description--large','description--base');
