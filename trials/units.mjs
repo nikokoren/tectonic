@@ -12,7 +12,8 @@ const frame=runInNewContext('('+code.slice(code.indexOf('function journeyFrame('
 const {world,evidence}=atlas.manifest.futureCaptions;
 const supplement=JSON.parse(code.split('// BEGIN past stops')[1].split('const stories=')[1].split(';\n   // END past stops')[0]);
 const added=Object.entries(supplement).map(([age,[title,body]])=>({age:Number(age),title,body}));
-const pool=[...atlas.stories,...added,...Object.values(world),...evidence];
+const additions=Object.values(JSON.parse(code.split("const extras=")[1].split(";\n")[0])).flat().map(([title,body])=>({title,body}));
+const pool=[...atlas.stories,...added,...additions,...Object.values(world),...evidence];
 const seen=new Set();
 let edited=0,count=0;
 console.log('Source\tUnits\tTitle length\tBody length\tTitle\tBody');
