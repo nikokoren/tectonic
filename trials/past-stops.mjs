@@ -20,7 +20,7 @@ for(let age=5;age<=540;age+=5)assert.ok(existing.has(age)||extra[age],String(age
 const file='src/shared.liquid', template=read(file);
 const block=/\/\/ BEGIN past stops[\s\S]*?\/\/ END past stops/;
 assert.match(template,block);
-const literal=JSON.stringify(extra).replaceAll('],"','],\n     "');
+const literal=JSON.stringify(extra).replaceAll('],"','],\n"');
 const result=template.replace(block,()=>'// BEGIN past stops (generated from docs/past-stops.md)\n   const stories='+literal+';\n   // END past stops');
 if(process.argv.includes('--write'))writeFileSync(path(file),result);
 else assert.ok(template===result,'Run node trials/past-stops.mjs --write');

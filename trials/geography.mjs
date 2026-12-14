@@ -52,7 +52,11 @@ for(let age=5;age<=250;age+=5){
   if(occupied===3)delete records[-age];
 }
 assert.equal(Object.keys(records).length,115);
-const block='// BEGIN geography\n     const places='+JSON.stringify(records).replaceAll('],"','],\n       "')+';\n     // END geography';
+// Keep the names in the template so a remote atlas update cannot change the pairs.
+const names=[...new Set(Object.values(records).flatMap(([,a,b])=>[a,b]))];
+const compact=Object.fromEntries(Object.entries(records).map(([age,[kind,a,b,x,y]])=>
+  [age,[kind,names.indexOf(a),names.indexOf(b),x,y]]));
+const block='// BEGIN geography\n     const cities='+JSON.stringify(names)+';\n     const places='+JSON.stringify(compact).replaceAll('],"','],\n"')+';\n     // END geography';
 const result=s.replace(/\/\/ BEGIN geography[\s\S]*?\/\/ END geography/,()=>block);
 assert.ok(result.includes(block));
 if(process.argv.includes('--write'))writeFileSync(file,result);

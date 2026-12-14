@@ -8,6 +8,7 @@ const src = 'https://tectonic-time-machine.pages.dev/atlas/v1/render-v2.js';
 runInNewContext(read('public/atlas/v1/render-v2.js'),{window,URL,document:{currentScript:{src}}});
 const {atlas} = window.tectonicAtlasV2;
 const template = read('src/shared.liquid');
+assert.ok(Buffer.byteLength(template)<100*1024,'TRMNL shared markup must be below 100 KB');
 new Function(template.split('<script>')[1].split('</script>')[0]);
 const frame = runInNewContext('('+template.slice(template.indexOf('function journeyFrame('),template.indexOf('function texture('))+')');
 function simulate(lat,lon) {

@@ -11,7 +11,7 @@ for(const line of rows.split('\n')){
 }
 const path='src/shared.liquid',s=readFileSync(path,'utf8');
 const start='// BEGIN rotation',end='// END rotation';
-const block=start+'\n     const extras='+JSON.stringify(data).replaceAll(']],"',']],\n       "')+';\n     '+end;
+const block=start+'\n     const extras='+JSON.stringify(data).replaceAll(']],"',']],\n"')+';\n     '+end;
 const result=s.replace(/\/\/ BEGIN rotation[\s\S]*?\/\/ END rotation/,()=>block);
 assert.ok(result.includes(block));
 if(process.argv.includes('--write'))writeFileSync(path,result);
