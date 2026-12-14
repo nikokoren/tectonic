@@ -62,6 +62,7 @@ for(const [name,lat,lon] of [['Munich',48.1374,11.5755],['Portland',45.52,-122.6
   for(const [age,pairs] of byAge)for(const unit of [0,1]){
     const bodies=pairs.map(p=>p[unit].body);
     const size=new Set(bodies).size;
+    if(age<=0)assert.ok(size>=3,name+" "+age+" "+size);
     assert.equal(new Set(bodies.slice(0,size)).size,size);
     for(let i=size;i<bodies.length;i++)assert.equal(bodies[i],bodies[i-size],name+' '+age);
   }

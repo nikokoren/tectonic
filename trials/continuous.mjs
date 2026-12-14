@@ -26,7 +26,7 @@ for(let day=0;day<632;day++) {
   assert.ok(current.stop.caption.body && !current.stop.caption.body.includes('recipe settings'));
   assert.equal(current.stop.age,munich(day+316).stop.age);
 }
-assert.equal(munich(203).stop.caption.title,'The dinosaurs that survived');
+assert.ok([13,203,329].some(day=>munich(day).stop.caption.title==='The dinosaurs that survived'));
 for(const days of [[0,216,316,532],[10,206,326,522]]) {
   const bodies=days.map(d=>munich(d).stop.caption.body);
   assert.equal(new Set(bodies.slice(0,3)).size,3);

@@ -511,195 +511,357 @@ pool	metric	28	169	A clue older than satellites	Long before GPS, geologists comp
 pool	imperial	28	169	A clue older than satellites	Long before GPS, geologists compared rocks on opposite sides of the Atlantic. Matching rocks and fossils gave them a way to test how the continents once fitted together.
 Munich	metric	20	147	The ground in motion	The ground beneath your pin moves with a tectonic plate. The pin marks its position today. Even a slow drift can carry a continent across an ocean.
 Munich	imperial	20	147	The ground in motion	The ground beneath your pin moves with a tectonic plate. The pin marks its position today. Even a slow drift can carry a continent across an ocean.
+Munich	metric	16	137	A longer journey	The shortest path from Sydney to Tokyo today is about 7,800 kilometres. The reconstruction puts their sites about 8,300 kilometres apart.
+Munich	imperial	16	127	A longer journey	The shortest path from Sydney to Tokyo today is about 4,800 miles. The reconstruction puts their sites about 5,200 miles apart.
+Munich	metric	17	154	Closer neighbours	The sites of Rio de Janeiro and Perth lie about 12,600 kilometres apart on this map. The shortest route between them today covers about 13,500 kilometres.
+Munich	imperial	17	142	Closer neighbours	The sites of Rio de Janeiro and Perth lie about 7,800 miles apart on this map. The shortest route between them today covers about 8,400 miles.
+Munich	metric	17	149	Closer neighbours	The sites of Recife and Cape Coast lie about 3,100 kilometres apart on this map. The shortest route between them today covers about 4,000 kilometres.
+Munich	imperial	17	139	Closer neighbours	The sites of Recife and Cape Coast lie about 1,900 miles apart on this map. The shortest route between them today covers about 2,500 miles.
+Munich	metric	19	134	A familiar latitude	The reconstruction puts the site of Karachi near 15° north. Look along that parallel on a modern globe and you’ll pass close to Dakar.
+Munich	imperial	19	134	A familiar latitude	The reconstruction puts the site of Karachi near 15° north. Look along that parallel on a modern globe and you’ll pass close to Dakar.
+Munich	metric	12	151	Almost level	Today Tokyo and Graz differ by about 11° of latitude. On this map their sites lie within one degree of the same parallel, about 8,800 kilometres apart.
+Munich	imperial	12	146	Almost level	Today Tokyo and Graz differ by about 11° of latitude. On this map their sites lie within one degree of the same parallel, about 5,500 miles apart.
+Munich	metric	16	140	A longer journey	The shortest path from Shanghai to Perth today is about 7,000 kilometres. The reconstruction puts their sites about 10,100 kilometres apart.
+Munich	imperial	16	129	A longer journey	The shortest path from Shanghai to Perth today is about 4,300 miles. The reconstruction puts their sites about 6,300 miles apart.
+Munich	metric	23	143	Which is farther north?	Kolkata lies north of Lagos today. The reconstruction reverses their order, placing the site of Kolkata near 13° south and Lagos near 1° south.
+Munich	imperial	23	143	Which is farther north?	Kolkata lies north of Lagos today. The reconstruction reverses their order, placing the site of Kolkata near 13° south and Lagos near 1° south.
+Munich	metric	17	144	Closer neighbours	The sites of Recife and Accra lie about 2,000 kilometres apart on this map. The shortest route between them today covers about 4,100 kilometres.
+Munich	imperial	17	134	Closer neighbours	The sites of Recife and Accra lie about 1,200 miles apart on this map. The shortest route between them today covers about 2,500 miles.
+Munich	metric	12	154	Almost level	Today Lima and Karachi differ by about 37° of latitude. On this map their sites lie within one degree of the same parallel, about 12,500 kilometres apart.
+Munich	imperial	12	148	Almost level	Today Lima and Karachi differ by about 37° of latitude. On this map their sites lie within one degree of the same parallel, about 7,800 miles apart.
+Munich	metric	23	138	Which is farther north?	Graz lies north of Tokyo today. The reconstruction reverses their order, placing the site of Graz near 35° north and Tokyo near 45° north.
+Munich	imperial	23	138	Which is farther north?	Graz lies north of Tokyo today. The reconstruction reverses their order, placing the site of Graz near 35° north and Tokyo near 45° north.
+Munich	metric	12	163	Almost level	Today Casablanca and Mexico City differ by about 14° of latitude. On this map their sites lie within one degree of the same parallel, about 6,700 kilometres apart.
+Munich	imperial	12	158	Almost level	Today Casablanca and Mexico City differ by about 14° of latitude. On this map their sites lie within one degree of the same parallel, about 4,200 miles apart.
+Munich	metric	23	143	Which is farther north?	Karachi lies north of Quito today. The reconstruction reverses their order, placing the site of Karachi near 29° south and Quito near 6° south.
+Munich	imperial	23	143	Which is farther north?	Karachi lies north of Quito today. The reconstruction reverses their order, placing the site of Karachi near 29° south and Quito near 6° south.
+Munich	metric	19	138	A familiar latitude	The reconstruction puts the site of Mumbai near 40° south. Look along that parallel on a modern globe and you’ll pass close to Wellington.
+Munich	imperial	19	138	A familiar latitude	The reconstruction puts the site of Mumbai near 40° south. Look along that parallel on a modern globe and you’ll pass close to Wellington.
+Munich	metric	19	135	A familiar latitude	The reconstruction puts the site of Karachi near 35° south. Look along that parallel on a modern globe and you’ll pass close to Sydney.
+Munich	imperial	19	135	A familiar latitude	The reconstruction puts the site of Karachi near 35° south. Look along that parallel on a modern globe and you’ll pass close to Sydney.
+Munich	metric	16	137	A longer journey	The shortest path from Tokyo to Perth today is about 7,900 kilometres. The reconstruction puts their sites about 13,500 kilometres apart.
+Munich	imperial	16	126	A longer journey	The shortest path from Tokyo to Perth today is about 4,900 miles. The reconstruction puts their sites about 8,400 miles apart.
+Munich	metric	12	160	Almost level	Today Shanghai and Vancouver differ by about 18° of latitude. On this map their sites lie within one degree of the same parallel, about 12,100 kilometres apart.
+Munich	imperial	12	154	Almost level	Today Shanghai and Vancouver differ by about 18° of latitude. On this map their sites lie within one degree of the same parallel, about 7,500 miles apart.
+Munich	metric	17	153	Closer neighbours	The sites of Buenos Aires and Karachi lie about 5,300 kilometres apart on this map. The shortest route between them today covers about 14,700 kilometres.
+Munich	imperial	17	142	Closer neighbours	The sites of Buenos Aires and Karachi lie about 3,300 miles apart on this map. The shortest route between them today covers about 9,100 miles.
+Munich	metric	23	144	Which is farther north?	Mumbai lies north of Quito today. The reconstruction reverses their order, placing the site of Mumbai near 30° south and Quito near the equator.
+Munich	imperial	23	144	Which is farther north?	Mumbai lies north of Quito today. The reconstruction reverses their order, placing the site of Mumbai near 30° south and Quito near the equator.
+Munich	metric	19	142	A familiar latitude	The reconstruction puts the site of Vancouver near 20° north. Look along that parallel on a modern globe and you’ll pass close to Mexico City.
+Munich	imperial	19	142	A familiar latitude	The reconstruction puts the site of Vancouver near 20° north. Look along that parallel on a modern globe and you’ll pass close to Mexico City.
+Munich	metric	16	141	A longer journey	The shortest path from Karachi to Beijing today is about 4,900 kilometres. The reconstruction puts their sites about 11,200 kilometres apart.
+Munich	imperial	16	130	A longer journey	The shortest path from Karachi to Beijing today is about 3,000 miles. The reconstruction puts their sites about 7,000 miles apart.
+Munich	metric	16	139	A longer journey	The shortest path from Tokyo to Kolkata today is about 5,100 kilometres. The reconstruction puts their sites about 14,000 kilometres apart.
+Munich	imperial	16	128	A longer journey	The shortest path from Tokyo to Kolkata today is about 3,200 miles. The reconstruction puts their sites about 8,700 miles apart.
+Munich	metric	17	145	Closer neighbours	The sites of Dakar and Chicago lie about 1,400 kilometres apart on this map. The shortest route between them today covers about 7,300 kilometres.
+Munich	imperial	17	133	Closer neighbours	The sites of Dakar and Chicago lie about 870 miles apart on this map. The shortest route between them today covers about 4,500 miles.
+Munich	metric	19	138	A familiar latitude	The reconstruction puts the site of Vancouver near the equator. Look along that parallel on a modern globe and you’ll pass close to Quito.
+Munich	imperial	19	138	A familiar latitude	The reconstruction puts the site of Vancouver near the equator. Look along that parallel on a modern globe and you’ll pass close to Quito.
+Munich	metric	16	142	A longer journey	The shortest path from Shanghai to Karachi today is about 5,300 kilometres. The reconstruction puts their sites about 11,200 kilometres apart.
+Munich	imperial	16	131	A longer journey	The shortest path from Shanghai to Karachi today is about 3,300 miles. The reconstruction puts their sites about 7,000 miles apart.
+Munich	metric	12	151	Almost level	Today Tokyo and Oslo differ by about 24° of latitude. On this map their sites lie within one degree of the same parallel, about 9,300 kilometres apart.
+Munich	imperial	12	146	Almost level	Today Tokyo and Oslo differ by about 24° of latitude. On this map their sites lie within one degree of the same parallel, about 5,800 miles apart.
+Munich	metric	17	151	Closer neighbours	The sites of Dakar and New York City lie about 1,100 kilometres apart on this map. The shortest route between them today covers about 6,100 kilometres.
+Munich	imperial	17	139	Closer neighbours	The sites of Dakar and New York City lie about 680 miles apart on this map. The shortest route between them today covers about 3,800 miles.
+Munich	metric	19	143	A familiar latitude	The reconstruction puts the site of Karachi near 24° south. Look along that parallel on a modern globe and you’ll pass close to Rio de Janeiro.
+Munich	imperial	19	143	A familiar latitude	The reconstruction puts the site of Karachi near 24° south. Look along that parallel on a modern globe and you’ll pass close to Rio de Janeiro.
+Munich	metric	16	140	A longer journey	The shortest path from Mumbai to Beijing today is about 4,700 kilometres. The reconstruction puts their sites about 11,200 kilometres apart.
+Munich	imperial	16	129	A longer journey	The shortest path from Mumbai to Beijing today is about 2,900 miles. The reconstruction puts their sites about 7,000 miles apart.
+Munich	metric	16	141	A longer journey	The shortest path from Tokyo to Vancouver today is about 7,600 kilometres. The reconstruction puts their sites about 16,900 kilometres apart.
+Munich	imperial	16	131	A longer journey	The shortest path from Tokyo to Vancouver today is about 4,700 miles. The reconstruction puts their sites about 10,500 miles apart.
+Munich	metric	17	155	Closer neighbours	The sites of Rio de Janeiro and Karachi lie about 4,400 kilometres apart on this map. The shortest route between them today covers about 13,000 kilometres.
+Munich	imperial	17	144	Closer neighbours	The sites of Rio de Janeiro and Karachi lie about 2,700 miles apart on this map. The shortest route between them today covers about 8,100 miles.
+Munich	metric	17	145	Closer neighbours	The sites of Kolkata and Perth lie about 1,300 kilometres apart on this map. The shortest route between them today covers about 6,700 kilometres.
+Munich	imperial	17	133	Closer neighbours	The sites of Kolkata and Perth lie about 810 miles apart on this map. The shortest route between them today covers about 4,200 miles.
+Munich	metric	19	134	A familiar latitude	The reconstruction puts the site of Montréal near 7° north. Look along that parallel on a modern globe and you’ll pass close to Accra.
+Munich	imperial	19	134	A familiar latitude	The reconstruction puts the site of Montréal near 7° north. Look along that parallel on a modern globe and you’ll pass close to Accra.
+Munich	metric	19	131	A familiar latitude	The reconstruction puts the site of Rome near 8° south. Look along that parallel on a modern globe and you’ll pass close to Recife.
+Munich	imperial	19	131	A familiar latitude	The reconstruction puts the site of Rome near 8° south. Look along that parallel on a modern globe and you’ll pass close to Recife.
+Munich	metric	12	157	Almost level	Today Mumbai and Cape Town differ by about 53° of latitude. On this map their sites lie within one degree of the same parallel, about 4,700 kilometres apart.
+Munich	imperial	12	152	Almost level	Today Mumbai and Cape Town differ by about 53° of latitude. On this map their sites lie within one degree of the same parallel, about 2,900 miles apart.
 Munich	metric	16	110	Near the equator	At this point the ground beneath your pin lay within two degrees of the equator. Its latitude today is 48.1°N.
 Munich	imperial	16	110	Near the equator	At this point the ground beneath your pin lay within two degrees of the equator. Its latitude today is 48.1°N.
+Munich	metric	12	161	Almost level	Today Buenos Aires and Karachi differ by about 59° of latitude. On this map their sites lie within one degree of the same parallel, about 5,700 kilometres apart.
+Munich	imperial	12	156	Almost level	Today Buenos Aires and Karachi differ by about 59° of latitude. On this map their sites lie within one degree of the same parallel, about 3,500 miles apart.
+Munich	metric	17	146	Closer neighbours	The sites of Recife and Mumbai lie about 4,000 kilometres apart on this map. The shortest route between them today covers about 12,200 kilometres.
+Munich	imperial	17	135	Closer neighbours	The sites of Recife and Mumbai lie about 2,500 miles apart on this map. The shortest route between them today covers about 7,600 miles.
+Munich	metric	12	157	Almost level	Today Mexico City and Graz differ by about 28° of latitude. On this map their sites lie within one degree of the same parallel, about 8,200 kilometres apart.
+Munich	imperial	12	152	Almost level	Today Mexico City and Graz differ by about 28° of latitude. On this map their sites lie within one degree of the same parallel, about 5,100 miles apart.
+Munich	metric	12	152	Almost level	Today Accra and Perth differ by about 38° of latitude. On this map their sites lie within one degree of the same parallel, about 7,700 kilometres apart.
+Munich	imperial	12	147	Almost level	Today Accra and Perth differ by about 38° of latitude. On this map their sites lie within one degree of the same parallel, about 4,800 miles apart.
+Munich	metric	19	136	A familiar latitude	The reconstruction puts the site of Edinburgh near 9° south. Look along that parallel on a modern globe and you’ll pass close to Recife.
+Munich	imperial	19	136	A familiar latitude	The reconstruction puts the site of Edinburgh near 9° south. Look along that parallel on a modern globe and you’ll pass close to Recife.
+Munich	metric	17	153	Closer neighbours	The sites of Buenos Aires and Beijing lie about 9,700 kilometres apart on this map. The shortest route between them today covers about 19,300 kilometres.
+Munich	imperial	17	143	Closer neighbours	The sites of Buenos Aires and Beijing lie about 6,000 miles apart on this map. The shortest route between them today covers about 12,000 miles.
+Munich	metric	12	155	Almost level	Today Boston and Sydney differ by about 76° of latitude. On this map their sites lie within one degree of the same parallel, about 13,300 kilometres apart.
+Munich	imperial	12	149	Almost level	Today Boston and Sydney differ by about 76° of latitude. On this map their sites lie within one degree of the same parallel, about 8,300 miles apart.
+Munich	metric	17	145	Closer neighbours	The sites of Lima and Kolkata lie about 8,400 kilometres apart on this map. The shortest route between them today covers about 18,100 kilometres.
+Munich	imperial	17	135	Closer neighbours	The sites of Lima and Kolkata lie about 5,200 miles apart on this map. The shortest route between them today covers about 11,200 miles.
+Munich	metric	19	141	A familiar latitude	The reconstruction puts the site of Halifax near 34° south. Look along that parallel on a modern globe and you’ll pass close to Buenos Aires.
+Munich	imperial	19	141	A familiar latitude	The reconstruction puts the site of Halifax near 34° south. Look along that parallel on a modern globe and you’ll pass close to Buenos Aires.
+Munich	metric	23	140	Which is farther north?	Accra lies north of Perth today. The reconstruction reverses their order, placing the site of Accra near 76° south and Perth near 31° south.
+Munich	imperial	23	140	Which is farther north?	Accra lies north of Perth today. The reconstruction reverses their order, placing the site of Accra near 76° south and Perth near 31° south.
+Munich	metric	19	145	A familiar latitude	The reconstruction puts the site of Edinburgh near 21° south. Look along that parallel on a modern globe and you’ll pass close to Rio de Janeiro.
+Munich	imperial	19	145	A familiar latitude	The reconstruction puts the site of Edinburgh near 21° south. Look along that parallel on a modern globe and you’ll pass close to Rio de Janeiro.
+Munich	metric	23	142	Which is farther north?	Lisbon lies north of Perth today. The reconstruction reverses their order, placing the site of Lisbon near 65° south and Perth near 17° south.
+Munich	imperial	23	142	Which is farther north?	Lisbon lies north of Perth today. The reconstruction reverses their order, placing the site of Lisbon near 65° south and Perth near 17° south.
+Munich	metric	19	140	A familiar latitude	The reconstruction puts the site of Boston near 33° south. Look along that parallel on a modern globe and you’ll pass close to Buenos Aires.
+Munich	imperial	19	140	A familiar latitude	The reconstruction puts the site of Boston near 33° south. Look along that parallel on a modern globe and you’ll pass close to Buenos Aires.
+Munich	metric	19	144	A familiar latitude	The reconstruction puts the site of Montréal near 23° south. Look along that parallel on a modern globe and you’ll pass close to Rio de Janeiro.
+Munich	imperial	19	144	A familiar latitude	The reconstruction puts the site of Montréal near 23° south. Look along that parallel on a modern globe and you’ll pass close to Rio de Janeiro.
+Munich	metric	23	149	Which is farther north?	Casablanca lies north of Perth today. The reconstruction reverses their order, placing the site of Casablanca near 83° south and Perth near 4° south.
+Munich	imperial	23	149	Which is farther north?	Casablanca lies north of Perth today. The reconstruction reverses their order, placing the site of Casablanca near 83° south and Perth near 4° south.
+Munich	metric	19	135	A familiar latitude	The reconstruction puts the site of Oslo near 33° south. Look along that parallel on a modern globe and you’ll pass close to Cape Town.
+Munich	imperial	19	135	A familiar latitude	The reconstruction puts the site of Oslo near 33° south. Look along that parallel on a modern globe and you’ll pass close to Cape Town.
+Munich	metric	19	147	A familiar latitude	The reconstruction puts the site of New York City near 33° south. Look along that parallel on a modern globe and you’ll pass close to Buenos Aires.
+Munich	imperial	19	147	A familiar latitude	The reconstruction puts the site of New York City near 33° south. Look along that parallel on a modern globe and you’ll pass close to Buenos Aires.
+Munich	metric	23	141	Which is farther north?	London lies north of Perth today. The reconstruction reverses their order, placing the site of London near 78° south and Perth near 1° north.
+Munich	imperial	23	141	Which is farther north?	London lies north of Perth today. The reconstruction reverses their order, placing the site of London near 78° south and Perth near 1° north.
+Munich	metric	19	140	A familiar latitude	The reconstruction puts the site of Edinburgh near 34° south. Look along that parallel on a modern globe and you’ll pass close to Cape Town.
+Munich	imperial	19	140	A familiar latitude	The reconstruction puts the site of Edinburgh near 34° south. Look along that parallel on a modern globe and you’ll pass close to Cape Town.
+Munich	metric	19	143	A familiar latitude	The reconstruction puts the site of Chicago near 24° south. Look along that parallel on a modern globe and you’ll pass close to Rio de Janeiro.
+Munich	imperial	19	143	A familiar latitude	The reconstruction puts the site of Chicago near 24° south. Look along that parallel on a modern globe and you’ll pass close to Rio de Janeiro.
+Munich	metric	17	144	Closer neighbours	The sites of London and Quito lie about 2,700 kilometres apart on this map. The shortest route between them today covers about 9,200 kilometres.
+Munich	imperial	17	134	Closer neighbours	The sites of London and Quito lie about 1,700 miles apart on this map. The shortest route between them today covers about 5,700 miles.
+Munich	metric	23	143	Which is farther north?	Halifax lies north of Perth today. The reconstruction reverses their order, placing the site of Halifax near 73° south and Perth near 5° north.
+Munich	imperial	23	143	Which is farther north?	Halifax lies north of Perth today. The reconstruction reverses their order, placing the site of Halifax near 73° south and Perth near 5° north.
+Munich	metric	19	142	A familiar latitude	The reconstruction puts the site of Montréal near 34° south. Look along that parallel on a modern globe and you’ll pass close to Buenos Aires.
+Munich	imperial	19	142	A familiar latitude	The reconstruction puts the site of Montréal near 34° south. Look along that parallel on a modern globe and you’ll pass close to Buenos Aires.
+Munich	metric	16	139	A longer journey	The shortest path from Edinburgh to Rome today is about 1,900 kilometres. The reconstruction puts their sites about 9,900 kilometres apart.
+Munich	imperial	16	129	A longer journey	The shortest path from Edinburgh to Rome today is about 1,200 miles. The reconstruction puts their sites about 6,200 miles apart.
 Munich	metric	24	91	As far back as we can go	This is the oldest reconstruction in our atlas. Tomorrow we start back towards the present.
 Munich	imperial	24	91	As far back as we can go	This is the oldest reconstruction in our atlas. Tomorrow we start back towards the present.
+Munich	metric	23	144	Which is farther north?	Lisbon lies north of Sydney today. The reconstruction reverses their order, placing the site of Lisbon near 52° south and Sydney near 17° north.
+Munich	imperial	23	144	Which is farther north?	Lisbon lies north of Sydney today. The reconstruction reverses their order, placing the site of Lisbon near 52° south and Sydney near 17° north.
+Munich	metric	17	154	Closer neighbours	The sites of Cape Town and Mexico City lie about 3,800 kilometres apart on this map. The shortest route between them today covers about 13,700 kilometres.
+Munich	imperial	17	143	Closer neighbours	The sites of Cape Town and Mexico City lie about 2,400 miles apart on this map. The shortest route between them today covers about 8,500 miles.
+Munich	metric	23	144	Which is farther north?	Boston lies north of Sydney today. The reconstruction reverses their order, placing the site of Boston near 62° south and Sydney near 19° north.
+Munich	imperial	23	144	Which is farther north?	Boston lies north of Sydney today. The reconstruction reverses their order, placing the site of Boston near 62° south and Sydney near 19° north.
+Munich	metric	12	150	Almost level	Today Lima and Rome differ by about 54° of latitude. On this map their sites lie within one degree of the same parallel, about 7,800 kilometres apart.
+Munich	imperial	12	145	Almost level	Today Lima and Rome differ by about 54° of latitude. On this map their sites lie within one degree of the same parallel, about 4,800 miles apart.
+Munich	metric	17	147	Closer neighbours	The sites of Recife and Kolkata lie about 5,500 kilometres apart on this map. The shortest route between them today covers about 13,800 kilometres.
+Munich	imperial	17	136	Closer neighbours	The sites of Recife and Kolkata lie about 3,400 miles apart on this map. The shortest route between them today covers about 8,600 miles.
+Munich	metric	23	146	Which is farther north?	Halifax lies north of Sydney today. The reconstruction reverses their order, placing the site of Halifax near 60° south and Sydney near 19° north.
+Munich	imperial	23	146	Which is farther north?	Halifax lies north of Sydney today. The reconstruction reverses their order, placing the site of Halifax near 60° south and Sydney near 19° north.
+Munich	metric	12	153	Almost level	Today London and Quito differ by about 52° of latitude. On this map their sites lie within one degree of the same parallel, about 6,200 kilometres apart.
+Munich	imperial	12	148	Almost level	Today London and Quito differ by about 52° of latitude. On this map their sites lie within one degree of the same parallel, about 3,900 miles apart.
+Munich	metric	23	140	Which is farther north?	Rome lies north of Sydney today. The reconstruction reverses their order, placing the site of Rome near 69° south and Sydney near 14° north.
+Munich	imperial	23	140	Which is farther north?	Rome lies north of Sydney today. The reconstruction reverses their order, placing the site of Rome near 69° south and Sydney near 14° north.
+Munich	metric	12	158	Almost level	Today Cape Town and Karachi differ by about 59° of latitude. On this map their sites lie within one degree of the same parallel, about 5,500 kilometres apart.
+Munich	imperial	12	153	Almost level	Today Cape Town and Karachi differ by about 59° of latitude. On this map their sites lie within one degree of the same parallel, about 3,400 miles apart.
+Munich	metric	23	151	Which is farther north?	Casablanca lies north of Sydney today. The reconstruction reverses their order, placing the site of Casablanca near 57° south and Sydney near 9° south.
+Munich	imperial	23	151	Which is farther north?	Casablanca lies north of Sydney today. The reconstruction reverses their order, placing the site of Casablanca near 57° south and Sydney near 9° south.
+Munich	metric	17	155	Closer neighbours	The sites of Rio de Janeiro and Beijing lie about 7,800 kilometres apart on this map. The shortest route between them today covers about 17,300 kilometres.
+Munich	imperial	17	145	Closer neighbours	The sites of Rio de Janeiro and Beijing lie about 4,800 miles apart on this map. The shortest route between them today covers about 10,700 miles.
+Munich	metric	23	140	Which is farther north?	Lagos lies north of Perth today. The reconstruction reverses their order, placing the site of Lagos near 65° south and Perth near 34° south.
+Munich	imperial	23	140	Which is farther north?	Lagos lies north of Perth today. The reconstruction reverses their order, placing the site of Lagos near 65° south and Perth near 34° south.
+Munich	metric	19	144	A familiar latitude	The reconstruction puts the site of New York City near 32° south. Look along that parallel on a modern globe and you’ll pass close to Cape Town.
+Munich	imperial	19	144	A familiar latitude	The reconstruction puts the site of New York City near 32° south. Look along that parallel on a modern globe and you’ll pass close to Cape Town.
+Munich	metric	17	157	Closer neighbours	The sites of Shanghai and Rio de Janeiro lie about 10,000 kilometres apart on this map. The shortest route between them today covers about 18,200 kilometres.
+Munich	imperial	17	146	Closer neighbours	The sites of Shanghai and Rio de Janeiro lie about 6,200 miles apart on this map. The shortest route between them today covers about 11,300 miles.
+Munich	metric	19	134	A familiar latitude	The reconstruction puts the site of Montréal near 12° south. Look along that parallel on a modern globe and you’ll pass close to Lima.
+Munich	imperial	19	134	A familiar latitude	The reconstruction puts the site of Montréal near 12° south. Look along that parallel on a modern globe and you’ll pass close to Lima.
+Munich	metric	19	138	A familiar latitude	The reconstruction puts the site of Rome near 18° south. Look along that parallel on a modern globe and you’ll pass close to Antananarivo.
+Munich	imperial	19	138	A familiar latitude	The reconstruction puts the site of Rome near 18° south. Look along that parallel on a modern globe and you’ll pass close to Antananarivo.
+Munich	metric	17	144	Closer neighbours	The sites of Boston and Dakar lie about 1,300 kilometres apart on this map. The shortest route between them today covers about 5,900 kilometres.
+Munich	imperial	17	132	Closer neighbours	The sites of Boston and Dakar lie about 810 miles apart on this map. The shortest route between them today covers about 3,700 miles.
+Munich	metric	23	144	Which is farther north?	Kolkata lies north of Quito today. The reconstruction reverses their order, placing the site of Kolkata near 69° south and Quito near 14° south.
+Munich	imperial	23	144	Which is farther north?	Kolkata lies north of Quito today. The reconstruction reverses their order, placing the site of Kolkata near 69° south and Quito near 14° south.
+Munich	metric	17	149	Closer neighbours	The sites of Casablanca and Boston lie about 1,100 kilometres apart on this map. The shortest route between them today covers about 5,500 kilometres.
+Munich	imperial	17	137	Closer neighbours	The sites of Casablanca and Boston lie about 680 miles apart on this map. The shortest route between them today covers about 3,400 miles.
+Munich	metric	23	140	Which is farther north?	Mumbai lies north of Lima today. The reconstruction reverses their order, placing the site of Mumbai near 51° south and Lima near 22° south.
+Munich	imperial	23	140	Which is farther north?	Mumbai lies north of Lima today. The reconstruction reverses their order, placing the site of Mumbai near 51° south and Lima near 22° south.
+Munich	metric	19	130	A familiar latitude	The reconstruction puts the site of Rome near 1° south. Look along that parallel on a modern globe and you’ll pass close to Quito.
+Munich	imperial	19	130	A familiar latitude	The reconstruction puts the site of Rome near 1° south. Look along that parallel on a modern globe and you’ll pass close to Quito.
+Munich	metric	19	135	A familiar latitude	The reconstruction puts the site of Graz near 5° north. Look along that parallel on a modern globe and you’ll pass close to Cape Coast.
+Munich	imperial	19	135	A familiar latitude	The reconstruction puts the site of Graz near 5° north. Look along that parallel on a modern globe and you’ll pass close to Cape Coast.
+Munich	metric	17	153	Closer neighbours	The sites of Buenos Aires and Kolkata lie about 5,400 kilometres apart on this map. The shortest route between them today covers about 16,500 kilometres.
+Munich	imperial	17	143	Closer neighbours	The sites of Buenos Aires and Kolkata lie about 3,400 miles apart on this map. The shortest route between them today covers about 10,300 miles.
+Munich	metric	19	138	A familiar latitude	The reconstruction puts the site of Kolkata near 35° south. Look along that parallel on a modern globe and you’ll pass close to Cape Town.
+Munich	imperial	19	138	A familiar latitude	The reconstruction puts the site of Kolkata near 35° south. Look along that parallel on a modern globe and you’ll pass close to Cape Town.
+Munich	metric	17	152	Closer neighbours	The sites of Mumbai and Buenos Aires lie about 4,900 kilometres apart on this map. The shortest route between them today covers about 14,900 kilometres.
+Munich	imperial	17	141	Closer neighbours	The sites of Mumbai and Buenos Aires lie about 3,000 miles apart on this map. The shortest route between them today covers about 9,300 miles.
+Munich	metric	23	143	Which is farther north?	Mumbai lies north of Recife today. The reconstruction reverses their order, placing the site of Mumbai near 26° south and Recife near 4° south.
+Munich	imperial	23	143	Which is farther north?	Mumbai lies north of Recife today. The reconstruction reverses their order, placing the site of Mumbai near 26° south and Recife near 4° south.
+Munich	metric	17	148	Closer neighbours	The sites of Halifax and Casablanca lie about 400 kilometres apart on this map. The shortest route between them today covers about 4,900 kilometres.
+Munich	imperial	17	138	Closer neighbours	The sites of Halifax and Casablanca lie about 250 miles apart on this map. The shortest route between them today covers about 3,000 miles.
+Munich	metric	17	155	Closer neighbours	The sites of Rio de Janeiro and Kolkata lie about 5,200 kilometres apart on this map. The shortest route between them today covers about 15,100 kilometres.
+Munich	imperial	17	144	Closer neighbours	The sites of Rio de Janeiro and Kolkata lie about 3,200 miles apart on this map. The shortest route between them today covers about 9,400 miles.
+Munich	metric	23	145	Which is farther north?	Kolkata lies north of Recife today. The reconstruction reverses their order, placing the site of Kolkata near 51° south and Recife near 7° south.
+Munich	imperial	23	145	Which is farther north?	Kolkata lies north of Recife today. The reconstruction reverses their order, placing the site of Kolkata near 51° south and Recife near 7° south.
+Munich	metric	17	154	Closer neighbours	The sites of Mumbai and Rio de Janeiro lie about 4,400 kilometres apart on this map. The shortest route between them today covers about 13,400 kilometres.
+Munich	imperial	17	143	Closer neighbours	The sites of Mumbai and Rio de Janeiro lie about 2,700 miles apart on this map. The shortest route between them today covers about 8,300 miles.
+Munich	metric	23	142	Which is farther north?	Kolkata lies north of Lima today. The reconstruction reverses their order, placing the site of Kolkata near 47° south and Lima near 18° south.
+Munich	imperial	23	142	Which is farther north?	Kolkata lies north of Lima today. The reconstruction reverses their order, placing the site of Kolkata near 47° south and Lima near 18° south.
+Munich	metric	17	144	Closer neighbours	The sites of Recife and Lagos lie about 1,000 kilometres apart on this map. The shortest route between them today covers about 4,500 kilometres.
+Munich	imperial	17	132	Closer neighbours	The sites of Recife and Lagos lie about 620 miles apart on this map. The shortest route between them today covers about 2,800 miles.
+Munich	metric	16	141	A longer journey	The shortest path from Shanghai to Kolkata today is about 3,400 kilometres. The reconstruction puts their sites about 9,200 kilometres apart.
+Munich	imperial	16	131	A longer journey	The shortest path from Shanghai to Kolkata today is about 2,100 miles. The reconstruction puts their sites about 5,700 miles apart.
+Munich	metric	17	151	Closer neighbours	The sites of Mumbai and Antananarivo lie about 1,200 kilometres apart on this map. The shortest route between them today covers about 5,000 kilometres.
+Munich	imperial	17	139	Closer neighbours	The sites of Mumbai and Antananarivo lie about 750 miles apart on this map. The shortest route between them today covers about 3,100 miles.
+Munich	metric	19	132	A familiar latitude	The reconstruction puts the site of Mumbai near 1° south. Look along that parallel on a modern globe and you’ll pass close to Quito.
+Munich	imperial	19	132	A familiar latitude	The reconstruction puts the site of Mumbai near 1° south. Look along that parallel on a modern globe and you’ll pass close to Quito.
+Munich	metric	16	140	A longer journey	The shortest path from Kolkata to Beijing today is about 3,300 kilometres. The reconstruction puts their sites about 4,000 kilometres apart.
+Munich	imperial	16	130	A longer journey	The shortest path from Kolkata to Beijing today is about 2,100 miles. The reconstruction puts their sites about 2,500 miles apart.
+Munich	metric	19	137	A familiar latitude	The reconstruction puts the site of Perth near 41° south. Look along that parallel on a modern globe and you’ll pass close to Wellington.
+Munich	imperial	19	137	A familiar latitude	The reconstruction puts the site of Perth near 41° south. Look along that parallel on a modern globe and you’ll pass close to Wellington.
 Munich	metric	16	146	A moving address	The coordinates you entered mark a place on Earth today. The pin follows the ground beneath that address, even when it crosses a line of latitude.
 Munich	imperial	16	146	A moving address	The coordinates you entered mark a place on Earth today. The pin follows the ground beneath that address, even when it crosses a line of latitude.
-Munich	metric	18	14	Projected position	47.6°N, 13.3°E
-Munich	imperial	18	14	Projected position	47.6°N, 13.3°E
-Munich	metric	18	12	Projected position	47°N, 13.8°E
-Munich	imperial	18	12	Projected position	47°N, 13.8°E
+Munich	metric	17	151	Closer neighbours	The sites of Perth and Beijing would lie about 7,500 kilometres apart on this map. The shortest route between them today covers about 8,000 kilometres.
+Munich	imperial	17	141	Closer neighbours	The sites of Perth and Beijing would lie about 4,700 miles apart on this map. The shortest route between them today covers about 5,000 miles.
+Munich	metric	19	138	A familiar latitude	The projection puts the site of Sydney near 23° south. Look along that parallel on a modern globe and you’ll pass close to Rio de Janeiro.
+Munich	imperial	19	138	A familiar latitude	The projection puts the site of Sydney near 23° south. Look along that parallel on a modern globe and you’ll pass close to Rio de Janeiro.
+Munich	metric	16	133	A longer journey	The shortest path from Dakar to Recife today is about 3,200 kilometres. The projection puts their sites about 3,900 kilometres apart.
+Munich	imperial	16	123	A longer journey	The shortest path from Dakar to Recife today is about 2,000 miles. The projection puts their sites about 2,400 miles apart.
+Munich	metric	17	155	Closer neighbours	The sites of Mexico City and Quito would lie about 2,800 kilometres apart on this map. The shortest route between them today covers about 3,100 kilometres.
+Munich	imperial	17	145	Closer neighbours	The sites of Mexico City and Quito would lie about 1,700 miles apart on this map. The shortest route between them today covers about 1,900 miles.
+Munich	metric	19	132	A familiar latitude	The projection puts the site of Wellington near 13° south. Look along that parallel on a modern globe and you’ll pass close to Lima.
+Munich	imperial	19	132	A familiar latitude	The projection puts the site of Wellington near 13° south. Look along that parallel on a modern globe and you’ll pass close to Lima.
 Munich	metric	19	175	Still close to home	In this projection, the ground at Munich would lie about 220 kilometres from its present position. That’s roughly twice the distance from Munich to Salzburg as the crow flies.
 Munich	imperial	19	170	Still close to home	In this projection, the ground at Munich would lie about 140 miles from its present position. That’s roughly twice the distance from Munich to Salzburg as the crow flies.
-Munich	metric	18	14	Projected position	46.3°N, 13.5°E
-Munich	imperial	18	14	Projected position	46.3°N, 13.5°E
-Munich	metric	18	14	Projected position	46.5°N, 13.2°E
-Munich	imperial	18	14	Projected position	46.5°N, 13.2°E
-Munich	metric	18	14	Projected position	47.8°N, 13.8°E
-Munich	imperial	18	14	Projected position	47.8°N, 13.8°E
-Munich	metric	18	14	Projected position	49.5°N, 14.9°E
-Munich	imperial	18	14	Projected position	49.5°N, 14.9°E
-Munich	metric	18	14	Projected position	51.2°N, 16.2°E
-Munich	imperial	18	14	Projected position	51.2°N, 16.2°E
-Munich	metric	18	14	Projected position	52.7°N, 17.9°E
-Munich	imperial	18	14	Projected position	52.7°N, 17.9°E
-Munich	metric	18	14	Projected position	53.8°N, 19.4°E
-Munich	imperial	18	14	Projected position	53.8°N, 19.4°E
-Munich	metric	13	82	Far from home	On this map your pin would be about 1,000 kilometres from its present coordinates.
-Munich	imperial	13	75	Far from home	On this map your pin would be about 620 miles from its present coordinates.
-Munich	metric	18	14	Projected position	55.7°N, 22.9°E
-Munich	imperial	18	14	Projected position	55.7°N, 22.9°E
-Munich	metric	18	14	Projected position	56.8°N, 25.7°E
-Munich	imperial	18	14	Projected position	56.8°N, 25.7°E
-Munich	metric	18	14	Projected position	57.6°N, 28.8°E
-Munich	imperial	18	14	Projected position	57.6°N, 28.8°E
+Munich	metric	23	151	Which is farther north?	Antananarivo lies north of Sydney today. The projection reverses their order, placing the site of Antananarivo near 22° south and Sydney near 6° south.
+Munich	imperial	23	151	Which is farther north?	Antananarivo lies north of Sydney today. The projection reverses their order, placing the site of Antananarivo near 22° south and Sydney near 6° south.
+Munich	metric	12	162	Almost level	Today Shanghai and Quito differ by about 31° of latitude. On this map their sites would lie within one degree of the same parallel, about 14,900 kilometres apart.
+Munich	imperial	12	156	Almost level	Today Shanghai and Quito differ by about 31° of latitude. On this map their sites would lie within one degree of the same parallel, about 9,300 miles apart.
+Munich	metric	23	148	Which is farther north?	Tokyo lies north of Mexico City today. The projection reverses their order, placing the site of Tokyo near 18° north and Mexico City near 29° north.
+Munich	imperial	23	148	Which is farther north?	Tokyo lies north of Mexico City today. The projection reverses their order, placing the site of Tokyo near 18° north and Mexico City near 29° north.
+Munich	metric	12	159	Almost level	Today Mumbai and Lima differ by about 31° of latitude. On this map their sites would lie within one degree of the same parallel, about 18,600 kilometres apart.
+Munich	imperial	12	154	Almost level	Today Mumbai and Lima differ by about 31° of latitude. On this map their sites would lie within one degree of the same parallel, about 11,600 miles apart.
+Munich	metric	17	152	Closer neighbours	The sites of Sydney and Beijing would lie about 4,200 kilometres apart on this map. The shortest route between them today covers about 8,900 kilometres.
+Munich	imperial	17	142	Closer neighbours	The sites of Sydney and Beijing would lie about 2,600 miles apart on this map. The shortest route between them today covers about 5,500 miles.
+Munich	metric	19	132	A familiar latitude	The projection puts the site of Wellington near 1° south. Look along that parallel on a modern globe and you’ll pass close to Quito.
+Munich	imperial	19	132	A familiar latitude	The projection puts the site of Wellington near 1° south. Look along that parallel on a modern globe and you’ll pass close to Quito.
+Munich	metric	23	139	Which is farther north?	Kolkata lies north of Accra today. The projection reverses their order, placing the site of Kolkata near 6° north and Accra near 21° north.
+Munich	imperial	23	139	Which is farther north?	Kolkata lies north of Accra today. The projection reverses their order, placing the site of Kolkata near 6° north and Accra near 21° north.
+Munich	metric	12	161	Almost level	Today Dakar and Istanbul differ by about 26° of latitude. On this map their sites would lie within one degree of the same parallel, about 4,700 kilometres apart.
+Munich	imperial	12	156	Almost level	Today Dakar and Istanbul differ by about 26° of latitude. On this map their sites would lie within one degree of the same parallel, about 2,900 miles apart.
+Munich	metric	19	133	A familiar latitude	The projection puts the site of Wellington near 7° south. Look along that parallel on a modern globe and you’ll pass close to Recife.
+Munich	imperial	19	133	A familiar latitude	The projection puts the site of Wellington near 7° south. Look along that parallel on a modern globe and you’ll pass close to Recife.
+Munich	metric	23	135	Which is farther north?	Tokyo lies north of Accra today. The projection reverses their order, placing the site of Tokyo near 6° north and Accra near 26° north.
+Munich	imperial	23	135	Which is farther north?	Tokyo lies north of Accra today. The projection reverses their order, placing the site of Tokyo near 6° north and Accra near 26° north.
+Munich	metric	17	153	Closer neighbours	The sites of Sydney and Shanghai would lie about 3,300 kilometres apart on this map. The shortest route between them today covers about 7,900 kilometres.
+Munich	imperial	17	143	Closer neighbours	The sites of Sydney and Shanghai would lie about 2,100 miles apart on this map. The shortest route between them today covers about 4,900 miles.
+Munich	metric	16	143	A longer journey	The shortest path from Cape Town to Wellington today is about 11,300 kilometres. The projection puts their sites about 15,700 kilometres apart.
+Munich	imperial	16	131	A longer journey	The shortest path from Cape Town to Wellington today is about 7,000 miles. The projection puts their sites about 9,800 miles apart.
+Munich	metric	23	135	Which is farther north?	Tokyo lies north of Lagos today. The projection reverses their order, placing the site of Tokyo near 1° north and Lagos near 30° north.
+Munich	imperial	23	135	Which is farther north?	Tokyo lies north of Lagos today. The projection reverses their order, placing the site of Tokyo near 1° north and Lagos near 30° north.
+Munich	metric	19	127	A familiar latitude	The projection puts the site of Dakar near 46° north. Look along that parallel on a modern globe and you’ll pass close to Graz.
+Munich	imperial	19	127	A familiar latitude	The projection puts the site of Dakar near 46° north. Look along that parallel on a modern globe and you’ll pass close to Graz.
+Munich	metric	12	167	Almost level	Today Cape Coast and Vancouver differ by about 44° of latitude. On this map their sites would lie within one degree of the same parallel, about 9,300 kilometres apart.
+Munich	imperial	12	162	Almost level	Today Cape Coast and Vancouver differ by about 44° of latitude. On this map their sites would lie within one degree of the same parallel, about 5,800 miles apart.
+Munich	metric	19	132	A familiar latitude	The projection puts the site of Cape Town near 9° south. Look along that parallel on a modern globe and you’ll pass close to Recife.
+Munich	imperial	19	132	A familiar latitude	The projection puts the site of Cape Town near 9° south. Look along that parallel on a modern globe and you’ll pass close to Recife.
+Munich	metric	12	166	Almost level	Today Lagos and New York City differ by about 34° of latitude. On this map their sites would lie within one degree of the same parallel, about 5,000 kilometres apart.
+Munich	imperial	12	161	Almost level	Today Lagos and New York City differ by about 34° of latitude. On this map their sites would lie within one degree of the same parallel, about 3,100 miles apart.
+Munich	metric	23	135	Which is farther north?	Tokyo lies north of Dakar today. The projection reverses their order, placing the site of Tokyo near 4° south and Dakar near 51° north.
+Munich	imperial	23	135	Which is farther north?	Tokyo lies north of Dakar today. The projection reverses their order, placing the site of Tokyo near 4° south and Dakar near 51° north.
+Munich	metric	16	140	A longer journey	The shortest path from Shanghai to Vancouver today is about 9,000 kilometres. The projection puts their sites about 17,600 kilometres apart.
+Munich	imperial	16	130	A longer journey	The shortest path from Shanghai to Vancouver today is about 5,600 miles. The projection puts their sites about 10,900 miles apart.
+Munich	metric	12	166	Almost level	Today Montréal and Cape Coast differ by about 40° of latitude. On this map their sites would lie within one degree of the same parallel, about 3,600 kilometres apart.
+Munich	imperial	12	161	Almost level	Today Montréal and Cape Coast differ by about 40° of latitude. On this map their sites would lie within one degree of the same parallel, about 2,200 miles apart.
+Munich	metric	23	139	Which is farther north?	Beijing lies north of Lagos today. The projection reverses their order, placing the site of Beijing near 1° south and Lagos near 39° north.
+Munich	imperial	23	139	Which is farther north?	Beijing lies north of Lagos today. The projection reverses their order, placing the site of Beijing near 1° south and Lagos near 39° north.
+Munich	metric	12	166	Almost level	Today Tokyo and Antananarivo differ by about 55° of latitude. On this map their sites would lie within one degree of the same parallel, about 10,100 kilometres apart.
+Munich	imperial	12	160	Almost level	Today Tokyo and Antananarivo differ by about 55° of latitude. On this map their sites would lie within one degree of the same parallel, about 6,300 miles apart.
+Munich	metric	17	151	Closer neighbours	The sites of Halifax and Accra would lie about 1,600 kilometres apart on this map. The shortest route between them today covers about 7,500 kilometres.
+Munich	imperial	17	139	Closer neighbours	The sites of Halifax and Accra would lie about 990 miles apart on this map. The shortest route between them today covers about 4,700 miles.
+Munich	metric	19	130	A familiar latitude	The projection puts the site of Shanghai near 12° south. Look along that parallel on a modern globe and you’ll pass close to Lima.
+Munich	imperial	19	130	A familiar latitude	The projection puts the site of Shanghai near 12° south. Look along that parallel on a modern globe and you’ll pass close to Lima.
+Munich	metric	17	156	Closer neighbours	The sites of Chicago and Cape Town would lie about 3,200 kilometres apart on this map. The shortest route between them today covers about 13,700 kilometres.
+Munich	imperial	17	145	Closer neighbours	The sites of Chicago and Cape Town would lie about 2,000 miles apart on this map. The shortest route between them today covers about 8,500 miles.
+Munich	metric	23	146	Which is farther north?	Tokyo lies north of Cape Coast today. The projection reverses their order, placing the site of Tokyo near 12° south and Cape Coast near 46° north.
+Munich	imperial	23	146	Which is farther north?	Tokyo lies north of Cape Coast today. The projection reverses their order, placing the site of Tokyo near 12° south and Cape Coast near 46° north.
 Munich	metric	25	83	As far ahead as we can go	This is the last map in our projection. Tomorrow we start back towards the present.
 Munich	imperial	25	83	As far ahead as we can go	This is the last map in our projection. Tomorrow we start back towards the present.
+Munich	metric	23	144	Which is farther north?	Vancouver lies north of Dakar today. The projection reverses their order, placing the site of Vancouver near 25° north and Dakar near 58° north.
+Munich	imperial	23	144	Which is farther north?	Vancouver lies north of Dakar today. The projection reverses their order, placing the site of Vancouver near 25° north and Dakar near 58° north.
+Munich	metric	17	154	Closer neighbours	The sites of Recife and Cape Town would lie about 1,000 kilometres apart on this map. The shortest route between them today covers about 6,200 kilometres.
+Munich	imperial	17	142	Closer neighbours	The sites of Recife and Cape Town would lie about 620 miles apart on this map. The shortest route between them today covers about 3,900 miles.
+Munich	metric	23	139	Which is farther north?	Beijing lies north of Accra today. The projection reverses their order, placing the site of Beijing near 4° north and Accra near 34° north.
+Munich	imperial	23	139	Which is farther north?	Beijing lies north of Accra today. The projection reverses their order, placing the site of Beijing near 4° north and Accra near 34° north.
+Munich	metric	12	162	Almost level	Today Casablanca and Oslo differ by about 26° of latitude. On this map their sites would lie within one degree of the same parallel, about 2,700 kilometres apart.
+Munich	imperial	12	157	Almost level	Today Casablanca and Oslo differ by about 26° of latitude. On this map their sites would lie within one degree of the same parallel, about 1,700 miles apart.
+Munich	metric	23	149	Which is farther north?	Beijing lies north of Cape Coast today. The projection reverses their order, placing the site of Beijing near 8° north and Cape Coast near 28° north.
+Munich	imperial	23	149	Which is farther north?	Beijing lies north of Cape Coast today. The projection reverses their order, placing the site of Beijing near 8° north and Cape Coast near 28° north.
+Munich	metric	19	127	A familiar latitude	The projection puts the site of Dakar near 40° north. Look along that parallel on a modern globe and you’ll pass close to Rome.
+Munich	imperial	19	127	A familiar latitude	The projection puts the site of Dakar near 40° north. Look along that parallel on a modern globe and you’ll pass close to Rome.
+Munich	metric	12	161	Almost level	Today Kolkata and Quito differ by about 23° of latitude. On this map their sites would lie within one degree of the same parallel, about 19,100 kilometres apart.
+Munich	imperial	12	156	Almost level	Today Kolkata and Quito differ by about 23° of latitude. On this map their sites would lie within one degree of the same parallel, about 11,900 miles apart.
+Munich	metric	23	151	Which is farther north?	Shanghai lies north of Cape Coast today. The projection reverses their order, placing the site of Shanghai near 4° north and Cape Coast near 23° north.
+Munich	imperial	23	151	Which is farther north?	Shanghai lies north of Cape Coast today. The projection reverses their order, placing the site of Shanghai near 4° north and Cape Coast near 23° north.
+Munich	metric	19	134	A familiar latitude	The projection puts the site of Casablanca near 51° north. Look along that parallel on a modern globe and you’ll pass close to London.
+Munich	imperial	19	134	A familiar latitude	The projection puts the site of Casablanca near 51° north. Look along that parallel on a modern globe and you’ll pass close to London.
+Munich	metric	12	160	Almost level	Today Recife and Tokyo differ by about 44° of latitude. On this map their sites would lie within one degree of the same parallel, about 16,400 kilometres apart.
+Munich	imperial	12	155	Almost level	Today Recife and Tokyo differ by about 44° of latitude. On this map their sites would lie within one degree of the same parallel, about 10,200 miles apart.
+Munich	metric	23	141	Which is farther north?	Shanghai lies north of Dakar today. The projection reverses their order, placing the site of Shanghai near 9° north and Dakar near 31° north.
+Munich	imperial	23	141	Which is farther north?	Shanghai lies north of Dakar today. The projection reverses their order, placing the site of Shanghai near 9° north and Dakar near 31° north.
+Munich	metric	17	159	Closer neighbours	The sites of Vancouver and Wellington would lie about 6,600 kilometres apart on this map. The shortest route between them today covers about 11,800 kilometres.
+Munich	imperial	17	148	Closer neighbours	The sites of Vancouver and Wellington would lie about 4,100 miles apart on this map. The shortest route between them today covers about 7,300 miles.
+Munich	metric	19	132	A familiar latitude	The projection puts the site of Beijing near 23° north. Look along that parallel on a modern globe and you’ll pass close to Kolkata.
+Munich	imperial	19	132	A familiar latitude	The projection puts the site of Beijing near 23° north. Look along that parallel on a modern globe and you’ll pass close to Kolkata.
+Munich	metric	16	146	A longer journey	The shortest path from Rio de Janeiro to Cape Coast today is about 5,500 kilometres. The projection puts their sites about 7,100 kilometres apart.
+Munich	imperial	16	136	A longer journey	The shortest path from Rio de Janeiro to Cape Coast today is about 3,400 miles. The projection puts their sites about 4,400 miles apart.
+Munich	metric	19	135	A familiar latitude	The projection puts the site of Perth near 19° south. Look along that parallel on a modern globe and you’ll pass close to Antananarivo.
+Munich	imperial	19	135	A familiar latitude	The projection puts the site of Perth near 19° south. Look along that parallel on a modern globe and you’ll pass close to Antananarivo.
+Munich	metric	17	157	Closer neighbours	The sites of Shanghai and Wellington would lie about 8,300 kilometres apart on this map. The shortest route between them today covers about 9,700 kilometres.
+Munich	imperial	17	147	Closer neighbours	The sites of Shanghai and Wellington would lie about 5,200 miles apart on this map. The shortest route between them today covers about 6,000 miles.
+Munich	metric	16	139	A longer journey	The shortest path from Sydney to Cape Town today is about 11,000 kilometres. The projection puts their sites about 11,800 kilometres apart.
+Munich	imperial	16	127	A longer journey	The shortest path from Sydney to Cape Town today is about 6,800 miles. The projection puts their sites about 7,300 miles apart.
 Munich	metric	20	116	A map for one moment	Every coastline on this map is a snapshot. Even if the continents stood still, rising seas would redraw their edges.
 Munich	imperial	20	116	A map for one moment	Every coastline on this map is a snapshot. Even if the continents stood still, rising seas would redraw their edges.
+Munich	metric	17	154	Closer neighbours	The sites of Cape Town and Buenos Aires lie about 1,700 kilometres apart on this map. The shortest route between them today covers about 6,900 kilometres.
+Munich	imperial	17	144	Closer neighbours	The sites of Cape Town and Buenos Aires lie about 1,100 miles apart on this map. The shortest route between them today covers about 4,300 miles.
+Munich	metric	16	142	A longer journey	The shortest path from Tokyo to Wellington today is about 9,300 kilometres. The reconstruction puts their sites about 15,100 kilometres apart.
+Munich	imperial	16	131	A longer journey	The shortest path from Tokyo to Wellington today is about 5,800 miles. The reconstruction puts their sites about 9,400 miles apart.
+Munich	metric	23	154	Which is farther north?	Karachi lies north of Cape Coast today. The reconstruction reverses their order, placing the site of Karachi near 46° south and Cape Coast near 24° south.
+Munich	imperial	23	154	Which is farther north?	Karachi lies north of Cape Coast today. The reconstruction reverses their order, placing the site of Karachi near 46° south and Cape Coast near 24° south.
+Munich	metric	12	158	Almost level	Today Sydney and Edinburgh differ by about 90° of latitude. On this map their sites lie within one degree of the same parallel, about 15,100 kilometres apart.
+Munich	imperial	12	152	Almost level	Today Sydney and Edinburgh differ by about 90° of latitude. On this map their sites lie within one degree of the same parallel, about 9,400 miles apart.
+Munich	metric	19	138	A familiar latitude	The reconstruction puts the site of Oslo near 18° south. Look along that parallel on a modern globe and you’ll pass close to Antananarivo.
+Munich	imperial	19	138	A familiar latitude	The reconstruction puts the site of Oslo near 18° south. Look along that parallel on a modern globe and you’ll pass close to Antananarivo.
+Munich	metric	12	159	Almost level	Today Dakar and Buenos Aires differ by about 49° of latitude. On this map their sites lie within one degree of the same parallel, about 5,500 kilometres apart.
+Munich	imperial	12	154	Almost level	Today Dakar and Buenos Aires differ by about 49° of latitude. On this map their sites lie within one degree of the same parallel, about 3,400 miles apart.
+Munich	metric	16	134	A longer journey	The shortest path from Oslo to Graz today is about 1,500 kilometres. The reconstruction puts their sites about 7,700 kilometres apart.
+Munich	imperial	16	122	A longer journey	The shortest path from Oslo to Graz today is about 930 miles. The reconstruction puts their sites about 4,800 miles apart.
+Munich	metric	16	139	A longer journey	The shortest path from Edinburgh to Graz today is about 1,600 kilometres. The reconstruction puts their sites about 9,900 kilometres apart.
+Munich	imperial	16	127	A longer journey	The shortest path from Edinburgh to Graz today is about 990 miles. The reconstruction puts their sites about 6,200 miles apart.
+Munich	metric	19	130	A familiar latitude	The reconstruction puts the site of Graz near 13° south. Look along that parallel on a modern globe and you’ll pass close to Lima.
+Munich	imperial	19	130	A familiar latitude	The reconstruction puts the site of Graz near 13° south. Look along that parallel on a modern globe and you’ll pass close to Lima.
+Munich	metric	12	159	Almost level	Today Dakar and Tokyo differ by about 21° of latitude. On this map their sites would lie within one degree of the same parallel, about 13,600 kilometres apart.
+Munich	imperial	12	153	Almost level	Today Dakar and Tokyo differ by about 21° of latitude. On this map their sites would lie within one degree of the same parallel, about 8,500 miles apart.
 Munich	metric	20	159	Your story ends here	You’ve reached the oldest map in the atlas, 540 million years ago. Open the recipe settings to travel into the future or start again from a different location.
 Munich	imperial	20	159	Your story ends here	You’ve reached the oldest map in the atlas, 540 million years ago. Open the recipe settings to travel into the future or start again from a different location.
 Munich	metric	20	168	Your story ends here	You’ve reached the last map in this possible future, 250 million years ahead. Open the recipe settings to travel into the past or start again from a different location.
 Munich	imperial	20	168	Your story ends here	You’ve reached the last map in this possible future, 250 million years ahead. Open the recipe settings to travel into the past or start again from a different location.
 Portland	metric	24	156	As far back as we can go	Underwater eruptions are building much of the Oregon Coast Range. This is as far back as we can trace this spot. Tomorrow we start back towards the present.
 Portland	imperial	24	156	As far back as we can go	Underwater eruptions are building much of the Oregon Coast Range. This is as far back as we can trace this spot. Tomorrow we start back towards the present.
-Portland	metric	18	13	Projected position	48.9°N, 141°W
-Portland	imperial	18	13	Projected position	48.9°N, 141°W
-Portland	metric	18	15	Projected position	49.7°N, 156.6°W
-Portland	imperial	18	15	Projected position	49.7°N, 156.6°W
-Portland	metric	13	82	Far from home	On this map your pin would be about 3,100 kilometres from its present coordinates.
-Portland	imperial	13	77	Far from home	On this map your pin would be about 1,900 miles from its present coordinates.
-Portland	metric	18	15	Projected position	48.2°N, 175.8°W
-Portland	imperial	18	15	Projected position	48.2°N, 175.8°W
-Portland	metric	18	15	Projected position	45.4°N, 170.1°E
-Portland	imperial	18	15	Projected position	45.4°N, 170.1°E
-Portland	metric	18	15	Projected position	43.3°N, 168.5°E
-Portland	imperial	18	15	Projected position	43.3°N, 168.5°E
-Portland	metric	18	15	Projected position	41.6°N, 177.1°W
-Portland	imperial	18	15	Projected position	41.6°N, 177.1°W
-Portland	metric	18	15	Projected position	37.4°N, 154.8°W
-Portland	imperial	18	15	Projected position	37.4°N, 154.8°W
-Portland	metric	18	15	Projected position	34.6°N, 142.4°W
-Portland	imperial	18	15	Projected position	34.6°N, 142.4°W
-Portland	metric	18	13	Projected position	31°N, 126.7°W
-Portland	imperial	18	13	Projected position	31°N, 126.7°W
-Portland	metric	18	15	Projected position	27.9°N, 111.3°W
-Portland	imperial	18	15	Projected position	27.9°N, 111.3°W
-Portland	metric	18	14	Projected position	25.5°N, 96.1°W
-Portland	imperial	18	14	Projected position	25.5°N, 96.1°W
 Portland	metric	19	93	A familiar latitude	At 24.9°N, the ground at Portland would share almost the same latitude as Karachi does today.
 Portland	imperial	19	93	A familiar latitude	At 24.9°N, the ground at Portland would share almost the same latitude as Karachi does today.
-Portland	metric	18	14	Projected position	23.5°N, 80.8°W
-Portland	imperial	18	14	Projected position	23.5°N, 80.8°W
 Portland	metric	20	181	Your story ends here	This trail ends with the underwater eruptions that built much of the Oregon Coast Range. Open the recipe settings to travel into the future or start again from a different location.
 Portland	imperial	20	181	Your story ends here	This trail ends with the underwater eruptions that built much of the Oregon Coast Range. Open the recipe settings to travel into the future or start again from a different location.
 Reston	metric	16	108	Near the equator	At this point the ground beneath your pin lay within two degrees of the equator. Its latitude today is 39°N.
 Reston	imperial	16	108	Near the equator	At this point the ground beneath your pin lay within two degrees of the equator. Its latitude today is 39°N.
 Reston	metric	14	116	Close to Dakar	Your site and the site of modern Dakar were about 700 kilometres apart. Today they are about 6,400 kilometres apart.
 Reston	imperial	14	106	Close to Dakar	Your site and the site of modern Dakar were about 430 miles apart. Today they are about 4,000 miles apart.
-Reston	metric	13	82	Far from home	On this map your pin would be about 1,200 kilometres from its present coordinates.
-Reston	imperial	13	75	Far from home	On this map your pin would be about 750 miles from its present coordinates.
-Reston	metric	18	14	Projected position	47.2°N, 94.8°W
-Reston	imperial	18	14	Projected position	47.2°N, 94.8°W
 Reston	metric	19	93	A familiar latitude	At 49.2°N, the ground at Reston would share almost the same latitude as Vancouver does today.
 Reston	imperial	19	93	A familiar latitude	At 49.2°N, the ground at Reston would share almost the same latitude as Vancouver does today.
-Reston	metric	18	13	Projected position	54°N, 124.3°W
-Reston	imperial	18	13	Projected position	54°N, 124.3°W
-Reston	metric	18	15	Projected position	54.8°N, 135.8°W
-Reston	imperial	18	15	Projected position	54.8°N, 135.8°W
 Reston	metric	17	101	On a modern globe	Plot this projected position on a map of Earth today and it falls about 90 kilometres from Vancouver.
 Reston	imperial	17	99	On a modern globe	Plot this projected position on a map of Earth today and it falls about sixty miles from Vancouver.
-Reston	metric	18	15	Projected position	45.5°N, 116.1°W
-Reston	imperial	18	15	Projected position	45.5°N, 116.1°W
-Reston	metric	18	15	Projected position	41.3°N, 105.6°W
-Reston	imperial	18	15	Projected position	41.3°N, 105.6°W
-Reston	metric	18	14	Projected position	35.7°N, 88.6°W
-Reston	imperial	18	14	Projected position	35.7°N, 88.6°W
-Reston	metric	18	14	Projected position	32.2°N, 74.9°W
-Reston	imperial	18	14	Projected position	32.2°N, 74.9°W
-Reston	metric	18	14	Projected position	28.6°N, 53.7°W
-Reston	imperial	18	14	Projected position	28.6°N, 53.7°W
-Reston	metric	18	14	Projected position	26.6°N, 39.1°W
-Reston	imperial	18	14	Projected position	26.6°N, 39.1°W
 Central Pacific	metric	20	128	Your story ends here	The atlas can only place this spot on the modern map. Choose a different location in the recipe settings to start a new journey.
 Central Pacific	imperial	20	128	Your story ends here	The atlas can only place this spot on the modern map. Choose a different location in the recipe settings to start a new journey.
 Central Pacific	metric	20	140	Your story ends here	The projection gives this spot a position only on the modern map. Choose a different location in the recipe settings to start a new journey.
 Central Pacific	imperial	20	140	Your story ends here	The projection gives this spot a position only on the modern map. Choose a different location in the recipe settings to start a new journey.
 Graz	metric	16	110	Near the equator	At this point the ground beneath your pin lay within two degrees of the equator. Its latitude today is 47.1°N.
 Graz	imperial	16	110	Near the equator	At this point the ground beneath your pin lay within two degrees of the equator. Its latitude today is 47.1°N.
-Graz	metric	18	14	Projected position	46.6°N, 16.6°E
-Graz	imperial	18	14	Projected position	46.6°N, 16.6°E
-Graz	metric	18	14	Projected position	46.1°N, 17.1°E
-Graz	imperial	18	14	Projected position	46.1°N, 17.1°E
 Graz	metric	19	96	Still close to home	In this projection, the ground at Graz would lie about 180 kilometres from its present position.
 Graz	imperial	19	91	Still close to home	In this projection, the ground at Graz would lie about 110 miles from its present position.
-Graz	metric	18	14	Projected position	47.1°N, 17.8°E
-Graz	imperial	18	14	Projected position	47.1°N, 17.8°E
-Graz	metric	18	14	Projected position	48.2°N, 18.6°E
-Graz	imperial	18	14	Projected position	48.2°N, 18.6°E
-Graz	metric	18	14	Projected position	49.3°N, 19.5°E
-Graz	imperial	18	14	Projected position	49.3°N, 19.5°E
-Graz	metric	18	12	Projected position	50.6°N, 21°E
-Graz	imperial	18	12	Projected position	50.6°N, 21°E
-Graz	metric	18	14	Projected position	51.6°N, 22.2°E
-Graz	imperial	18	14	Projected position	51.6°N, 22.2°E
-Graz	metric	18	14	Projected position	52.4°N, 23.6°E
-Graz	imperial	18	14	Projected position	52.4°N, 23.6°E
-Graz	metric	18	14	Projected position	53.2°N, 25.2°E
-Graz	imperial	18	14	Projected position	53.2°N, 25.2°E
-Graz	metric	18	14	Projected position	54.1°N, 27.4°E
-Graz	imperial	18	14	Projected position	54.1°N, 27.4°E
-Graz	metric	18	14	Projected position	54.9°N, 29.9°E
-Graz	imperial	18	14	Projected position	54.9°N, 29.9°E
-Graz	metric	18	14	Projected position	55.4°N, 32.6°E
-Graz	imperial	18	14	Projected position	55.4°N, 32.6°E
-Graz	metric	18	14	Projected position	55.8°N, 35.4°E
-Graz	imperial	18	14	Projected position	55.8°N, 35.4°E
 Rome	metric	16	110	Near the equator	At this point the ground beneath your pin lay within two degrees of the equator. Its latitude today is 41.9°N.
 Rome	imperial	16	110	Near the equator	At this point the ground beneath your pin lay within two degrees of the equator. Its latitude today is 41.9°N.
-Rome	metric	18	14	Projected position	41.7°N, 12.7°E
-Rome	imperial	18	14	Projected position	41.7°N, 12.7°E
-Rome	metric	18	14	Projected position	41.6°N, 12.5°E
-Rome	imperial	18	14	Projected position	41.6°N, 12.5°E
 Rome	metric	19	95	Still close to home	In this projection, the ground at Rome would lie about 30 kilometres from its present position.
 Rome	imperial	19	96	Still close to home	In this projection, the ground at Rome would lie about nineteen miles from its present position.
-Rome	metric	18	12	Projected position	43°N, 12.5°E
-Rome	imperial	18	12	Projected position	43°N, 12.5°E
-Rome	metric	18	12	Projected position	45.3°N, 13°E
-Rome	imperial	18	12	Projected position	45.3°N, 13°E
-Rome	metric	18	14	Projected position	46.6°N, 13.5°E
-Rome	imperial	18	14	Projected position	46.6°N, 13.5°E
-Rome	metric	18	14	Projected position	47.9°N, 14.2°E
-Rome	imperial	18	14	Projected position	47.9°N, 14.2°E
-Rome	metric	18	12	Projected position	49.2°N, 15°E
-Rome	imperial	18	12	Projected position	49.2°N, 15°E
-Rome	metric	18	12	Projected position	52°N, 17.5°E
-Rome	imperial	18	12	Projected position	52°N, 17.5°E
-Rome	metric	18	14	Projected position	53.4°N, 19.3°E
-Rome	imperial	18	14	Projected position	53.4°N, 19.3°E
-Rome	metric	18	14	Projected position	54.8°N, 21.5°E
-Rome	imperial	18	14	Projected position	54.8°N, 21.5°E
 Rome	metric	19	91	A familiar latitude	At 55.9°N, the ground at Rome would share almost the same latitude as Edinburgh does today.
 Rome	imperial	19	91	A familiar latitude	At 55.9°N, the ground at Rome would share almost the same latitude as Edinburgh does today.
-Rome	metric	18	14	Projected position	56.4°N, 25.4°E
-Rome	imperial	18	14	Projected position	56.4°N, 25.4°E
 Quito	metric	20	122	Close to Mexico City	Your site and the site of modern Mexico City were about 500 kilometres apart. Today they are about 3,100 kilometres apart.
 Quito	imperial	20	112	Close to Mexico City	Your site and the site of modern Mexico City were about 310 miles apart. Today they are about 1,900 miles apart.
-Quito	metric	18	13	Projected position	6.4°N, 91.8°W
-Quito	imperial	18	13	Projected position	6.4°N, 91.8°W
-Quito	metric	18	13	Projected position	11°N, 102.9°W
-Quito	imperial	18	13	Projected position	11°N, 102.9°W
 Quito	metric	19	88	A familiar latitude	At 14.6°N, the ground at Quito would share almost the same latitude as Dakar does today.
 Quito	imperial	19	88	A familiar latitude	At 14.6°N, the ground at Quito would share almost the same latitude as Dakar does today.
-Quito	metric	18	15	Projected position	15.4°N, 117.5°W
-Quito	imperial	18	15	Projected position	15.4°N, 117.5°W
-Quito	metric	13	82	Far from home	On this map your pin would be about 6,200 kilometres from its present coordinates.
-Quito	imperial	13	77	Far from home	On this map your pin would be about 3,900 miles from its present coordinates.
-Quito	metric	18	15	Projected position	15.4°N, 132.8°W
-Quito	imperial	18	15	Projected position	15.4°N, 132.8°W
-Quito	metric	18	14	Projected position	8.1°N, 126.5°W
-Quito	imperial	18	14	Projected position	8.1°N, 126.5°W
-Quito	metric	18	12	Projected position	1.1°N, 120°W
-Quito	imperial	18	12	Projected position	1.1°N, 120°W
-Quito	metric	18	14	Projected position	7.4°S, 110.5°W
-Quito	imperial	18	14	Projected position	7.4°S, 110.5°W
-Quito	metric	18	14	Projected position	16.1°S, 96.9°W
-Quito	imperial	18	14	Projected position	16.1°S, 96.9°W
-Quito	metric	18	14	Projected position	21.1°S, 84.5°W
-Quito	imperial	18	14	Projected position	21.1°S, 84.5°W
-Quito	metric	18	12	Projected position	24.1°S, 71°W
-Quito	imperial	18	12	Projected position	24.1°S, 71°W
-Quito	metric	18	14	Projected position	25.1°S, 56.9°W
-Quito	imperial	18	14	Projected position	25.1°S, 56.9°W
