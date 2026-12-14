@@ -32,3 +32,18 @@ The same 207 px text column accommodated eight body lines without a map note (up
 ## Tested alternative, not applied
 
 In the 370 by 185 px content panel only, retaining the 42 percent globe column and setting the story margin top and padding top to 2 px each and the map note margin top to zero kept all 960 cases inside the inner panel. This accommodated nine lines without a note and eight with the elevation note. Widening the text column alone needed a 36 percent globe column to avoid outer overflow and still had six inner margin incursions. Prefer the spacing change for crowded cases. Validate future captions by rendered fit rather than a fixed character cutoff.
+
+## Version 14 verification, December 14, 2026
+
+The spacing adjustment was applied in 2a0f29e to landscape quadrants up to 430 px wide and 200 px tall. The direction neutral captions followed in f3bf5f5. The editor reported no issues after saving version 14. The saved source was checked against the GitHub blob before saving.
+
+The same editor sweep now covers 963 combinations per layout, 456 distinct rendered title and body pairs. In 30,816 checks, no text box exceeded the inner panel or outer frame. The OG landscape quadrant with title bar retained its 155 px globe and 12 px body text. The 266 character Hawaii example used all 185 px of available height. Font reductions were still needed in 338 cases.
+
+| Device and orientation | Full | Half vertical | Half horizontal | Quadrant |
+| --- | ---: | ---: | ---: | ---: |
+| OG landscape | 19 / 124 | 0 / 0 | 0 / 8 | 0 / 0 |
+| OG portrait | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 |
+| X landscape | 0 / 0 | 0 / 0 | 0 / 0 | 6 / 74 |
+| X portrait | 0 / 0 | 0 / 0 | 23 / 84 | 0 / 0 |
+
+Counts are font reductions with title bar off and on. Map legibility remains a separate concern. In OG portrait quadrant with both legend and title bar, the minimum globe diameter remained 53 px. These are native editor measurements, not physical device tests.
