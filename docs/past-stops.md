@@ -8,7 +8,7 @@ Edit this file, run `node trials/past-stops.mjs --write`, then run `node trials/
 
 ## 25 million years ago · A rustle in the treetops
 
-High in the forest canopy, something is stripping leaves from the branches. Below, almost hidden by the trees, stands a giant rhinoceros. A skull found in China hints at the extraordinary size of this animal.
+A giant rhinoceros can reach leaves high above the ground. A skull from China, some 26 million years old, reveals just how large one of these long-necked browsers grew.
 
 [english.cas.cn](https://english.cas.cn/newsroom/cas_media/202107/t20210702_273339.shtml)
 
@@ -98,7 +98,7 @@ Plateosaurus walks on dry land where the North Sea will one day lie. The first d
 
 ## 225 million years ago · A second set of teeth
 
-In what is now Brazil, a tiny animal called Brasilodon grows a second set of teeth. Fossil jaws suggest it replaces its teeth just once, much as we lose our baby teeth and grow a permanent set.
+Fossil jaws from Brazil hint that a tiny animal called Brasilodon may have replaced its teeth just once. It’s a pattern we know well. We lose our baby teeth the same way.
 
 [www.nhm.ac.uk](https://www.nhm.ac.uk/press-office/press-releases/earliest-known-mammal-is-identified-using-fossil-tooth-records.html)
 
@@ -164,7 +164,7 @@ Corals grow in the warm shallows of Scotland, and sharks swim above them. Scotla
 
 ## 360 million years ago · A sea of small fish
 
-In about a million years, a mass extinction will sweep away many of the largest fish. For tens of millions of years afterward, most fish in these seas will be no bigger than a sardine.
+In about a million years, a mass extinction will sweep away many of the largest fish. For millions of years afterward, smaller fish will dominate the fossil record.
 
 [penntoday.upenn.edu](https://penntoday.upenn.edu/news/ancient-mass-extinction-led-dominance-tiny-fish-penn-paleontologist-shows)
 
@@ -194,7 +194,7 @@ An ocean has closed between Scotland and England. Deep beneath the Scottish hill
 
 ## 405 million years ago · Before the forest floor
 
-A millipede picks its way across the ground in what is now Scotland. Here is a familiar inhabitant of the forest floor, millions of years before the first great forests.
+Millipedes have already left their remains in rocks in what is now Scotland. Here is a familiar inhabitant of the forest floor, millions of years before the first known forests.
 
 [science.umd.edu](https://science.umd.edu/entm/shultzlab/opiliomd/papers/MPE05.pdf#page=10)
 
@@ -224,7 +224,7 @@ A warm, shallow sea covers Ohio. Trilobites scuttle across the bottom and curl i
 
 ## 475 million years ago · An orderly procession
 
-On a patch of ancient seabed in Morocco, trilobites stand in single file, each within a spine’s reach of its neighbor. They seem to have been traveling together when the mud buried them.
+Some 480 million years before our own time, mud buried a line of trilobites on the seabed in what is now Morocco. Each lay within a spine’s reach of its neighbor, as if they were traveling together.
 
 [www.nature.com](https://www.nature.com/articles/s41598-019-51012-3.pdf#page=3)
 
@@ -248,13 +248,13 @@ Trilobites scuttle across the muddy floor of a sea in what is now Utah. Split a 
 
 ## 510 million years ago · Five eyes and a trunk
 
-In the sea over what will become the Canadian Rockies, Opabinia searches the bottom with five eyes. A flexible trunk tipped with a pair of claws reaches out in front. Its mouth, oddly enough, faces backward.
+In a few million years, mud will bury Opabinia in what are now the Canadian Rockies. Its fossils reveal five eyes, a trunk tipped with claws and a mouth that faces backward.
 
 [burgess-shale.rom.on.ca](https://burgess-shale.rom.on.ca/fossils/opabinia-regalis/) · [parks.canada.ca](https://parks.canada.ca/pn-np/bc/kootenay/gestion-mgmt/plandirecteur-mgmtplan/~/media/91e3caa0e19b40dbb2a56f26b53ba99f.ashx#page=26)
 
 ## 520 million years ago · Passengers on a swimmer
 
-Small animals in the seas of what is now China have found a way to travel. They fasten their tubes to the body of a swimmer called Vetulicola. Fossils from Chengjiang preserve passengers and host together.
+In about two million years, mud will bury a swimmer called Vetulicola in what is now China. Fossils from Chengjiang reveal tiny passengers attached to its body.
 
 [www.nature.com](https://www.nature.com/articles/s42003-020-01244-1)
 

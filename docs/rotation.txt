@@ -1,5 +1,5 @@
 15 mi|A horse with three toes|A little horse trots across North America with three toes on each foot. Most of its weight falls on the middle one. In a modern horse, that single toe carries the entire load.
-20 mi|A mouthful of grit|A horse grazing close to the ground picks up dust with every bite. Taller teeth give some Miocene horses a lifetime’s supply of grinding surface.
+20 mi|A mouthful of grit|A horse feeding close to the ground picks up grit with every bite. Over millions of years, some horses will evolve taller teeth that can withstand a lifetime of wear.
 25 ol|A face in the Badlands|Stocky mammals called oreodonts roam North America. In the Badlands of South Dakota, their skulls turn up so often that researchers can follow the gradual changes in their teeth.
 35 ee|A life entirely at sea|For the ancestors of whales, a trip ashore was once a simple matter of walking. Their descendants now spend their entire lives at sea. Even their calves are born in the water.
 40 prim|Primates in Texas|Among the branches of a North American forest live some distant relatives of ours. Fossil teeth from West Texas have revealed several kinds of primates.
@@ -9,7 +9,7 @@
 70 cre|The last ammonites|Ammonites still sail through the seas in their tightly coiled shells. In four million years, the asteroid that wipes out the last of the giant dinosaurs will also bring an end to the ammonites.
 75 nest|A dinosaur on the nest|In what is now Mongolia, a dinosaur settles over a ring of eggs. A fossil preserves an adult with its arms spread across the nest like a brooding bird.
 90 mo|A second bite|A fish held in the jaws of a mosasaur has little chance of slipping free. Even the roof of this great marine reptile’s mouth is lined with teeth.
-95 cre|Two North Americas|A sea connects the Arctic to the Gulf of Mexico. From the shores of Kansas, the eastern half of the continent lies beyond the horizon.
+95 cre|Two North Americas|A sea stretches from the Arctic to the Gulf of Mexico. A boat crossing what is now North America could sail right over parts of Kansas.
 100 cc|Among the ferns|Here and there among the ferns and conifers, a leaf shows a delicate network of branching veins. Flowering plants are spreading through the forests.
 105 ch|A shell full of rooms|An ammonite lives in the outermost chamber of its shell. As it grows, it seals off old rooms and uses them to stay afloat.
 110 fly|One extraordinary finger|A pterosaur glides overhead, its wings stretched taut. Much of the leading edge of each wing is supported by a single, extraordinarily long finger.
@@ -19,11 +19,11 @@
 130 cre|A dinosaur’s dinner|To a hungry plant eater, a forest of cycads and conifers offers quite a choice. And down among their roots grows another familiar item on the dinosaur menu, the fern.
 135 ch|Writing on a shell|Break open an ammonite shell and the walls between its chambers trace intricate patterns. Those patterns help geologists tell one species from another.
 140 cre|The missing grassland|Long-necked dinosaurs can feed high in the trees. Down at ankle height the familiar open grasslands of the modern world have yet to appear.
-145 jur|The end of the Jurassic|The Jurassic is drawing to a close. For the long-necked dinosaurs browsing in the treetops, very little changes. Their kind will be here for nearly another 80 million years.
+145 jur|The end of the Jurassic|The Jurassic is drawing to a close. But the age of the long-necked dinosaurs is far from over. Some of their descendants will still be browsing nearly 80 million years from now.
 150 a|A bird with teeth|In what is now Bavaria, Archaeopteryx spreads its feathered wings. Inside its jaws are rows of small teeth, and a long bony tail trails behind.
 150 j|Giants on a floodplain|Along the rivers of western North America, Diplodocus shares its feeding grounds with the much shorter Stegosaurus. Their bones lie together in the rocks of the Morrison Formation.
 155 j|A tail full of spikes|An approaching predator has good reason to keep its distance from Stegosaurus. The plates on its back give way to long spikes at the tip of its tail.
-160 jur|A sky without bats|The wings gliding above this Jurassic forest belong to flying reptiles. More than a hundred million years will pass before a bat takes to the air.
+160 jur|A sky without bats|Flying reptiles glide above the forest. More than a hundred million years separate this Jurassic sky from the earliest known fossils of bats.
 165 jur|The sea over Britain|Warm seas cover much of what is now Britain. The shells of swimming ammonites will help geologists match layers of rock on opposite sides of the country.
 170 ch|A fossil clock|Ammonite species come and go so quickly that a single distinctive shell can give away the age of an entire bed of rock.
 175 sea|A compass in the lava|As lava cools on the floor of the young Atlantic, magnetic minerals line up with Earth’s field. The ocean floor is recording which way north points.
@@ -35,7 +35,7 @@
 210 tr|A crocodile lookalike|A long snout breaks the surface of a river. The nostrils give this reptile away. A phytosaur breathes through openings up near its eyes.
 215 tr|A suit of armor|Aetosaurs carry rows of bony plates across their backs. Some of these relatives of crocodiles also have great spikes jutting out over their shoulders.
 220 tr|A predator on land|Some relatives of crocodiles walk tall on legs tucked beneath their bodies. In the American Southwest they are among the largest hunters on land.
-225 tri|A jaw full of clues|Among the reptiles of the Late Triassic live some tiny, furry relatives of ours. So distinctive are their teeth that a single jaw can give away what the animal ate.
+225 tri|A jaw full of clues|Among the reptiles of the Late Triassic live some tiny relatives of ours. Their teeth are so distinctive that a single jaw can offer clues to what the animal ate.
 230 tri|A single road south|The land that will become South America still joins Africa. An animal could walk between the two without ever seeing the Atlantic.
 235 te|Far from the sea|By the time winds from the ocean reach the heart of Pangaea, they have lost much of their moisture. Across great stretches of the interior, there is scarcely any rain.
 240 tri|Reptiles take to the sea|Some reptiles have traded walking legs for paddles. Like whales in a much later ocean, they still have to surface for air.
@@ -63,14 +63,14 @@
 360 dd|A packed lunch|Some plants now wrap a tiny embryo and a store of food in a protective coat. With a meal packed for the journey, the next generation can travel as a seed.
 365 riv|Trees that steer rivers|As forests spread, a remarkable change takes place in the rivers. Roots bind the banks together, allowing a stream to hold a winding course through soil that once washed away.
 370 arch|A canopy of branches|A forest of Archaeopteris looks almost familiar from a distance. Its trees have woody trunks and spreading branches, but reproduce by spores like ferns.
-375 di|Jaws that sharpen|The armored fish Dunkleosteus bites with sharpened plates of bone. As the upper and lower edges slide past one another, they keep their cutting edge.
+375 di|A fearsome bite|In the closing millions of years of the Devonian, an armored fish called Dunkleosteus will hunt in these seas. In place of teeth, it will cut with sharp blades of bone.
 380 kar|A reef in the desert|A reef fringes the coast of what is now northwestern Australia. Its limestone still rises above the dry plain of the Kimberley.
 385 dd|A sea of armor|Many fish wear a shield of bone over the head and chest. Behind it the flexible tail is free to drive the animal through the water.
 390 dd|A distant relative|Among the early sharks swim fish with stout, fleshy fins. One branch of this family will eventually give rise to animals with fingers and toes, ourselves included.
 395 dd|A world before seeds|A breeze shakes a cloud of spores from the plants along the water. Flowers, fruits and even seeds are still to come.
 400 dd|A forest you could step over|Look down to see the greenery. Many land plants are little more than branching stems, and the first great forests are still millions of years away.
 405 rhyn|Breathing through a stem|Tiny pores in the stems of early land plants let carbon dioxide in. Modern leaves still use the same trick.
-410 dd|The advantages of a jaw|Armored fish with no jaws swim alongside hunters equipped with a hinged bite. A fish that can bite off a mouthful need no longer swallow its prey whole.
+410 dd|The advantages of a jaw|Armored fish with no jaws swim alongside hunters equipped with a hinged bite. With jaws that close like a pair of shears, a fish can cut pieces from prey far too large to swallow whole.
 415 si|Pincers in the shallows|A distant relative of spiders patrols the water. Some of these sea scorpions grow longer than an adult human.
 420 sil|Before the forests|Small plants edge the water, but there are no tree trunks to wash downstream. A walk inland would take you across great stretches of bare rock.
 425 duc|A reef in the Midlands|In a warm sea over what is now England, corals grow in the shallows. Their stony skeletons still turn up in the limestone of the English Midlands.
@@ -96,7 +96,7 @@
 525 cb|An unexpected advantage|A hard shell offers its owner some protection from a hungry neighbor. It also gives the animal a much better chance of being discovered half a billion years later.
 530 sh|A jigsaw of tiny shells|Tiny cones, tubes and plates litter the seabed. Some are complete shells, others just one piece of a much larger animal’s armor.
 535 cb|The first gardeners|Animals tunnel through the seabed in search of food. As they turn over the mud, they carry oxygen deeper into the sediment.
-540 bur|A line in the mud|A small animal probes the seabed, leaving a branching trail. In the rocks of Newfoundland, geologists have chosen the first appearance of just such a burrow to mark the beginning of the Cambrian.
+540 bur|A line in the mud|In about a million years, a small animal will leave a branching burrow in what is now Newfoundland. Geologists chose a layer here to mark the beginning of the Cambrian.
 -5 sed|One step across a canyon|Five million years takes just a day on this journey. Given much the same time, the Colorado River has carved most of the Grand Canyon.
 -5 vela|A visitor among the comets|Within the first two million years of this journey into the future, a star called Gliese 710 should pass through the Sun’s distant cloud of comets. A few could be nudged our way.
 -10 la|California on the move|The ground beneath Los Angeles is moving northwest. At its current pace it could pass west of San Francisco some 12 million years after our own time, just beyond the date on this map.
