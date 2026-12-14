@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="name">
+  <title id="name">Tectonic Time Machine</title>
+  <rect width="512" height="512" fill="#181818"/>
+  <defs><clipPath id="earth"><circle cx="256" cy="256" r="127"/></clipPath></defs>
+  <g fill="#E66E55">
+    <g clip-path="url(#earth)">
+      <!-- North America and the Caribbean -->
+      <path d="M92 106H208L200 136 210 148 206 174 197 181 199 193 181 200 164 221 160 233 145 229 144 246 167 270 179 270 177 281 160 279 127 252 96 242Z"/>
+      <!-- South America -->
+      <path d="M172 270 189 257 211 261 219 270 235 273 242 285 264 292 258 312 247 321 242 337 229 341 215 355 217 357 210 354 203 348 199 328 179 317 164 292Z"/>
+      <!-- Greenland -->
+      <path d="M216 119 277 113 259 151 239 168 226 140Z"/>
+      <!-- Europe and Asia -->
+      <path d="M302 113H420V243L372 239 360 218 337 211 329 199 314 203 308 218 283 218 284 205 301 199 295 186 319 174 326 157 307 165 291 144Z"/>
+      <!-- Africa -->
+      <path d="M292 231 314 228 336 234 351 232 368 261 395 263 375 290 385 293 365 319 348 330 340 353 307 366 311 335 302 318 305 298 296 287 276 289 262 276 265 255Z"/>
+    </g>
+    <g fill="none" stroke="#E66E55">
+      <circle cx="256" cy="256" r="122" stroke-width="12"/>
+      <path d="M83 253A173 173 0 1 0 139 128" stroke-width="28" stroke-linecap="round"/>
+    </g>
+    <path d="M83 192 106 71 173 132Z" stroke="#E66E55" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+</svg>
