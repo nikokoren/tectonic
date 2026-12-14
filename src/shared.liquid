@@ -48,6 +48,11 @@
 @container (max-width: 430px) and (max-height: 300px) {
  .tectonic-panel {grid-template-columns:42% 1fr;} .tectonic-copy .tectonic-head {display:none;}
 }
+/* OG landscape quadrant with the native title bar. Keep all nine story lines. */
+@container (max-width: 430px) and (max-height: 200px) and (orientation: landscape) {
+ .tectonic-quadrant .tectonic-story {margin-top:2px;padding-top:2px;}
+ .tectonic-quadrant .tectonic-note:not(:empty) {margin-top:0;}
+}
 </style>
 <script src="https://tectonic-time-machine.pages.dev/atlas/v1/render-v2.js?v=future-stories-1"></script>
 <div class="tectonic-panel" data-coordinates="{{ fields.lat_lon | strip | escape }}" data-lat="{{ fields.latitude | default: '48.1374' | escape }}" data-lon="{{ fields.longitude | default: '11.5755' | escape }}"
