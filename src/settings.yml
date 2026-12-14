@@ -94,8 +94,7 @@ custom_fields:
     When the trail runs out, the journey turns around. You’ll pass through the present,
     explore one possible future and loop back again. How far you travel depends on where you start.
     <br><br>
-    Maps adapted from PALEOMAP. <a href="https://github.com/nikokoren/tectonic/blob/main/atlas/credits.txt" class="underline">Map credits</a>
-    and <a href="https://github.com/nikokoren/tectonic/blob/main/docs/science-review.tsv" class="underline">story sources</a>.
+    Maps adapted from PALEOMAP. <a href="https://github.com/nikokoren/tectonic/blob/main/atlas/credits.txt" class="underline">Map credits</a>.
   github_url: https://github.com/nikokoren/tectonic
   email_address: isarworks@gmail.com
   category: "education,discovery"
