@@ -212,12 +212,34 @@
      "520":["Passengers on a swimmer","Small animals in the seas of what is now China have found a way to travel. They fasten their tubes to the body of a swimmer called Vetulicola. Fossils from Chengjiang preserve passengers and host together."],
      "535":["A skin turned inside out","A tiny worm on the seabed wriggles free of its old skin. In rocks from China, scientists have found the discarded skins of these animals. Some are turned inside out, just like the finger of a glove."]};
    // END past stops
-   function storyAt(stop,future) {
-     if(future || !['position','separation','shoreChange'].includes(stop.caption.id))return stop;
-     const item=stories[stop.age];
-     if(!item)return stop;
-     const [title,body]=item;
-     return {...stop,caption:{id:'supplement.'+stop.age,title,body}};
+   function storyAt(stop,future,visit=0) {
+     if(!stop.age || stop.caption.endpoint)return stop;
+     const pool=[];
+     function add(item) {
+       if(item && !pool.some(c=>c.title===item.title || c.body===item.body))pool.push(item);
+     }
+     const raw=stop.caption;
+     const local=!/^(science[.]|world[.]|evidence[.]|position$|separation$|shoreChange$)/.test(raw.id);
+     if(local || /^(science|world|evidence)[.]/.test(raw.id))add(raw);
+     if(future)add(atlas.manifest.futureCaptions.world[stop.age]);
+     else {
+       const pair=stories[stop.age];
+       if(pair)add({id:'supplement.'+stop.age,title:pair[0],body:pair[1]});
+       for(const story of atlas.stories)if(story.age===stop.age)add(story);
+     }
+     // Additional dated stories
+     if(!pool.length)return stop;
+     // Keep the first local encounter. Shuffle the rest once per location and date.
+     if(continuous) {
+       let seed=Math.imul(Math.round(lat*1e5),73856093)^Math.imul(Math.round(lon*1e5),19349663)^(future?-stop.age:stop.age);
+       const first=Number(local);
+       for(let i=pool.length-1;i>first;i--) {
+         seed=(Math.imul(seed,1664525)+1013904223)>>>0;
+         const j=first+seed%(i-first+1);
+         [pool[i],pool[j]]=[pool[j],pool[i]];
+       }
+     }
+     return {...stop,caption:pool[visit%pool.length]};
    }
    const continuous=mode==='continuous';
    const today={title:'The ground in motion',body:'The ground beneath your pin moves with a tectonic plate. The pin marks its position today. Even a slow drift can carry a continent across an ocean.'};
@@ -240,13 +262,18 @@
    const limit=route.steps.length-1;
    const returning=elapsed>limit;
    const index=returning ? 2*limit-elapsed : elapsed;
-   const stop=storyAt(route.steps[index],future);
+   const lap=Math.floor(day/cycle);
+   const stop=storyAt(route.steps[index],future,2*lap+Number(returning));
    // At home the selected route is the next trip. Describe the trip just completed.
    const forward=index ? future!==returning : offset!==0 || !forwardSteps;
    const phase=day ? arrival(forward) : '';
    let caption=stop.caption;
    if(index===0) {
-     caption=today;
+     const visit=backSteps && forwardSteps ? 2*lap+Number(future) : lap;
+     caption=[today,
+       {title:'A moving address',body:'The coordinates you entered mark a place on Earth today. The pin follows the ground beneath that address, even when it crosses a line of latitude.'},
+       {title:'A map for one moment',body:'Every coastline on this map is a snapshot. Even if the continents stood still, rising seas would redraw their edges.'}
+     ][visit%3];
    } else if(index===limit) {
      let reason='The model can trace this spot no further into the past.';
      if(future) reason=route.reason==='scenario' ? 'This is the last map in our projection.' :

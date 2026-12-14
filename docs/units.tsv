@@ -317,6 +317,8 @@ Munich	metric	16	110	Near the equator	At this point the ground beneath your pin 
 Munich	imperial	16	110	Near the equator	At this point the ground beneath your pin lay within two degrees of the equator. Its latitude today is 48.1°N.
 Munich	metric	24	91	As far back as we can go	This is the oldest reconstruction in our atlas. Tomorrow we start back towards the present.
 Munich	imperial	24	91	As far back as we can go	This is the oldest reconstruction in our atlas. Tomorrow we start back towards the present.
+Munich	metric	16	146	A moving address	The coordinates you entered mark a place on Earth today. The pin follows the ground beneath that address, even when it crosses a line of latitude.
+Munich	imperial	16	146	A moving address	The coordinates you entered mark a place on Earth today. The pin follows the ground beneath that address, even when it crosses a line of latitude.
 Munich	metric	18	14	Projected position	47.6°N, 13.3°E
 Munich	imperial	18	14	Projected position	47.6°N, 13.3°E
 Munich	metric	18	12	Projected position	47°N, 13.8°E
@@ -347,14 +349,14 @@ Munich	metric	18	14	Projected position	57.6°N, 28.8°E
 Munich	imperial	18	14	Projected position	57.6°N, 28.8°E
 Munich	metric	25	83	As far ahead as we can go	This is the last map in our projection. Tomorrow we start back towards the present.
 Munich	imperial	25	83	As far ahead as we can go	This is the last map in our projection. Tomorrow we start back towards the present.
+Munich	metric	20	116	A map for one moment	Every coastline on this map is a snapshot. Even if the continents stood still, rising seas would redraw their edges.
+Munich	imperial	20	116	A map for one moment	Every coastline on this map is a snapshot. Even if the continents stood still, rising seas would redraw their edges.
 Munich	metric	20	159	Your story ends here	You’ve reached the oldest map in the atlas, 540 million years ago. Open the recipe settings to travel into the future or start again from a different location.
 Munich	imperial	20	159	Your story ends here	You’ve reached the oldest map in the atlas, 540 million years ago. Open the recipe settings to travel into the future or start again from a different location.
 Munich	metric	20	168	Your story ends here	You’ve reached the last map in this possible future, 250 million years ahead. Open the recipe settings to travel into the past or start again from a different location.
 Munich	imperial	20	168	Your story ends here	You’ve reached the last map in this possible future, 250 million years ahead. Open the recipe settings to travel into the past or start again from a different location.
 Portland	metric	24	156	As far back as we can go	Underwater eruptions are building much of the Oregon Coast Range. This is as far back as we can trace this spot. Tomorrow we start back towards the present.
 Portland	imperial	24	156	As far back as we can go	Underwater eruptions are building much of the Oregon Coast Range. This is as far back as we can trace this spot. Tomorrow we start back towards the present.
-Portland	metric	13	82	Far from home	On this map your pin would be about 1,100 kilometres from its present coordinates.
-Portland	imperial	13	75	Far from home	On this map your pin would be about 680 miles from its present coordinates.
 Portland	metric	18	13	Projected position	48.9°N, 141°W
 Portland	imperial	18	13	Projected position	48.9°N, 141°W
 Portland	metric	18	15	Projected position	49.7°N, 156.6°W
@@ -477,14 +479,10 @@ Rome	metric	18	14	Projected position	56.4°N, 25.4°E
 Rome	imperial	18	14	Projected position	56.4°N, 25.4°E
 Quito	metric	20	122	Close to Mexico City	Your site and the site of modern Mexico City were about 500 kilometres apart. Today they are about 3,100 kilometres apart.
 Quito	imperial	20	112	Close to Mexico City	Your site and the site of modern Mexico City were about 310 miles apart. Today they are about 1,900 miles apart.
-Quito	metric	13	82	Far from home	On this map your pin would be about 1,300 kilometres from its present coordinates.
-Quito	imperial	13	75	Far from home	On this map your pin would be about 810 miles from its present coordinates.
 Quito	metric	18	13	Projected position	6.4°N, 91.8°W
 Quito	imperial	18	13	Projected position	6.4°N, 91.8°W
 Quito	metric	18	13	Projected position	11°N, 102.9°W
 Quito	imperial	18	13	Projected position	11°N, 102.9°W
-Quito	metric	13	82	Far from home	On this map your pin would be about 3,300 kilometres from its present coordinates.
-Quito	imperial	13	77	Far from home	On this map your pin would be about 2,100 miles from its present coordinates.
 Quito	metric	19	88	A familiar latitude	At 14.6°N, the ground at Quito would share almost the same latitude as Dakar does today.
 Quito	imperial	19	88	A familiar latitude	At 14.6°N, the ground at Quito would share almost the same latitude as Dakar does today.
 Quito	metric	18	15	Projected position	15.4°N, 117.5°W

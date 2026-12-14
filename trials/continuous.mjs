@@ -27,7 +27,11 @@ for(let day=0;day<632;day++) {
   assert.equal(current.stop.age,munich(day+316).stop.age);
 }
 assert.equal(munich(203).stop.caption.title,'The dinosaurs that survived');
-assert.equal(munich(0).stop.caption.body,munich(216).stop.caption.body);
+for(const days of [[0,216,316,532],[10,206,326,522]]) {
+  const bodies=days.map(d=>munich(d).stop.caption.body);
+  assert.equal(new Set(bodies.slice(0,3)).size,3);
+  assert.equal(bodies[0],bodies[3]);
+}
 for(const mode of ['past','future']) assert.ok(munich(999,mode).stop.caption.endpoint);
 const portland=simulate(45.52,-122.68);
 assert.deepEqual([10,11,12].map(i=>portland(i).stop.age),[50,54,50]);

@@ -43,7 +43,7 @@ for(const [name,lat,lon] of [['Munich',48.1374,11.5755],['Portland',45.52,-122.6
   const cycle=2*(routes[0].steps.length+routes[1].steps.length-2);
   const byAge=new Map();
   for(const mode of ['continuous','past','future']){
-    const end=mode==='continuous'?cycle*2:routes[Number(mode==='future')].steps.length;
+    const end=mode==='continuous'?cycle*5:routes[Number(mode==='future')].steps.length;
     for(let day=0;day<=end;day++) {
       const current=frame(cached,lat,lon,mode,name,day);
       const {stop,route,index,future}=current;
@@ -51,9 +51,18 @@ for(const [name,lat,lon] of [['Munich',48.1374,11.5755],['Portland',45.52,-122.6
       if(index===route.steps.length-1)continue;
       const age=stop.age*(future?1:-1);
       const pair=['metric','imperial'].map(system=>format(stop.caption,system));
-      if(byAge.has(age)) assert.deepEqual(pair,byAge.get(age),name+' at '+age+' on day '+day);
-      byAge.set(age,pair);
+      assert.deepEqual(pair,['metric','imperial'].map(system=>format(frame(cached,lat,lon,mode,name,day).stop.caption,system)));
+      if(mode==='continuous'){
+        if(!byAge.has(age))byAge.set(age,[]);
+        byAge.get(age).push(pair);
+      }
     }
+  }
+  for(const [age,pairs] of byAge)for(const unit of [0,1]){
+    const bodies=pairs.map(p=>p[unit].body);
+    const size=new Set(bodies).size;
+    assert.equal(new Set(bodies.slice(0,size)).size,size);
+    for(let i=size;i<bodies.length;i++)assert.equal(bodies[i],bodies[i-size],name+' '+age);
   }
 }
 console.error({distinct:seen.size,count,edited});
