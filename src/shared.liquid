@@ -75,6 +75,63 @@
    if (!Number.isFinite(start)) throw Error('Choose a valid first day in recipe settings.');
    return Math.max(0,Math.floor((Date.now()+Number(settings.offset)*1000)/86400000)-Math.floor(start/86400000));
  }
+ // Each excursion owns its opening present day, but not the next one.
+ function journeyFrame(atlas,lat,lon,mode,name,day) {
+   const continuous=mode==='continuous';
+   const past=mode==='future' ? null : atlas.journey(lat,lon,false,name);
+   const ahead=mode==='past' ? null : atlas.journey(lat,lon,true,name);
+   const backSteps=past ? past.steps.length-1 : 0;
+   const forwardSteps=ahead ? ahead.steps.length-1 : 0;
+   const cycle=2*(backSteps+forwardSteps);
+   if(!continuous || !cycle) {
+     const route=past || ahead;
+     if(!route) return null;
+     const index=Math.min(day,route.steps.length-1);
+     return {route,index,stop:route.steps[index],future:mode==='future',phase:''};
+   }
+   const offset=day%cycle;
+   const future=offset>=2*backSteps;
+   const route=future ? ahead : past;
+   const elapsed=future ? offset-2*backSteps : offset;
+   const limit=route.steps.length-1;
+   const returning=elapsed>limit;
+   const index=returning ? 2*limit-elapsed : elapsed;
+   const stop=route.steps[index];
+   let phase=returning ? 'Returning' : future ? 'Forward' : 'Rewinding';
+   let caption=stop.caption;
+   if(index===0) {
+     phase='';
+     const next=future ? 'into one possible future' : 'back into the past';
+     const first=route.steps[1].age;
+     const jump=first===5 ? 'five million years' : first+' million years';
+     caption={title:day ? 'Back home' : 'Your starting point',
+       body:(day ? 'Your pin is back at its present-day location.' : 'Your journey begins here.')+
+         ' Tomorrow we travel '+jump+' '+next+'.'};
+   } else if(index===limit) {
+     phase='Turning back';
+     let reason='The model can trace this spot no further into the past.';
+     if(future) reason=route.reason==='scenario' ? 'This is the last map in our projection.' :
+       'The projection can take this spot no further into the future.';
+     else if(route.ending?.kind==='siletzia') reason='Underwater eruptions are building much of the Oregon Coast Range. This is as far back as we can trace this spot.';
+     else if(route.reason==='atlas') reason='This is the oldest reconstruction in our atlas.';
+     else if(route.limit==='rotation') reason='Older maps lack the record of plate motion we need to place your pin.';
+     caption={title:future ? 'As far ahead as we can go' : 'As far back as we can go',
+       body:reason+(limit===1 ? ' Tomorrow we return to the present.' : ' Tomorrow we start back towards the present.')};
+   } else if(!future && returning) {
+     const alternatives=atlas.stories.filter(story=>story.age===stop.age && story.body!==caption.body && story.id!=='s5');
+     if(alternatives.length) caption=alternatives[Math.floor(day/cycle)%alternatives.length];
+     if(stop.age===65 && route.steps[index+1].age>=70)
+       caption={title:'After the impact',body:'Since our last stop, an asteroid has struck what is now Mexico. Of all the dinosaurs that roamed Earth, only birds have survived.'};
+   } else if(!future && stop.age===70 && route.steps[index-1].age===65) {
+     caption={title:'Before the impact',body:'We’ve travelled back past the asteroid impact. Giant dinosaurs still roam the land, and the asteroid is four million years away.'};
+   } else if(future && returning && caption.id.startsWith('evidence.')) {
+     // Shift the undated stories by half the catalogue. Dated forecasts stay put.
+     const evidence=atlas.manifest.futureCaptions.evidence;
+     const original=Number(caption.id.split('.')[1]);
+     caption=evidence[(original+Math.ceil(evidence.length/2))%evidence.length];
+   }
+   return {route,index,stop:{...stop,caption},future,phase};
+ }
  function texture(img) {
    const c=document.createElement('canvas');c.width=img.width;c.height=img.height;
    const g=c.getContext('2d');g.drawImage(img,0,0);
@@ -202,14 +259,14 @@
  }
  try {
    const {atlas,visibleLabels}=window.tectonicAtlasV2;
-   const future=settings.direction==='future';
+   const mode=['past','future'].includes(settings.direction) ? settings.direction : 'continuous';
    const coords=settings.coordinates ? settings.coordinates.split(',') : [settings.lat,settings.lon];
    if(coords.length!==2 || coords.some(v=>!v.trim())) throw new RangeError();
-   const route=atlas.journey(Number(coords[0]),Number(coords[1]),future,settings.locationName);
-   if(!route) throw Error('No plate region matched these coordinates. Try another location.');
-   const i=Math.min(dayIndex(),route.steps.length-1),s=route.steps[i];
+   const frame=journeyFrame(atlas,Number(coords[0]),Number(coords[1]),mode,settings.locationName,dayIndex());
+   if(!frame) throw Error('No plate region matched these coordinates. Try another location.');
+   const {route,index:i,stop:s,future,phase}=frame;
    let tex=null;
-   field('period').textContent=interval(s.age,future);field('age').textContent=s.age;
+   field('period').textContent=interval(s.age,future)+(phase ? ' · '+phase : '');field('age').textContent=s.age;
    field('unit').textContent=s.age?(future?'million years ahead':'million years ago'):'present day';
    field('head').textContent=s.caption.title;field('body').textContent=s.caption.body;
    field('note').textContent=s.geography.kind==='scenario-land'?'Modern land moved by the plate model':s.geography.kind==='elevation-estimate'?'Land estimated from elevation':s.geography.kind==='position-only'?'Position only':'';

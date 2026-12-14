@@ -1,0 +1,47 @@
+import {readFileSync} from 'node:fs';
+import {runInNewContext} from 'node:vm';
+import assert from 'node:assert/strict';
+
+const read = path => readFileSync(new URL('../'+path,import.meta.url),'utf8');
+const window = {};
+const src = 'https://tectonic-time-machine.pages.dev/atlas/v1/render-v2.js';
+runInNewContext(read('public/atlas/v1/render-v2.js'),{window,URL,document:{currentScript:{src}}});
+const {atlas} = window.tectonicAtlasV2;
+const template = read('src/shared.liquid');
+new Function(template.split('<script>')[1].split('</script>')[0]);
+const frame = runInNewContext('('+template.slice(template.indexOf('function journeyFrame('),template.indexOf('function texture('))+')');
+function simulate(lat,lon) {
+  const routes=[false,true].map(future=>atlas.journey(lat,lon,future));
+  const cached={...atlas,journey:(_lat,_lon,future)=>routes[Number(future)]};
+  return (day,mode='continuous')=>frame(cached,lat,lon,mode,'',day);
+}
+const munich=simulate(48.1374,11.5755);
+for(const [day,age,future] of [[0,0,false],[108,540,false],[109,535,false],[216,0,true],[217,5,true],[266,250,true],[267,245,true],[316,0,false],[317,5,false]]) {
+  assert.equal(munich(day).stop.age,age);
+  assert.equal(munich(day).future,future);
+}
+for(let day=0;day<632;day++) {
+  const current=munich(day);
+  assert.equal(Math.abs(munich(day+1).index-current.index),1);
+  assert.ok(current.stop.caption.body && !current.stop.caption.body.includes('recipe settings'));
+  assert.equal(current.stop.age,munich(day+316).stop.age);
+}
+assert.notEqual(munich(1).stop.caption.body,munich(215).stop.caption.body);
+assert.notEqual(munich(217).stop.caption.body,munich(315).stop.caption.body);
+assert.equal(munich(203).stop.caption.title,'After the impact');
+for(const mode of ['past','future']) assert.ok(munich(999,mode).stop.caption.endpoint);
+const portland=simulate(45.52,-122.68);
+assert.deepEqual([10,11,12].map(i=>portland(i).stop.age),[50,54,50]);
+assert.ok(portland(11).stop.caption.body.includes('Oregon'));
+assert.equal(portland(122).stop.age,0);
+assert.ok(simulate(0,-140)(999).stop.caption.endpoint);
+for(const futureOnly of [true,false]) {
+  const one={...atlas,journey:(lat,lon,future)=>atlas.journey(...(future===futureOnly?[48,11]:[0,-140]),future)};
+  const period=futureOnly?100:216;
+  for(const day of [0,1,period-1,period,period+1]) {
+    const current=frame(one,48,11,'continuous','',day);
+    assert.equal(current.future,futureOnly);
+    assert.equal(current.index,day%period===0?0:1);
+  }
+}
+console.log('Continuous journey and one-way checks passed');

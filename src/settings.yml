@@ -23,17 +23,18 @@ custom_fields:
 - keyname: direction
   name: Travel direction
   field_type: select
-  default: past
+  default: continuous
   options:
-  - Past
-  - Future
-  description: Explore reconstructed coastlines in the past or follow your pin into one possible future.
+  - Continuous journey: continuous
+  - Into the past: past
+  - Into the future: future
+  description: Loop through the past and a possible future, returning home after each trip. Choose one direction to stop at the last available map.
 - keyname: trail
   name: Show trail
   field_type: boolean
   group: Display
   default: true
-  description: Trace the stops your pin has visited to see how far it has travelled.
+  description: Show the route from home to your pin. The trail shortens as you return.
 - keyname: location_label
   name: Name beside the pin
   field_type: boolean
