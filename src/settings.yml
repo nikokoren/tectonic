@@ -29,6 +29,15 @@ custom_fields:
   - Into the past: past
   - Into the future: future
   description: Loop through the past and a possible future, returning home after each trip. Choose one direction to stop at the last available map.
+- keyname: units
+  name: Units
+  field_type: select
+  optional: true
+  default: metric
+  options:
+  - Metric: metric
+  - Imperial: imperial
+  description: Choose kilometres and metres or miles and feet for measurements in stories.
 - keyname: trail
   name: Show trail
   field_type: boolean

@@ -52,7 +52,7 @@
 <script src="https://tectonic-time-machine.pages.dev/atlas/v1/render-v2.js?v=future-stories-1"></script>
 <div class="tectonic-panel" data-coordinates="{{ fields.lat_lon | strip | escape }}" data-lat="{{ fields.latitude | default: '48.1374' | escape }}" data-lon="{{ fields.longitude | default: '11.5755' | escape }}"
  data-location-name="{{ fields.location_name | strip | escape }}" data-place="{{ place | escape }}" data-direction="{{ fields.direction | downcase | escape }}" data-trail="{{ fields.trail | downcase | escape }}" data-label="{{ fields.location_label | downcase | escape }}"
- data-grid="{{ fields.show_grid | downcase | escape }}" data-equator="{{ fields.show_equator | downcase | escape }}"
+ data-units="{{ fields.units | downcase | escape }}" data-grid="{{ fields.show_grid | downcase | escape }}" data-equator="{{ fields.show_equator | downcase | escape }}"
  data-legend="{{ fields.globe_legend | downcase | escape }}" data-continents="{{ fields.continent_labels | downcase | escape }}" data-start="{{ fields.start_date | escape }}" data-offset="{{ trmnl.user.utc_offset | default: 0 | escape }}">
  <div class="tectonic-map"><div class="tectonic-stack"><canvas class="tectonic-globe" aria-label="Reconstructed globe"></canvas><div class="tectonic-key description" aria-label="Globe legend" hidden><span><canvas width="12" height="8" aria-hidden="true"></canvas>Land</span><span><canvas width="12" height="8" aria-hidden="true"></canvas>Shelf</span><span><canvas width="12" height="8" aria-hidden="true"></canvas>Deep ocean</span></div></div></div>
  <div class="tectonic-copy"><div><div class="tectonic-direction label"></div><div class="tectonic-period label"></div><div class="tectonic-age value"></div><div class="tectonic-unit label"></div></div>
@@ -75,6 +75,64 @@
  for(const [index,name] of ['age','head','body','period','unit','direction'].entries())
    field(name).classList.add(...sizes[Math.min(index,3)].split(' '));
  const rad=Math.PI/180;
+ // Keep the existing static atlas compatible. Resolve measurements only for display.
+ function displayCaption(caption,system) {
+   const imperial=system==='imperial';
+   const words=['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty'];
+   function measure(value,type,qualifier='') {
+     const units={
+       km:[1/1.609344,'kilometre','mile'],m:[1/0.3048,'metre','foot'],
+       cm:[1/2.54,'centimetre','inch'],cmYr:[1/2.54,'centimetre','inch'],
+       m2:[1/0.09290304,'square metre','square foot'],C:[1.8,'degree Celsius','degree Fahrenheit']
+     };
+     const [factor,metric,us]=units[type];
+     let n=Number(value);
+     if(imperial) {
+       n=n*factor+(type==='C'?32:0);
+       const step=type==='C'?1:Math.abs(n)>=1000?100:Math.abs(n)>=50?10:Math.abs(n)>=5?1:0;
+       const round=qualifier==='more than '?Math.floor:qualifier==='less than '||qualifier==='within '?Math.ceil:Math.round;
+       n=step?round(n/step)*step:Number(n.toPrecision(2));
+     }
+     let unit=imperial?us:metric;
+     if(Math.abs(n)!==1) unit=unit.includes('degree')?unit.replace('degree','degrees'):unit.endsWith('foot')?unit.replace('foot','feet'):unit==='inch'?'inches':unit+'s';
+     const number=words[n] || (n===60?'sixty':n.toLocaleString('en-US',{maximumSignificantDigits:8}));
+     return (qualifier || (imperial?'about ':''))+number+' '+unit+(type==='cmYr'?' a year':'');
+   }
+   const distance=imperial?'miles':'kilometres';
+   const byTitle={
+     'Sea monsters in the middle of Kansas':['Sea monsters in Kansas','Marine reptiles swim over Kansas. Their bones settle into chalky mud, hundreds of [distance] from the modern coast.'],
+     'Australia begins to leave Antarctica':['Australia drifts north','Australia begins to pull away from Antarctica. Each year the ocean between them widens by '+(imperial?'a fraction of an inch.':'a few millimetres.')],
+     'Halifax has a Moroccan neighbour':['Across a narrow divide','The sites of Halifax and Casablanca lie about [km:300] apart. The Atlantic is about to open between them.'],
+     'A forest buried in a single ashfall':['A forest preserved in ash','Ash will bury this forest in China. At Wuda, researchers have mapped more than [m2:1000] of it.'],
+     'Glaciers across a joined southern world':['Ice across Gondwana','Ice spreads across southern Africa, South America and Antarctica. Ice marks survive on shores thousands of [distance] apart.'],
+     'Eleven metres from a single tree':['A tree leaves its mark','In what is now New York, roots spread [m:11] from a single trunk. Their outlines survive in a quarry floor.'],
+     'Australia heads north':['Australia heads north','In this projection, Perth and Beijing would be [km:6900] apart, down from [km:8000] today.'],
+     'Across the South Atlantic':['Across the South Atlantic','Rio and Accra are [km:5600] apart today. In this scenario the Atlantic widens, leaving [km:6800] between them.'],
+     'Across the Indian Ocean':['Across the Indian Ocean','Mumbai and Perth are [km:7300] apart today. The projection puts them [km:6400] apart.'],
+     'A wider South Atlantic':['A wider South Atlantic','Cape Town and Buenos Aires would be [km:10900] apart in this projection. Today the gap is [km:6900].'],
+     'The Atlantic gap narrows again':['The Atlantic narrows','Between 100 and 125 million years from now, the Boston to Dakar gap would shrink from [km:7700] to [km:6400].'],
+     'A longer way across the Pacific':['Across the Pacific','Vancouver and Tokyo are [km:7600] apart today. Their projected positions would put them [km:13100] apart.'],
+     'Almost opposite sides of Earth':['Almost antipodes','Mexico City and Tokyo would be [km:19000] apart. Halfway around Earth is roughly [km:20000].'],
+     'West Africa closer to New England':['Dakar draws closer','Dakar and Boston would be [km:2500] apart in this scenario. Today the gap is [km:5900].']
+   };
+   const [title,body]=Object.hasOwn(byTitle,caption.title)?byTitle[caption.title]:[caption.title,caption.body];
+   function format(text) {
+     return text.replaceAll('[distance]',distance)
+       .replace(/(about |roughly |within |more than |less than )?\[(km|m|cm|cmYr|m2|C):(-?[\d.]+)\]/g,(_,prefix,type,n)=>measure(n,type,prefix))
+       .replace(/(about |roughly |within |less than )?([\d,]+) (?:kilometres|km)\b/g,(_,prefix,n)=>measure(n.replaceAll(',',''),'km',prefix));
+   }
+   // The optional name is user text, even when it looks like a measurement.
+   if(caption.id==='modernLatitude') return {title,body};
+   const boundary=caption.id==='nearHome'?body.lastIndexOf(' would lie '):-1;
+   let rendered=boundary<0?format(body):body.slice(0,boundary)+format(body.slice(boundary));
+   if(caption.id==='neighbour') rendered=rendered.replace('The ground beneath your pin and the ground beneath modern ','Your site and the site of modern ');
+   if(boundary>=0 && rendered.length>140) {
+     const tail=format(body.slice(boundary)).replace(' from its starting point.',' from home.').replace(' as the crow flies.','.');
+     rendered='Your pin'+tail;
+     if(rendered.length>140) rendered=rendered.split(' That’s roughly')[0];
+   }
+   return {title:format(title),body:rendered};
+ }
  function interval(age,future) {
    if (!age) return 'Holocene';
    if (future) return 'Future scenario';
@@ -284,7 +342,8 @@
    field('period').textContent=interval(s.age,future);
    field('age').textContent=s.age || 'Today';
    field('unit').textContent=s.age?(future?'million years from now':'million years ago'):'';
-   field('head').textContent=s.caption.title;field('body').textContent=s.caption.body;
+   const copy=displayCaption(s.caption,settings.units);
+   field('head').textContent=copy.title;field('body').textContent=copy.body;
    field('note').textContent=s.geography.kind==='scenario-land'?'Modern land moved by the plate model':s.geography.kind==='elevation-estimate'?'Land estimated from elevation':s.geography.kind==='position-only'?'Position only':'';
    const paint=()=>draw(s,route.steps.slice(0,i+1),visibleLabels(s.geography,s.lat,s.lon),tex);
    function fit() {
