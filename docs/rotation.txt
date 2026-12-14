@@ -100,7 +100,7 @@
 -5 sed|One step across a canyon|Five million years takes just a day on this journey. Given much the same time, the Colorado River has carved most of the Grand Canyon.
 -5 vela|A visitor among the comets|Within the first two million years of this journey into the future, a star called Gliese 710 should pass through the Sun’s distant cloud of comets. A few could be nudged our way.
 -10 la|California on the move|The ground beneath Los Angeles is moving northwest. At its current pace it could pass west of San Francisco some 12 million years after our own time, just beyond the date on this map.
--10 super2|How rare is a supereruption?|A single volcanic supereruption is an exceedingly rare event. Yet one estimate puts the average wait worldwide at 17,000 years. At that rate, nearly 600 would fit into ten million years.
+-10 super2|How rare is a supereruption?|One study puts the average gap between supereruptions worldwide at 17,000 years. That would allow nearly 600 in ten million years, though the true count could differ by hundreds.
 -15 moon|A laser and the Moon|Bounce a pulse of laser light off the Moon and time its return. Repeat the experiment over many years and a tiny retreat becomes apparent. At today’s rate the Moon would be about [km:570] farther away by now.
 -15 fos|A fossil of our time|One bird, above all others, might give away the age in which we lived. Its distinctive bones lie buried in landfills around the world. It is the domestic chicken.
 -15 marsrock|A visitor from Mars|Fifteen million years is quite a journey, even for a stone. One found on the ice of Antarctica spent roughly that long in space. It had come all the way from Mars.
@@ -109,7 +109,7 @@
 -25 eaf|An ocean in the making|Along the East African Rift, the land is slowly pulling apart. If the sea finds its way into the widening gap, part of the African mainland could become an island.
 -25 isle|A reef outlives an island|A ring of coral could be all that marks the site of a Hawaiian island. As the volcano sinks and waves wear it down, the reef can keep growing toward the light.
 -30 star|Orion loses his belt|The three stars in Orion’s belt look neatly lined up from Earth. Each follows its own path through the galaxy. By now, a stargazer would struggle to pick out the hunter.
--30 ip|Two halves of Iceland|Imagine two stones on opposite sides of the rift through Iceland. The plates move apart by about [cmYr:2.5]. At that pace, two stones once within reach of each other could be about [km:750] apart by now.
+-30 ip|A widening Atlantic|Along parts of the Mid-Atlantic Ridge, the plates spread apart by about [cmYr:2.5]. At that pace, two pebbles on opposite sides of a crack could end up [km:750] apart in 30 million years.
 -35 au|Australia on the move|In a year, Australia moves about [cm:7]. At that pace, a pebble sitting quite still on the continent could travel about [km:2450] in 35 million years.
 -35 ee|Time enough to freeze|Go as far into the past as this map takes us into the future and Antarctica is on the brink of a great freeze. An ice sheet that size could redraw coastlines all over the world.
 -35 pal|A forest in a spoonful|A spoonful of lake mud from our time could tell a future botanist which trees grew nearby. Fossil pollen in Colorado still tells us what grew there 34 million years ago.
@@ -120,39 +120,39 @@
 -50 deim|A ring around Mars|Phobos, the nearer of the two Martian moons, is spiraling inward. Around this time it may strike Mars or break apart. Where once there was a moon, there could be a ring.
 -50 tide2|A Pacific swell|In one simulation, the Pacific becomes just the right width for unusually large tides. Each pull of the Moon adds to the slosh, like a well-timed push on a swing.
 -55 hs|A climate in a tooth|When the world warmed some 56 million years ago, the horses of Wyoming grew smaller over many generations. A future scientist might find a clue to our own climate in something just as small as a tooth.
--55 ar|Where a flat map fails|Here the edges of two continents may seem to slide neatly past each other. In a real collision, whole layers of rock can fold like cloth and rise into mountains.
+-55 ar|Where the map falls short|On this globe, continents keep their outlines even when they collide. In a real collision, whole layers of rock can fold like cloth and rise into mountains.
 -55 mag|A compass points south|A compass brought here from our time might point south. Earth’s magnetic poles have swapped places many times, sometimes leaving tens of millions of years between reversals.
 -60 chaos|The pull of two small worlds|Even the asteroids Ceres and Vesta exert a tiny pull on the planets. By this time, uncertainty about those little tugs makes it difficult to say exactly what shape Earth’s orbit will take.
 -60 teph|One eruption, two shores|A single eruption today could leave a line of ash on two distant shores. Even if the shores drift apart, the chemistry of a few specks of glass could still link them to the same volcano.
--65 dino2|A glimpse of Earth|Light leaving Earth today would just be reaching the galaxy NGC 3972. The light arriving from that galaxy in our own time set out just after the asteroid struck the world of the dinosaurs.
+-65 dino2|A glimpse of Earth|The galaxy NGC 3972 lies about 65 million light-years away. Light reaching it from Earth around now would carry a glimpse of our own time.
 -70 ga|A million exploding stars|Somewhere in the Milky Way, a star explodes about twice a century on average. At that rate, more than a million stars would have exploded in the time it took us to get here.
 -70 ar|A mountain’s second life|Rock raised by a collision today might be sand on a distant seabed by now. Rivers can carry the remains of a mountain all the way to the ocean.
 -75 ast|A cosmic coin toss|On average, an asteroid about [km:10] across hits Earth once every 100 million years. If impacts occur randomly at a steady rate, the chance of at least one in 75 million years is about 53%.
 -75 petr|A moment of rain|A passing shower today could leave a mark that lasts this long. If fine sediment gently covers the dimples in wet mud, the shape of the raindrops can survive in stone.
 -80 cre|An inland coast|Eighty million years ago, a sea divided North America in two. Which inland towns might find themselves on a coast 80 million years from now? The motion of the plates alone can’t tell us.
--85 ar|An ocean, little by little|Move two shores apart by just [cmYr:2] and, in 85 million years, about [km:1700] of ocean could lie between them. The whole of that new seabed would begin as molten rock.
+-85 ar|An ocean, little by little|Move two shores apart by just [cmYr:2] and, in 85 million years, about [km:1700] of ocean could lie between them. Along a ridge between the shores, molten rock could cool to form new crust.
 -85 gulf|Baja on the move|The Gulf of California opened as the Baja California peninsula pulled away from mainland Mexico. If the motion continues, the long strip of land could travel far up the Pacific coast.
 -90 ch|The value of a common shell|A fossil hunter who finds the same species of ammonite on two distant shores can match the ages of the rocks. A little shellfish living in our seas today might one day do the same for us.
 -90 antar|Where is the shore?|Locked in the ice on land today is enough water to raise the oceans by more than [m:60]. For a town by the sea, the fate of that ice could matter more than the movement of a continent.
 -90 soma|When Africa meets India|In one possible future, the Horn of Africa comes up against the coast of India around this time. The first rocks to feel the squeeze lie in what is now Gujarat.
 -95 cre|A cliff under construction|The chalk of Dover began as a fine rain of tiny plates shed by algae 95 million years ago. Given another 95 million years, the mud settling on a seabed today could be a cliff in its own right.
--100 ring|Saturn without its rings?|Ice from Saturn’s rings is raining down into the planet’s atmosphere. By one estimate, if the losses continued at the measured rate, little of that magnificent display would be left by now.
+-100 ring|Rain on Saturn|Some of the ice in Saturn’s rings finds its way into the planet’s atmosphere. If the rings have been losing material for another 100 million years, how much of that bright band remains?
 -100 tide2|A sea across Asia|In a scenario called Aurica, a rift cuts across Asia and fills with seawater. A simulation of that world gives the new ocean unusually strong tides around this time.
--105 ticks|A Martian day on Earth|A day on Mars lasts about 40 minutes longer than ours. If the tides kept slowing Earth’s spin at their present rate, days on the two planets would be almost exactly the same length by now.
+-105 ticks|A Martian day on Earth|Imagine the tides alone slowing Earth’s spin at their current rate. After 105 million years, a day would be about 40 minutes longer, almost the length of a day on Mars.
 -105 ar|A trail of volcanoes|A row of volcanoes could betray the presence of a vanished ocean. As its floor sinks beneath a continent, water released from the rock helps melt the mantle above.
 -105 c14|Too old for carbon dating|Carbon dating reaches back around 50,000 years. A scrap of wood from our time would be more than 2,000 times that old. A nearby layer of volcanic ash might give away its age.
 -110 moon|Timing a moonbeam|At today’s rate of lunar drift, a pulse of light sent to the Moon and back would have to travel about [km:8360] farther by now. The extra time amounts to less than three hundredths of a second.
 -110 grand|Missing time|A geologist might step across 110 million years in a single stride. At the Grand Canyon, some neighboring layers are more than half a billion years apart.
--115 gal|Across the Milky Way|In the time it takes Earth to circle the Sun 115 million times, the Sun itself travels only halfway around its orbit. By now, the entire solar system could be on the far side of the Milky Way.
+-115 gal|Across the Milky Way|In the time it takes Earth to circle the Sun 115 million times, the Sun itself could travel about halfway around the center of the Milky Way. Our entire solar system goes with it.
 -115 ruby|A ruby in the making|Limestone on a tropical seabed today could end up studded with rubies. In parts of Asia, colliding continents cooked limestone into marble and rubies grew inside it.
--120 radio|A clock inside a crystal|A crystal forming today can trap radioactive uranium. By now roughly one in nine of its uranium-235 atoms would have decayed. The lead left behind could give away the crystal’s age.
+-120 radio|A clock inside a crystal|By now, about one in nine uranium-235 atoms in a crystal formed in our time would have decayed. If the crystal kept the resulting lead, the two elements could reveal its age.
 -120 ar|A seam in the mountains|Where two continents meet, slivers of ocean floor can be caught between them. Long after the last stretch of water has gone, a climber may stumble across a piece of the missing seabed.
 -120 salt2|A sea written in salt|A white seam in a mountainside could mark the floor of a vanished sea. When the Mediterranean partly dried up about six million years ago, it left immense beds of salt.
 -125 al|An ancient pigeon|A pigeon buried in lake mud today would be as ancient to a scientist in this world as Microraptor is to us. That little dinosaur wore flight feathers on all four limbs.
 -125 zirc|A grain older than the map|A grain of zircon washing out to sea today might easily survive another 125 million years. In Western Australia, some grains have already survived for 4.4 billion.
 -130 sea|A record in two halves|New crust on either side of an ocean ridge records the same magnetic reversals. Even if one half disappears into a trench, the other could preserve the story.
--135 ar|A single degree|Turn a plate just one degree off its projected course. After a journey of [km:6000], the two possible landing places would be more than [km:100] apart.
--135 pre|Earth’s changing orbit|Earth’s path around the Sun slowly stretches into an oval and rounds out again. At roughly 100,000 years apiece, about 1,350 such cycles would fit into this span.
+-135 ar|A single degree|Set out in two directions just one degree apart. Follow each great circle for [km:6000] around Earth and the two journeys end about [km:90] apart.
+-135 pre|Earth’s changing orbit|Earth’s path around the Sun slowly stretches into an oval and rounds out again. One of several rhythms in this change lasts about 100,000 years. Roughly 1,350 would fit into this span.
 -135 sierra|A cliff beneath a volcano|Look beneath a volcano today and you might find a future cliff cooling underground. Yosemite’s granite walls began as magma long before erosion stripped away the rocks above.
 -140 cre|A world in bloom|Look 140 million years into the past and the first flowers are exceedingly hard to find. In less time than separates us from this map, flowering plants spread across much of the land.
 -140 rainforest|A forest of crystal|A tree trunk buried today could still show its growth rings here. As mineral-rich water seeps through the wood, crystals can take the place of individual cells.
@@ -164,7 +164,7 @@
 -155 coal|A swamp under pressure|A peat bog growing today could be a seam of coal by now. Under a deep blanket of sediment, heat and pressure slowly transform the buried plants.
 -160 ar|A slow crossing|A patch of ocean floor moving at [cmYr:5] could cover about [km:8000] in this span. At the end of its journey it might curl down into the darkness of a trench.
 -160 mil|A thousand crossings|Look south on a clear night from Australia and you may see a hazy patch called the Large Magellanic Cloud. In 160 million years, light could cross the distance to that little galaxy a thousand times.
--165 nept|A million New Years|A year on Neptune lasts about 165 of our own. By the time Earth has made 165 million trips around the Sun, Neptune would just be completing its millionth.
+-165 nept|A million New Years|A year on Neptune lasts about 165 of our own. By the time Earth has made 165 million trips around the Sun, Neptune would have made about a million.
 -165 storm|A ripple frozen in time|A wave washing over sand today could leave ripples that outlast the ocean itself. Buried beneath another layer of sediment, the pattern can survive as sandstone.
 -170 ar|A traveling island|A small island approaches the edge of a continent. The seabed beneath it may slide down into a trench, leaving the island behind. Its rocks could one day turn up far inland.
 -170 crater|A missing crater|An asteroid that hit the deep ocean today might leave no crater for a future geologist to find. The stretch of seabed it struck could have sunk beneath another plate by now.
@@ -186,19 +186,19 @@
 -210 olym|Why Mars has a giant|A moving plate carries Hawaii’s volcanoes away from their source of lava. On Mars the crust can sit over one source for ages, building a single mountain like Olympus Mons.
 -210 ar|Seashells on a summit|When an ocean closes, some of its sediment can be squeezed between the colliding continents. Marine shells in the mountains could mark a vanished sea.
 -215 sea|A new ocean floor|Most of the seabed beneath our ships is younger than 215 million years. By this date, a ship following the same coordinates might sail over an entirely new stretch of ocean floor.
--215 din|Scars that fade|At today’s estimated rate, more than 10,000 asteroids about [m:140] across could hit Earth in this span. A future explorer counting craters would miss many of them. Earth wears away its scars.
+-215 din|Scars that fade|At today’s estimated rate, roughly 10,000 asteroids about [m:140] across could hit Earth in this span. A future explorer counting craters would miss many of them. Earth wears away its scars.
 -220 tr|A riverbank in stone|A footprint in the mud of a riverbank today could be as old to a future explorer as the tracks of Triassic reptiles are to us. Back then, relatives of crocodiles hunted along the rivers of Arizona.
 -220 riftfail|The ocean that never was|Even a crack running across a continent can stop growing. A billion years ago North America began to split near Lake Superior. The two sides are still joined today.
 -225 sunlit|A brighter Sun|Even if Earth followed exactly the same path around the Sun, it would receive more light by now. As hydrogen turns to helium in its core, the Sun slowly brightens, by roughly 2% in 225 million years.
--230 gal|One galactic year|Earth could make 230 million trips around the Sun in this span. And the Sun, carrying us and all the other planets around the center of the Milky Way, would have made just one.
+-230 gal|One galactic year|Earth could make 230 million trips around the Sun in this span. And the Sun, carrying us and all the other planets around the center of the Milky Way, would have made about one.
 -230 sc|Land around the equator|In a scenario called Aurica, much of the world’s land gathers around the equator. A journey through the tropics could cross the heart of a supercontinent.
 -230 ap|Half a mountain range|A continent splitting apart can tear a mountain range in two. A geologist following the line of peaks to the coast might have to cross an ocean to pick up the trail again.
--235 tri|Longer than the dinosaurs|The first dinosaurs appeared some 230 million years ago. The last of the giant dinosaurs died out 66 million years ago. Their entire reign would fit into this journey, with millions of years to spare.
+-235 tri|Longer than the dinosaurs|The first dinosaurs appeared some 230 million years ago. When an asteroid struck 66 million years ago, only the birds survived among the dinosaurs. Even that long interval fits inside this journey.
 -235 oklo|A reactor in the rocks|How long might the traces of a nuclear reactor survive? At Oklo in Gabon, uranium ore still bears the marks of a chain reaction that began naturally almost two billion years ago.
 -240 ams|The last of the Pacific?|If the Pacific closes, fragments of its islands might end up inside a new continent. Researchers call one version of that continent Amasia.
 -245 sc|A matter of latitude|Put a supercontinent near a pole and snow can reflect much of the sunlight that falls on it. Put the same land near the equator and the climate of the entire planet could change.
 -245 diamonds|A passenger from below|A diamond growing deep underground may close around a speck of the surrounding rock. Should an eruption carry it to the surface, a future geologist could hold a tiny sample of Earth’s mantle.
--250 hot|Heat in the interior|One climate simulation brings the continents together under a brighter Sun. Far from the cooling influence of the sea, much of the interior could become too hot for most mammals.
+-250 hot|Heat in the interior|One climate simulation brings the continents together under a brighter Sun. Far from the cooling influence of the sea, much of the interior could become too hot for most land mammals.
 -250 bass|After the Seven Sisters|When Archaeopteryx was alive, the Seven Sisters had yet to form. Here, 250 million years into the future, the cluster may have scattered, each star going its own way.
 -250 tide2|A quiet ocean|In one simulation, the continents have joined to form a landmass called Aurica. The oceans have changed shape, and along much of the coast the tides have grown quieter.
 

@@ -20,6 +20,7 @@ The tide examples at 50, 100, 150 and 250 Myr use [an ocean simulation for Auric
 | 105 | Tidal component of 2.3 milliseconds per century, held constant | 40.25 extra minutes per day, close to the modern Earth to Mars difference |
 | 110 | Lunar retreat of 3.8 cm per year, round trip | 8,360 km or 0.028 light seconds |
 | 120 | Uranium-235 half-life of 704 million years | 1 − 2^(−120/704) ≈ 11.1% decayed |
+| 135 | Two great circles from the same point, bearings 1° apart, each 6,000 km long | 2R asin(sin(6000/R) sin(0.5°)) ≈ 90 km for R = 6,371 km |
 | 160 | Large Magellanic Cloud at about 160,000 light years | 1,000 one-way crossings at fixed distance |
 | 165 | Neptune year of about 165 Earth years | One million orbits |
 | 215 | One 140 metre impactor every 20,000 years | 10,750 impacts worldwide |

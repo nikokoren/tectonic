@@ -63,3 +63,34 @@ assert.equal(lat('Sydney',75),'0.5° north');
 assert.ok(get('Dakar',-225).lat>get('Edinburgh',0).lat);
 assert.ok(get('London',-150).lat>get('Edinburgh',0).lat);
 console.log('108 period labels, 115 map comparisons, 22 future atlas stories and Halifax checked');
+
+// Compare the rendered metric copy with independently recomputed scale examples.
+// Regenerate docs/future.tsv from trials/future.mjs before running this file.
+const rows=read('docs/future.tsv').trim().split('\n').slice(1).map(l=>l.split('\t'));
+const checks=[
+ [10,'How rare is a supereruption?',1e7/17000,600,0.03],
+ [15,'A laser and the Moon',15*38,570],
+ [20,'A scar ten times as wide',2e7/700000,30,0.05],
+ [30,'A widening Atlantic',30*25,750],
+ [35,'Australia on the move',35*70,2450],
+ [45,'The width of a fingernail',45*10,450],
+ [75,'A cosmic coin toss',100*(1-Math.exp(-75/100)),53,0.01],
+ [85,'An ocean, little by little',85*20,1700],
+ [105,'A Martian day on Earth',105e6/100*0.0023/60,40,0.01],
+ [110,'Timing a moonbeam',110*38*2,8360],
+ [120,'A clock inside a crystal',1/(1-2**(-120/704)),9,0.01,'one in nine'],
+ [135,'A single degree',12742*Math.asin(Math.sin(6000/6371)*Math.sin(Math.PI/360)),90,0.01],
+ [135,'Earth’s changing orbit',135e6/100000,1350],
+ [160,'A slow crossing',160*50,8000],
+ [160,'A thousand crossings',160e6/160000,1000,0,'a thousand'],
+ [165,'A million New Years',165e6/165,1e6,0,'about a million'],
+ [215,'Scars that fade',215e6/20000,10000,0.08],
+ [225,'A brighter Sun',225/100,2,0.13]
+];
+for(const [age,title,result,shown,tolerance=0,phrase] of checks){
+ const row=rows.find(([t,,name])=>Number(t)===age && name===title);
+ assert.ok(row && Math.abs(result-shown)<=tolerance*shown,title);
+ assert.ok(phrase?row[3].includes(phrase):row[3].match(/[0-9]+(?:,[0-9]{3})*/g).includes(shown.toLocaleString('en-US')),title);
+}
+assert.ok(8360/299792.458<.03);
+console.log(checks.length+' numerical future examples checked');
