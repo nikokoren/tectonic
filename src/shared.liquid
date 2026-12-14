@@ -4,96 +4,81 @@
 {% capture tectonic_title_bar %}{% if title_bar_value == 'true' or title_bar_value == 'yes' %}<div class="title_bar"><span class="title">Tectonic Time Machine</span><span class="instance">{{ place | escape }}</span></div>{% endif %}{% endcapture %}
 {% capture tectonic_panel %}
 <style>
-.layout.tectonic-frame { position:relative; container-type:size; padding:0; flex:1 1 0; min-height:0; }
-.tectonic-panel { position:absolute; inset:2%; display:grid; grid-template-columns:minmax(0,3fr) minmax(0,2fr);grid-template-rows:minmax(0,1fr); align-items:center; gap:2%; text-align:left; color:#111; }
-.tectonic-map { width:100%;height:100%;min-width:0;min-height:0;display:grid;place-items:center; }
-.tectonic-map .tectonic-globe { display:block;max-width:100%;max-height:100%; }
-.tectonic-stack { max-width:100%;min-width:0; }
-.tectonic-key { display:flex;flex-wrap:wrap;justify-content:flex-end;column-gap:8px;row-gap:2px;padding-top:3px; }
-.tectonic-key[hidden] { display:none; }
-.tectonic-key span { display:inline-flex;align-items:center;gap:3px;white-space:nowrap; }
-.tectonic-key canvas { border:1px solid; }
-.tectonic-copy,.tectonic-story { min-width:0; }
-.tectonic-copy .label,.tectonic-copy .value,.tectonic-copy .title,.tectonic-copy .description { display:block; white-space:normal; overflow-wrap:anywhere; }
-.tectonic-story {border-top:2px solid;margin-top:.5em;padding-top:.45em;}
-.tectonic-copy .tectonic-direction:empty,.tectonic-copy .tectonic-unit:empty {display:none;}
-@container (orientation: landscape) {
- :is(.tectonic-full,.tectonic-quadrant) .tectonic-time {display:flex;align-items:last baseline;gap:.45em;}
- :is(.tectonic-full,.tectonic-quadrant) .tectonic-age {flex:none;}
- :is(.tectonic-full,.tectonic-quadrant) .tectonic-unit {text-wrap:balance;}
+/* Reserve the remaining height for the orthographic canvas above a variable-height story. */
+.tectonic-panel {grid-template-rows:minmax(0,1fr);}
+.tectonic-half_vertical .tectonic-panel {grid-template-rows:minmax(0,1fr) auto;}
+@container (orientation:portrait) {
+ .tectonic-panel {grid-template-rows:minmax(0,1fr) auto;}
 }
-.tectonic-head {margin-bottom:.24em;}
-.tectonic-note:not(:empty) {margin-top:.35em;}
-@container (max-aspect-ratio: 1.4/1) {
- .tectonic-panel {grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;}
- .tectonic-copy {display:grid;grid-template-columns:1fr 2fr;gap:3%;align-items:center;}
- .tectonic-story {border:0;border-left:2px solid;padding:0 0 0 .45em;margin:0;}
-}
-/* X landscape keeps the atlas spread. Half views retain their own breakpoints. */
-@container (aspect-ratio > 1.2/1) and (max-aspect-ratio: 1.4/1) {
- .tectonic-full .tectonic-panel {grid-template-columns:minmax(0,3fr) minmax(0,2fr);}
- :is(.tectonic-full,.tectonic-quadrant) .tectonic-panel {grid-template-rows:minmax(0,1fr);}
- :is(.tectonic-full,.tectonic-quadrant) .tectonic-copy {display:block;}
- :is(.tectonic-full,.tectonic-quadrant) .tectonic-story {border:0;border-top:2px solid;margin:.5em 0 0;padding:.45em 0 0;}
-}
-@container (min-aspect-ratio: 2.6/1) {
- .tectonic-panel {grid-template-columns:min(95cqh,32cqw) 1fr;}
- .tectonic-copy {display:grid;grid-template-columns:1fr 2fr;gap:4%;align-items:center;}
- .tectonic-story {border:0;border-left:3px solid;margin:0;padding:0 0 0 .6em;}
-
-}
-@container (min-aspect-ratio: 1.4/1) {
- .tectonic-quadrant .tectonic-panel {grid-template-columns:42% 1fr;}
-}
-/* Allow for the optional title bar, which makes the quadrant wider relative to its height. */
-@container (aspect-ratio > 1.2/1) and (min-width: 431px) and (max-width: 560px) {
- .tectonic-quadrant .tectonic-panel {grid-template-columns:46% minmax(0,1fr);gap:3%;}
- .tectonic-quadrant .tectonic-story {margin-top:.55em;}
-}
-@container (max-width: 430px) and (max-height: 300px) {
- .tectonic-panel {grid-template-columns:42% 1fr;} .tectonic-copy .tectonic-head {display:none;}
-}
-/* OG landscape quadrant with the native title bar. Keep all nine story lines. */
-@container (max-width: 430px) and (max-height: 200px) and (orientation: landscape) {
- .tectonic-quadrant .tectonic-story {margin-top:2px;padding-top:2px;}
- .tectonic-quadrant .tectonic-note:not(:empty) {margin-top:0;}
-}
-@container (orientation: portrait) and (max-width: 520px) {
- .tectonic-frame:not(.tectonic-full) .tectonic-copy {row-gap:0;}
- .tectonic-frame:not(.tectonic-full) .tectonic-copy>div:first-child {display:contents;}
- .tectonic-frame:not(.tectonic-full) :is(.tectonic-direction,.tectonic-period) {grid-column:1/-1;}
-}
-@container (max-width: 430px) and (max-height: 200px) and (orientation: landscape) {
- .tectonic-quadrant .tectonic-age {margin-block:-3px;}
-}
+.tectonic-frame {container-type:size;}
+.tectonic-copy :is(.label,.title,.description,.value) {white-space:normal;overflow-wrap:anywhere;}
+.tectonic-time.flex {align-items:last baseline;}
+.tectonic-unit {text-wrap:balance;}
 </style>
 <script src="https://tectonic-time-machine.pages.dev/atlas/v1/render-v2.js?v=future-stories-1"></script>
-<div class="tectonic-panel" data-coordinates="{{ fields.lat_lon | strip | escape }}" data-lat="{{ fields.latitude | default: '48.1374' | escape }}" data-lon="{{ fields.longitude | default: '11.5755' | escape }}"
+<div class="tectonic-panel grid w--full h--full text--left" data-coordinates="{{ fields.lat_lon | strip | escape }}" data-lat="{{ fields.latitude | default: '48.1374' | escape }}" data-lon="{{ fields.longitude | default: '11.5755' | escape }}"
  data-location-name="{{ fields.location_name | strip | escape }}" data-place="{{ place | escape }}" data-direction="{{ fields.direction | downcase | escape }}" data-trail="{{ fields.trail | downcase | escape }}" data-label="{{ fields.location_label | downcase | escape }}"
  data-units="{{ fields.units | downcase | escape }}" data-grid="{{ fields.show_grid | downcase | escape }}" data-equator="{{ fields.show_equator | downcase | escape }}"
  data-legend="{{ fields.globe_legend | downcase | escape }}" data-continents="{{ fields.continent_labels | downcase | escape }}" data-start="{{ fields.start_date | escape }}" data-offset="{{ trmnl.user.utc_offset | default: 0 | escape }}">
- <div class="tectonic-map"><div class="tectonic-stack"><canvas class="tectonic-globe" aria-label="Reconstructed globe"></canvas><div class="tectonic-key description" aria-label="Globe legend" hidden><span><canvas width="12" height="8" aria-hidden="true"></canvas>Land</span><span><canvas width="12" height="8" aria-hidden="true"></canvas>Shelf</span><span><canvas width="12" height="8" aria-hidden="true"></canvas>Deep ocean</span></div></div></div>
- <div class="tectonic-copy"><div><div class="tectonic-direction label"></div><div class="tectonic-period label"></div><div class="tectonic-time"><div class="tectonic-age value"></div><div class="tectonic-unit label"></div></div></div>
- <div class="tectonic-story"><div class="tectonic-head title"></div><div class="tectonic-body description">Loading the atlas…</div><div class="tectonic-note description"></div></div></div>
+ <div class="tectonic-map relative w--full h--full w--min-0 h--min-0">
+  <div class="absolute inset--0 flex flex--center-x flex--center-y gap--none">
+   <div class="tectonic-stack flex-none w--max-full"><canvas class="tectonic-globe block w--max-full" aria-label="Reconstructed globe"></canvas>
+    <div class="tectonic-key description hidden" aria-label="Globe legend">
+     <span><canvas width="12" height="8" aria-hidden="true"></canvas>Land</span>
+     <span><canvas width="12" height="8" aria-hidden="true"></canvas>Shelf</span>
+     <span><canvas width="12" height="8" aria-hidden="true"></canvas>Deep ocean</span>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="tectonic-copy w--min-0 self--center">
+  <div class="tectonic-date">
+   <div class="tectonic-direction label block"></div><div class="tectonic-period label block"></div>
+   <div class="tectonic-time"><div class="tectonic-age value block flex-none"></div><div class="tectonic-unit label block"></div></div>
+  </div>
+  <div class="tectonic-story w--min-0">
+   <div class="tectonic-rule"></div>
+   <div class="w--min-0">
+    <div class="tectonic-head title mb--1"></div>
+    <div class="tectonic-body description block">Loading the atlas…</div>
+    <div class="tectonic-note description block"></div>
+   </div>
+  </div>
+ </div>
 </div>
 <script>
 (function(panel) {
  const settings=panel.dataset;
  const field=name=>panel.querySelector('.tectonic-'+name);
  const enabled=(value,fallback)=>value ? ['true','yes'].includes(value) : fallback;
- // Select native type scales for the space each view gives its caption.
  const frame=panel.parentElement.classList;
- const sizes=frame.contains('tectonic-full')
-   ? ['value--xlarge lg:value--xxlarge','title--large lg:title--xlarge','description--xlarge lg:description--xxlarge','label--base lg:label--large']
-   : frame.contains('tectonic-half_vertical')
-   ? ['value--large lg:value--xlarge','title--base lg:title--large','description--large lg:description--xlarge lg:portrait:description--xxlarge','label--base lg:label--large']
-   : frame.contains('tectonic-half_horizontal')
-   ? ['value--large lg:value--xlarge','title--base lg:title--large','description--large lg:description--xlarge','label--base lg:label--large']
-   : ['value--small lg:value--base','title--small lg:title--base','description--base lg:description--large','label--small lg:label--base'];
- const quadrant=frame.contains('tectonic-quadrant');
- field('period').classList.add(...(quadrant?'label--base lg:label--large':'label--large lg:label--xlarge').split(' '));
- for(const [index,name] of ['age','head','body','unit','direction'].entries())
-   field(name).classList.add(...sizes[Math.min(index,3)].split(' '));
+ const full=frame.contains('tectonic-full'), quad=frame.contains('tectonic-quadrant');
+ const tall=frame.contains('tectonic-half_vertical'), spread=full||quad;
+ const add=(name,classes)=>field(name).classList.add(...classes.split(' '));
+ frame.add('p--0','h--min-0');
+ const cols=full?5:quad?12:tall?1:4, land=full?3:quad?5:1;
+ panel.classList.add('grid--cols-'+cols,'portrait:grid--cols-1',quad?'p--1':'p--2',quad?'gap--xsmall':'gap--small');
+ add('map','col--span-'+land+' portrait:col--span-1');
+ add('copy','col--span-'+(tall?1:cols-land)+' portrait:col--span-1');
+ const split=spread?'portrait:':'';
+ add('copy',split+'grid '+split+'grid--cols-3 '+split+'gap--small');
+ add('date','self--center');
+ add('story',split+'col--span-2 '+split+'flex '+split+'flex--row '+split+'flex--stretch-y '+split+'gap--small self--center');
+ if(spread) {
+   add('time','flex flex--row flex--left gap--small portrait:block');
+   add('rule','divider--h portrait:hidden '+(quad?'my--0.5 lg:my--1':'my--2'));
+   field('rule').insertAdjacentHTML('afterend','<div class="hidden portrait:block divider--v"></div>');
+ } else add('rule','divider--v');
+ const sizes=full
+   ? ['value--xlarge lg:value--xxlarge','title--large lg:title--xlarge','description--xlarge lg:description--xxlarge']
+   : quad
+   ? ['value--base lg:value--large portrait:value--small lg:portrait:value--base','title--small lg:title--base','description--base lg:description--large']
+   : ['value--large lg:value--xlarge','title--base lg:title--large','description--large lg:description--xlarge'+(tall?' lg:portrait:description--xxlarge':'')];
+ add('age',sizes[0]);
+ add('head',sizes[1]+(quad?' hidden lg:block portrait:block':' block'));
+ add('body',sizes[2]);
+ add('period',quad?'label--base lg:label--large':'label--large lg:label--xlarge');
+ for(const name of ['unit','direction'])add(name,quad?'label--small lg:label--base':'label--base lg:label--large');
  const rad=Math.PI/180;
  // Keep the existing static atlas compatible. Resolve measurements only for display.
  function displayCaption(caption,system) {
@@ -688,10 +673,12 @@
    return (x+2*y)%7===0?100:178;
  }
  const key=field('key');
+ add('key','flex--row flex--wrap flex--right gap--xsmall pt--0.5');
+ for(const entry of key.children)entry.className='inline-flex flex-none flex--center-y gap--[3px]';
  for(const [i,swatch] of [...key.querySelectorAll('canvas')].entries()) {
    const ctx=swatch.getContext('2d');
    for(let y=0;y<swatch.height;y++) for(let x=0;x<swatch.width;x++) {
-     const shade=terrainShade([32,183,255][i],x,y);
+     const shade=x*y && x<11 && y<7?terrainShade([32,183,255][i],x,y):0;
      ctx.fillStyle='rgb('+shade+','+shade+','+shade+')';ctx.fillRect(x,y,1,1);
    }
  }
@@ -699,11 +686,13 @@
    const box=field('map'), c=field('globe'), stack=field('stack');
    const scenario=stop.geography.kind==='scenario-land';
    key.children[0].lastChild.textContent=scenario?'Projected land':'Land';
-   for(const entry of [...key.children].slice(1))entry.style.display=scenario?'none':'';
-   key.hidden=!(tex && enabled(settings.legend,false));
+   const legend=tex && enabled(settings.legend,false);
+   key.classList.toggle('hidden',!legend);
+   key.classList.toggle('flex',!!legend);
+   for(const entry of [...key.children].slice(1))entry.classList.toggle('hidden',scenario);
    let size=Math.floor(Math.min(box.clientWidth,box.clientHeight));
    stack.style.width=size+'px';
-   if(!key.hidden) {
+   if(legend) {
      // Narrower globes can wrap the key onto another line.
      let available=box.clientHeight-key.offsetHeight;
      while(size>available && size>0) {
@@ -818,15 +807,9 @@
    const copy=displayCaption(s.caption,settings.units);
    field('head').textContent=copy.title;field('body').textContent=copy.body;
    field('note').textContent=s.geography.kind==='scenario-land'?'Modern land moved by the plate model':s.geography.kind==='elevation-estimate'?'Land estimated from elevation':s.geography.kind==='position-only'?'Position only':'';
+   if(field('note').textContent)add('note',quad?'lg:mt--1':'mt--1');
    const paint=()=>draw(s,route.steps.slice(0,i+1),visibleLabels(s.geography,s.lat,s.lon),tex);
    function fit() {
-     if(quadrant) {
-       const age=field('age').classList, wide=panel.clientWidth>panel.clientHeight;
-       age.toggle('value--small',!wide);
-       age.toggle('lg:value--base',!wide);
-       age.toggle('value--base',wide);
-       age.toggle('lg:value--large',wide);
-     }
      const body=field('body'), preferred=sizes[2].split(' ');
      body.classList.remove('description--large','description--base');
      body.classList.add(...preferred);
