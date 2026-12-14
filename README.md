@@ -6,6 +6,8 @@ A TRMNL recipe concept. Enter a location, start on present-day Earth, and follow
 
 ## Start here
 
+- [Scientific accuracy review and caption index](docs/science-review.md)
+
 - [Current deployment, incomplete-screen diagnosis and Codex handoff](docs/renderer-handoff.md)
 
 - [Approved design and publication checklist](docs/recipe-brief.md)
