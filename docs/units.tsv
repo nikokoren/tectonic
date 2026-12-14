@@ -69,8 +69,8 @@ pool	metric	26	176	The hatchlings stay awhile	Dinosaurs lay clutches of round eg
 pool	imperial	26	176	The hatchlings stay awhile	Dinosaurs lay clutches of round eggs at a nesting ground in what is now South Africa. The footprints around the nests suggest the hatchlings stay long enough to double in size.
 pool	metric	26	193	A cliff beneath the ground	As Pangaea splits, molten rock forces its way between layers of stone near the site of New York City. One edge of that buried sheet will become the Palisades, the cliffs overlooking the Hudson.
 pool	imperial	26	193	A cliff beneath the ground	As Pangaea splits, molten rock forces its way between layers of stone near the site of New York City. One edge of that buried sheet will become the Palisades, the cliffs overlooking the Hudson.
-pool	metric	22	111	Across a narrow divide	The sites of Halifax and Casablanca lie about 300 kilometers apart. The Atlantic is about to open between them.
-pool	imperial	22	106	Across a narrow divide	The sites of Halifax and Casablanca lie about 190 miles apart. The Atlantic is about to open between them.
+pool	metric	22	128	Across a narrow divide	In this reconstruction, the sites of Halifax and Casablanca lie about 300 kilometers apart. The Atlantic will open between them.
+pool	imperial	22	123	Across a narrow divide	In this reconstruction, the sites of Halifax and Casablanca lie about 190 miles apart. The Atlantic will open between them.
 pool	metric	23	201	An eye in the landscape	In about a million years, an asteroid will strike what is now Quebec. Much of the crater will wear away. A ring of water in modern Canada still traces its outline so clearly that astronauts can see it.
 pool	imperial	23	201	An eye in the landscape	In about a million years, an asteroid will strike what is now Quebec. Much of the crater will wear away. A ring of water in modern Canada still traces its outline so clearly that astronauts can see it.
 pool	metric	32	229	Trees that will break like glass	Rivers in what is now Arizona carry fallen trees into channels where sediment buries them. Dissolved silica seeps into the wood and crystallizes. In the modern Petrified Forest, these trunks break clean across like rods of glass.
@@ -645,36 +645,36 @@ pool	metric	23	166	After the Seven Sisters	When Archaeopteryx was alive, the Sev
 pool	imperial	23	166	After the Seven Sisters	When Archaeopteryx was alive, the Seven Sisters had yet to form. Here, 250 million years into the future, the cluster may have scattered, each star going its own way.
 pool	metric	13	168	A quiet ocean	In one simulation, the continents have joined to form a landmass called Aurica. The oceans have changed shape, and along much of the coast the tides have grown quieter.
 pool	imperial	13	168	A quiet ocean	In one simulation, the continents have joined to form a landmass called Aurica. The oceans have changed shape, and along much of the coast the tides have grown quieter.
-pool	metric	21	182	Australia heads north	A line drawn from Perth to Beijing today stretches about 8,000 kilometers. As Australia drifts north, the same two patches of ground could come within 6,900 kilometers of each other.
-pool	imperial	21	172	Australia heads north	A line drawn from Perth to Beijing today stretches about 5,000 miles. As Australia drifts north, the same two patches of ground could come within 4,300 miles of each other.
+pool	metric	21	153	Australia heads north	A line drawn from Perth to Beijing today stretches about 8,000 kilometers. As Australia drifts north, their sites could lie about 6,900 kilometers apart.
+pool	imperial	21	143	Australia heads north	A line drawn from Perth to Beijing today stretches about 5,000 miles. As Australia drifts north, their sites could lie about 4,300 miles apart.
 pool	metric	24	184	Quito leaves the equator	The equator passes so close to Quito that the city is almost on the line. In this projection the ground beneath it would have traveled well into the Northern Hemisphere, to 5.1° north.
 pool	imperial	24	184	Quito leaves the equator	The equator passes so close to Quito that the city is almost on the line. In this projection the ground beneath it would have traveled well into the Northern Hemisphere, to 5.1° north.
 pool	metric	25	124	Across the South Atlantic	Rio and Accra are 5,600 kilometers apart today. In this scenario the Atlantic widens, leaving 6,800 kilometers between them.
 pool	imperial	25	126	Across the South Atlantic	Rio and Accra are about 3,500 miles apart today. In this scenario the Atlantic widens, leaving about 4,200 miles between them.
 pool	metric	19	185	Chicago heads north	Chicago lies at 41.9° north. By now, its patch of ground could have crossed the 49th parallel, the line that marks much of the border between the US and Canada, and reached 50.2° north.
 pool	imperial	19	185	Chicago heads north	Chicago lies at 41.9° north. By now, its patch of ground could have crossed the 49th parallel, the line that marks much of the border between the US and Canada, and reached 50.2° north.
-pool	metric	24	170	The equator reaches Lima	Today the equator crosses South America well north of Lima. On this map it would all but run through the site of the Peruvian capital, just 0.2° to the north of the line.
-pool	imperial	24	170	The equator reaches Lima	Today the equator crosses South America well north of Lima. On this map it would all but run through the site of the Peruvian capital, just 0.2° to the north of the line.
+pool	metric	24	141	The equator reaches Lima	Lima lies well south of the equator today. In this projection the site of the Peruvian capital would lie just across the line, at 0.2° north.
+pool	imperial	24	141	The equator reaches Lima	Lima lies well south of the equator today. In this projection the site of the Peruvian capital would lie just across the line, at 0.2° north.
 pool	metric	18	154	A shorter crossing	Perth and Mumbai lie about 7,300 kilometers apart today. In this projection, the shortest route between their sites would be about 900 kilometers shorter.
 pool	imperial	18	144	A shorter crossing	Perth and Mumbai lie about 4,500 miles apart today. In this projection, the shortest route between their sites would be about 560 miles shorter.
-pool	metric	21	144	Sydney on the equator	Sydney and Cape Town share almost the same latitude today. On this map the ground beneath Sydney would sit at 0.5° north, almost on the equator.
-pool	imperial	21	144	Sydney on the equator	Sydney and Cape Town share almost the same latitude today. On this map the ground beneath Sydney would sit at 0.5° north, almost on the equator.
+pool	metric	23	124	Sydney near the equator	Sydney and Cape Town share almost the same latitude today. Here the site of Sydney would lie just 0.5° north of the equator.
+pool	imperial	23	124	Sydney near the equator	Sydney and Cape Town share almost the same latitude today. Here the site of Sydney would lie just 0.5° north of the equator.
 pool	metric	21	191	Mumbai in the tropics	Mumbai already lies in the tropics, at 19.1° north. In this projection the ground beneath the city would have covered more than two thirds of the distance to the equator, reaching 5.6° north.
 pool	imperial	21	191	Mumbai in the tropics	Mumbai already lies in the tropics, at 19.1° north. In this projection the ground beneath the city would have covered more than two thirds of the distance to the equator, reaching 5.6° north.
 pool	metric	22	206	A wider South Atlantic	A seabird flying the shortest route from Cape Town to Buenos Aires today would cover about 6,900 kilometers. In this projection the same journey between those sites would stretch to about 10,900 kilometers.
 pool	imperial	22	195	A wider South Atlantic	A seabird flying the shortest route from Cape Town to Buenos Aires today would cover about 4,300 miles. In this projection the same journey between those sites would stretch to about 6,800 miles.
 pool	metric	18	146	Brazil turns south	In this projection, the site of Rio de Janeiro lies 5.6° south of the equator. On the map for 100 million years from now, it lies just 1.3° south.
 pool	imperial	18	146	Brazil turns south	In this projection, the site of Rio de Janeiro lies 5.6° south of the equator. On the map for 100 million years from now, it lies just 1.3° south.
-pool	metric	20	215	The Atlantic narrows	In this scenario the gap between Boston and Dakar begins to close. Over the 25 million years leading up to this map, the distance between their sites would fall from about 7,700 kilometers to about 6,400 kilometers.
-pool	imperial	20	205	The Atlantic narrows	In this scenario the gap between Boston and Dakar begins to close. Over the 25 million years leading up to this map, the distance between their sites would fall from about 4,800 miles to about 4,000 miles.
+pool	metric	20	212	The Atlantic narrows	The gap between Boston and Dakar is narrowing in this scenario. Over the 25 million years leading up to this map, the distance between their sites would fall from about 7,700 kilometers to about 6,400 kilometers.
+pool	imperial	20	202	The Atlantic narrows	The gap between Boston and Dakar is narrowing in this scenario. Over the 25 million years leading up to this map, the distance between their sites would fall from about 4,800 miles to about 4,000 miles.
 pool	metric	18	179	Quito crosses back	Quito starts almost on the equator. In this projection its patch of ground swings as far as 17.9° north before turning back. Here it would lie just across the line, at 1.2° south.
 pool	imperial	18	179	Quito crosses back	Quito starts almost on the equator. In this projection its patch of ground swings as far as 17.9° north before turning back. Here it would lie just across the line, at 1.2° south.
 pool	metric	18	168	London heads north	London lies well south of Edinburgh today. In this scenario, the ground beneath London would reach 60.4° north, well beyond the latitude of Edinburgh on a modern globe.
 pool	imperial	18	168	London heads north	London lies well south of Edinburgh today. In this scenario, the ground beneath London would reach 60.4° north, well beyond the latitude of Edinburgh on a modern globe.
 pool	metric	18	180	Across the Pacific	The shortest route from Vancouver to Tokyo today covers about 7,600 kilometers. On this map, even the shortest route between the two sites would stretch to about 13,100 kilometers.
 pool	imperial	18	169	Across the Pacific	The shortest route from Vancouver to Tokyo today covers about 4,700 miles. On this map, even the shortest route between the two sites would stretch to about 8,100 miles.
-pool	metric	22	166	Tokyo crosses the line	Tokyo lies at 35.7° north today. In this projection, a traveler standing on the same patch of ground could look north toward the equator. It would lie just 0.7° away.
-pool	imperial	22	166	Tokyo crosses the line	Tokyo lies at 35.7° north today. In this projection, a traveler standing on the same patch of ground could look north toward the equator. It would lie just 0.7° away.
+pool	metric	22	136	Tokyo crosses the line	Tokyo lies at 35.7° north today. In this projection the ground beneath the city would cross the equator, coming to lie 0.7° south of it.
+pool	imperial	22	136	Tokyo crosses the line	Tokyo lies at 35.7° north today. In this projection the ground beneath the city would cross the equator, coming to lie 0.7° south of it.
 pool	metric	23	183	Opposite sides of Earth	Halfway around Earth is about 20,000 kilometers. In this scenario the sites of Mexico City and Tokyo would lie about 19,000 kilometers apart, almost as far apart as two places can be.
 pool	imperial	23	173	Opposite sides of Earth	Halfway around Earth is about 12,400 miles. In this scenario the sites of Mexico City and Tokyo would lie about 11,800 miles apart, almost as far apart as two places can be.
 pool	metric	33	122	The equator reaches eastern India	The ground beneath Kolkata lies at 22.6° north today. In this projection the equator passes close to the site of the city.
@@ -685,8 +685,8 @@ pool	metric	18	101	Dakar draws closer	Dakar and Boston would be 2,500 kilometers
 pool	imperial	18	103	Dakar draws closer	Dakar and Boston would be about 1,600 miles apart in this scenario. Today the gap is about 3,700 miles.
 pool	metric	17	167	Dakar heads north	The ground beneath Dakar, at 14.7° north today, would reach 57.2° north in this projection. That would put this piece of Senegal farther north than Edinburgh is today.
 pool	imperial	17	167	Dakar heads north	The ground beneath Dakar, at 14.7° north today, would reach 57.2° north in this projection. That would put this piece of Senegal farther north than Edinburgh is today.
-pool	metric	25	187	The Cape crosses the line	Cape Town lies near the southern tip of Africa, at 33.9° south. In this scenario even this stretch of the continent has crossed the equator, edging just 0.6° into the Northern Hemisphere.
-pool	imperial	25	187	The Cape crosses the line	Cape Town lies near the southern tip of Africa, at 33.9° south. In this scenario even this stretch of the continent has crossed the equator, edging just 0.6° into the Northern Hemisphere.
+pool	metric	25	161	The Cape crosses the line	Cape Town lies near the southern tip of Africa, at 33.9° south. In this scenario even this stretch of the continent has crossed the equator, reaching 0.6° north.
+pool	imperial	25	161	The Cape crosses the line	Cape Town lies near the southern tip of Africa, at 33.9° south. In this scenario even this stretch of the continent has crossed the equator, reaching 0.6° north.
 pool	metric	19	182	Sydney swings south	On the map for 75 million years ahead, the site of Sydney lies almost on the equator. Here it has swung back to 32.3° south, remarkably close to its starting latitude of 33.9° south.
 pool	imperial	19	182	Sydney swings south	On the map for 75 million years ahead, the site of Sydney lies almost on the equator. Here it has swung back to 32.3° south, remarkably close to its starting latitude of 33.9° south.
 pool	metric	20	141	Listening to bedrock	Bolt a GPS receiver to solid rock and leave it there. Year after year, its changing address will betray the slow movement of an entire plate.
@@ -717,14 +717,14 @@ pool	metric	26	157	A bend beneath the Pacific	The Hawaiian chain of volcanoes ma
 pool	imperial	26	157	A bend beneath the Pacific	The Hawaiian chain of volcanoes makes a sharp bend beneath the ocean. The two arms preserve different directions of motion between the plate and the hotspot.
 pool	metric	17	191	Before satellites	Long before anyone could watch a continent move from space, geologists had a simpler clue. Rock formations on opposite sides of the Atlantic fit together like the torn edges of a single page.
 pool	imperial	17	191	Before satellites	Long before anyone could watch a continent move from space, geologists had a simpler clue. Rock formations on opposite sides of the Atlantic fit together like the torn edges of a single page.
-Munich	metric	20	130	The ground in motion	The ground beneath your pin is on the move. Give it five million years and even the slow drift of a tectonic plate begins to show.
-Munich	imperial	20	130	The ground in motion	The ground beneath your pin is on the move. Give it five million years and even the slow drift of a tectonic plate begins to show.
+Munich	metric	20	149	The ground in motion	The ground beneath your pin is on the move. Over millions of years, even the slow drift of a tectonic plate can carry a continent across the equator.
+Munich	imperial	20	149	The ground in motion	The ground beneath your pin is on the move. Over millions of years, even the slow drift of a tectonic plate can carry a continent across the equator.
 Munich	metric	14	157	Farther afield	The sites of Sydney and Tokyo lie about 8,300 kilometers apart. Trace the shortest path between them on a globe today and it measures about 7,800 kilometers.
 Munich	imperial	14	147	Farther afield	The sites of Sydney and Tokyo lie about 5,200 miles apart. Trace the shortest path between them on a globe today and it measures about 4,800 miles.
 Munich	metric	14	160	Farther afield	The sites of Shanghai and Perth lie about 10,100 kilometers apart. Trace the shortest path between them on a globe today and it measures about 7,000 kilometers.
 Munich	imperial	14	149	Farther afield	The sites of Shanghai and Perth lie about 6,300 miles apart. Trace the shortest path between them on a globe today and it measures about 4,300 miles.
-Munich	metric	22	183	A much shorter journey	The shortest route between Recife and Accra today stretches about 4,100 kilometers. Here, the sites of Recife and Accra lie less than half that distance apart, about 2,000 kilometers.
-Munich	imperial	22	173	A much shorter journey	The shortest route between Recife and Accra today stretches about 2,500 miles. Here, the sites of Recife and Accra lie less than half that distance apart, about 1,200 miles.
+Munich	metric	14	157	A narrower gap	The sites of Recife and Accra lie about 2,000 kilometers apart. Trace the shortest path between them on a globe today and it measures about 4,100 kilometers.
+Munich	imperial	14	147	A narrower gap	The sites of Recife and Accra lie about 1,200 miles apart. Trace the shortest path between them on a globe today and it measures about 2,500 miles.
 Munich	metric	18	149	Along one parallel	The sites of Lima and Karachi lie about 12,500 kilometers apart, yet their latitudes differ by less than a degree. Today the difference is about 37°.
 Munich	imperial	18	143	Along one parallel	The sites of Lima and Karachi lie about 7,800 miles apart, yet their latitudes differ by less than a degree. Today the difference is about 37°.
 Munich	metric	25	124	Which lies farther north?	Today Graz lies north of Tokyo. Here, the order is reversed. The site of Tokyo sits near 45° north, and Graz near 35° north.
@@ -751,16 +751,16 @@ Munich	metric	22	204	A much shorter journey	The shortest route between Rio de Ja
 Munich	imperial	22	193	A much shorter journey	The shortest route between Rio de Janeiro and Karachi today stretches about 8,100 miles. Here, the sites of Rio de Janeiro and Karachi lie less than half that distance apart, about 2,700 miles.
 Munich	metric	16	106	Near the equator	The ground beneath your pin lies within two degrees of the equator. Today that same ground lies at 48.1°N.
 Munich	imperial	16	106	Near the equator	The ground beneath your pin lies within two degrees of the equator. Today that same ground lies at 48.1°N.
-Munich	metric	18	129	Across the equator	Today Halifax lies north of Perth. Here, the order is reversed. The site of Perth sits near 5° north, and Halifax near 73° south.
-Munich	imperial	18	129	Across the equator	Today Halifax lies north of Perth. Here, the order is reversed. The site of Perth sits near 5° north, and Halifax near 73° south.
+Munich	metric	20	129	Opposite hemispheres	Today Halifax lies north of Perth. Here, the order is reversed. The site of Perth sits near 5° north, and Halifax near 73° south.
+Munich	imperial	20	129	Opposite hemispheres	Today Halifax lies north of Perth. Here, the order is reversed. The site of Perth sits near 5° north, and Halifax near 73° south.
 Munich	metric	22	202	A much shorter journey	The shortest route between Cape Town and Mexico City today stretches about 13,700 kilometers. Here, the sites of Cape Town and Mexico City lie less than half that distance apart, about 3,800 kilometers.
 Munich	imperial	22	191	A much shorter journey	The shortest route between Cape Town and Mexico City today stretches about 8,500 miles. Here, the sites of Cape Town and Mexico City lie less than half that distance apart, about 2,400 miles.
 Munich	metric	14	159	Farther afield	The sites of Edinburgh and Rome lie about 9,900 kilometers apart. Trace the shortest path between them on a globe today and it measures about 1,900 kilometers.
 Munich	imperial	14	149	Farther afield	The sites of Edinburgh and Rome lie about 6,200 miles apart. Trace the shortest path between them on a globe today and it measures about 1,200 miles.
 Munich	metric	17	257	Tracks in the mud	Animals are already leaving trails in the soft mud of the seabed. Soon, in the great burst of evolution we call the Cambrian explosion, the early relatives of shrimp and snails will appear in the fossil record. This is our oldest map. Tomorrow we turn back.
 Munich	imperial	17	257	Tracks in the mud	Animals are already leaving trails in the soft mud of the seabed. Soon, in the great burst of evolution we call the Cambrian explosion, the early relatives of shrimp and snails will appear in the fossil record. This is our oldest map. Tomorrow we turn back.
-Munich	metric	18	130	Across the equator	Today Lisbon lies north of Sydney. Here, the order is reversed. The site of Sydney sits near 17° north, and Lisbon near 52° south.
-Munich	imperial	18	130	Across the equator	Today Lisbon lies north of Sydney. Here, the order is reversed. The site of Sydney sits near 17° north, and Lisbon near 52° south.
+Munich	metric	20	130	Opposite hemispheres	Today Lisbon lies north of Sydney. Here, the order is reversed. The site of Sydney sits near 17° north, and Lisbon near 52° south.
+Munich	imperial	20	130	Opposite hemispheres	Today Lisbon lies north of Sydney. Here, the order is reversed. The site of Sydney sits near 17° north, and Lisbon near 52° south.
 Munich	metric	19	138	A familiar latitude	The ground beneath Montréal sits near 34° south. Follow that latitude around a globe of Earth today and you’ll pass close to Buenos Aires.
 Munich	imperial	19	138	A familiar latitude	The ground beneath Montréal sits near 34° south. Follow that latitude around a globe of Earth today and you’ll pass close to Buenos Aires.
 Munich	metric	16	126	Near the equator	The ground beneath Rome sits near 1° south. Follow that latitude around a globe of Earth today and you’ll pass close to Quito.
@@ -807,14 +807,14 @@ Munich	metric	19	133	A familiar latitude	The ground beneath Perth sits near 41°
 Munich	imperial	19	133	A familiar latitude	The ground beneath Perth sits near 41° south. Follow that latitude around a globe of Earth today and you’ll pass close to Wellington.
 Munich	metric	14	167	A narrower gap	The sites of Rio de Janeiro and Perth lie about 12,600 kilometers apart. Trace the shortest path between them on a globe today and it measures about 13,500 kilometers.
 Munich	imperial	14	155	A narrower gap	The sites of Rio de Janeiro and Perth lie about 7,800 miles apart. Trace the shortest path between them on a globe today and it measures about 8,400 miles.
-Munich	metric	16	152	A moving address	Return to the same latitude and longitude in a few million years and you may find a different piece of Earth beneath you. Our pin travels with the rock.
-Munich	imperial	16	152	A moving address	Return to the same latitude and longitude in a few million years and you may find a different piece of Earth beneath you. Our pin travels with the rock.
+Munich	metric	16	162	A moving address	Return to the same latitude and longitude in a few million years and you may find a different piece of Earth beneath you. Our pin follows the motion of the plate.
+Munich	imperial	16	162	A moving address	Return to the same latitude and longitude in a few million years and you may find a different piece of Earth beneath you. Our pin follows the motion of the plate.
 Munich	metric	19	175	Still close to home	In this projection, the ground at Munich would lie about 220 kilometers from its present position. That’s roughly twice the distance from Munich to Salzburg as the crow flies.
 Munich	imperial	19	170	Still close to home	In this projection, the ground at Munich would lie about 140 miles from its present position. That’s roughly twice the distance from Munich to Salzburg as the crow flies.
-Munich	metric	18	162	Half a world apart	The sites of Kolkata and Quito would lie about 19,100 kilometers apart, yet their latitudes would differ by less than a degree. Today the difference is about 23°.
-Munich	imperial	18	157	Half a world apart	The sites of Kolkata and Quito would lie about 11,900 miles apart, yet their latitudes would differ by less than a degree. Today the difference is about 23°.
-Munich	metric	18	150	Across the equator	Today Tokyo lies north of Dakar. In this projection, the order would be reversed. The site of Dakar would sit near 51° north, and Tokyo near 4° south.
-Munich	imperial	18	150	Across the equator	Today Tokyo lies north of Dakar. In this projection, the order would be reversed. The site of Dakar would sit near 51° north, and Tokyo near 4° south.
+Munich	metric	25	162	Nearly half a world apart	The sites of Kolkata and Quito would lie about 19,100 kilometers apart, yet their latitudes would differ by less than a degree. Today the difference is about 23°.
+Munich	imperial	25	157	Nearly half a world apart	The sites of Kolkata and Quito would lie about 11,900 miles apart, yet their latitudes would differ by less than a degree. Today the difference is about 23°.
+Munich	metric	20	150	Opposite hemispheres	Today Tokyo lies north of Dakar. In this projection, the order would be reversed. The site of Dakar would sit near 51° north, and Tokyo near 4° south.
+Munich	imperial	20	150	Opposite hemispheres	Today Tokyo lies north of Dakar. In this projection, the order would be reversed. The site of Dakar would sit near 51° north, and Tokyo near 4° south.
 Munich	metric	20	205	Unexpected neighbors	The shortest route between Halifax and Accra today stretches about 7,500 kilometers. In this projection, the sites of Halifax and Accra would lie less than half that distance apart, about 1,600 kilometers.
 Munich	imperial	20	193	Unexpected neighbors	The shortest route between Halifax and Accra today stretches about 4,700 miles. In this projection, the sites of Halifax and Accra would lie less than half that distance apart, about 990 miles.
 Munich	metric	13	217	A quiet ocean	In one simulation, the continents have joined to form a landmass called Aurica. The oceans have changed shape, and along much of the coast the tides have grown quieter. Our projection ends here. Tomorrow we turn back.
@@ -919,8 +919,8 @@ Munich	metric	19	136	A familiar latitude	The ground beneath Boston sits near 33�
 Munich	imperial	19	136	A familiar latitude	The ground beneath Boston sits near 33° south. Follow that latitude around a globe of Earth today and you’ll pass close to Buenos Aires.
 Munich	metric	14	154	Farther afield	The sites of Oslo and Graz lie about 7,700 kilometers apart. Trace the shortest path between them on a globe today and it measures about 1,500 kilometers.
 Munich	imperial	14	142	Farther afield	The sites of Oslo and Graz lie about 4,800 miles apart. Trace the shortest path between them on a globe today and it measures about 930 miles.
-Munich	metric	18	126	Across the equator	Today Rome lies north of Sydney. Here, the order is reversed. The site of Sydney sits near 14° north, and Rome near 69° south.
-Munich	imperial	18	126	Across the equator	Today Rome lies north of Sydney. Here, the order is reversed. The site of Sydney sits near 14° north, and Rome near 69° south.
+Munich	metric	20	126	Opposite hemispheres	Today Rome lies north of Sydney. Here, the order is reversed. The site of Sydney sits near 14° north, and Rome near 69° south.
+Munich	imperial	20	126	Opposite hemispheres	Today Rome lies north of Sydney. Here, the order is reversed. The site of Sydney sits near 14° north, and Rome near 69° south.
 Munich	metric	19	140	A familiar latitude	The ground beneath Montréal sits near 23° south. Follow that latitude around a globe of Earth today and you’ll pass close to Rio de Janeiro.
 Munich	imperial	19	140	A familiar latitude	The ground beneath Montréal sits near 23° south. Follow that latitude around a globe of Earth today and you’ll pass close to Rio de Janeiro.
 Munich	metric	18	148	Along one parallel	The sites of London and Quito lie about 6,200 kilometers apart, yet their latitudes differ by less than a degree. Today the difference is about 52°.
@@ -931,20 +931,20 @@ Munich	metric	19	131	A familiar latitude	The ground beneath Oslo sits near 33° 
 Munich	imperial	19	131	A familiar latitude	The ground beneath Oslo sits near 33° south. Follow that latitude around a globe of Earth today and you’ll pass close to Cape Town.
 Munich	metric	14	159	Farther afield	The sites of Edinburgh and Graz lie about 9,900 kilometers apart. Trace the shortest path between them on a globe today and it measures about 1,600 kilometers.
 Munich	imperial	14	147	Farther afield	The sites of Edinburgh and Graz lie about 6,200 miles apart. Trace the shortest path between them on a globe today and it measures about 990 miles.
-Munich	metric	18	132	Across the equator	Today Halifax lies north of Sydney. Here, the order is reversed. The site of Sydney sits near 19° north, and Halifax near 60° south.
-Munich	imperial	18	132	Across the equator	Today Halifax lies north of Sydney. Here, the order is reversed. The site of Sydney sits near 19° north, and Halifax near 60° south.
+Munich	metric	20	132	Opposite hemispheres	Today Halifax lies north of Sydney. Here, the order is reversed. The site of Sydney sits near 19° north, and Halifax near 60° south.
+Munich	imperial	20	132	Opposite hemispheres	Today Halifax lies north of Sydney. Here, the order is reversed. The site of Sydney sits near 19° north, and Halifax near 60° south.
 Munich	metric	19	143	A familiar latitude	The ground beneath New York City sits near 33° south. Follow that latitude around a globe of Earth today and you’ll pass close to Buenos Aires.
 Munich	imperial	19	143	A familiar latitude	The ground beneath New York City sits near 33° south. Follow that latitude around a globe of Earth today and you’ll pass close to Buenos Aires.
 Munich	metric	22	188	A much shorter journey	The shortest route between Recife and Kolkata today stretches about 13,800 kilometers. Here, the sites of Recife and Kolkata lie less than half that distance apart, about 5,500 kilometers.
 Munich	imperial	22	177	A much shorter journey	The shortest route between Recife and Kolkata today stretches about 8,600 miles. Here, the sites of Recife and Kolkata lie less than half that distance apart, about 3,400 miles.
-Munich	metric	18	127	Across the equator	Today London lies north of Perth. Here, the order is reversed. The site of Perth sits near 1° north, and London near 78° south.
-Munich	imperial	18	127	Across the equator	Today London lies north of Perth. Here, the order is reversed. The site of Perth sits near 1° north, and London near 78° south.
+Munich	metric	20	127	Opposite hemispheres	Today London lies north of Perth. Here, the order is reversed. The site of Perth sits near 1° north, and London near 78° south.
+Munich	imperial	20	127	Opposite hemispheres	Today London lies north of Perth. Here, the order is reversed. The site of Perth sits near 1° north, and London near 78° south.
 Munich	metric	19	136	A familiar latitude	The ground beneath Edinburgh sits near 34° south. Follow that latitude around a globe of Earth today and you’ll pass close to Cape Town.
 Munich	imperial	19	136	A familiar latitude	The ground beneath Edinburgh sits near 34° south. Follow that latitude around a globe of Earth today and you’ll pass close to Cape Town.
 Munich	metric	18	145	Along one parallel	The sites of Lima and Rome lie about 7,800 kilometers apart, yet their latitudes differ by less than a degree. Today the difference is about 54°.
 Munich	imperial	18	140	Along one parallel	The sites of Lima and Rome lie about 4,800 miles apart, yet their latitudes differ by less than a degree. Today the difference is about 54°.
-Munich	metric	18	130	Across the equator	Today Boston lies north of Sydney. Here, the order is reversed. The site of Sydney sits near 19° north, and Boston near 62° south.
-Munich	imperial	18	130	Across the equator	Today Boston lies north of Sydney. Here, the order is reversed. The site of Sydney sits near 19° north, and Boston near 62° south.
+Munich	metric	20	130	Opposite hemispheres	Today Boston lies north of Sydney. Here, the order is reversed. The site of Sydney sits near 19° north, and Boston near 62° south.
+Munich	imperial	20	130	Opposite hemispheres	Today Boston lies north of Sydney. Here, the order is reversed. The site of Sydney sits near 19° north, and Boston near 62° south.
 Munich	metric	19	139	A familiar latitude	The ground beneath Chicago sits near 24° south. Follow that latitude around a globe of Earth today and you’ll pass close to Rio de Janeiro.
 Munich	imperial	19	139	A familiar latitude	The ground beneath Chicago sits near 24° south. Follow that latitude around a globe of Earth today and you’ll pass close to Rio de Janeiro.
 Munich	metric	22	183	A much shorter journey	The shortest route between London and Quito today stretches about 9,200 kilometers. Here, the sites of London and Quito lie less than half that distance apart, about 2,700 kilometers.
@@ -955,8 +955,8 @@ Munich	metric	19	126	A familiar latitude	The ground beneath Graz sits near 13° 
 Munich	imperial	19	126	A familiar latitude	The ground beneath Graz sits near 13° south. Follow that latitude around a globe of Earth today and you’ll pass close to Lima.
 Munich	metric	18	163	Along one parallel	The sites of Shanghai and Quito would lie about 14,900 kilometers apart, yet their latitudes would differ by less than a degree. Today the difference is about 31°.
 Munich	imperial	18	157	Along one parallel	The sites of Shanghai and Quito would lie about 9,300 miles apart, yet their latitudes would differ by less than a degree. Today the difference is about 31°.
-Munich	metric	18	160	Half a world apart	The sites of Mumbai and Lima would lie about 18,600 kilometers apart, yet their latitudes would differ by less than a degree. Today the difference is about 31°.
-Munich	imperial	18	155	Half a world apart	The sites of Mumbai and Lima would lie about 11,600 miles apart, yet their latitudes would differ by less than a degree. Today the difference is about 31°.
+Munich	metric	25	160	Nearly half a world apart	The sites of Mumbai and Lima would lie about 18,600 kilometers apart, yet their latitudes would differ by less than a degree. Today the difference is about 31°.
+Munich	imperial	25	155	Nearly half a world apart	The sites of Mumbai and Lima would lie about 11,600 miles apart, yet their latitudes would differ by less than a degree. Today the difference is about 31°.
 Munich	metric	22	209	A much shorter journey	The shortest route between Sydney and Shanghai today stretches about 7,900 kilometers. In this projection, the sites of Sydney and Shanghai would lie less than half that distance apart, about 3,300 kilometers.
 Munich	imperial	22	199	A much shorter journey	The shortest route between Sydney and Shanghai today stretches about 4,900 miles. In this projection, the sites of Sydney and Shanghai would lie less than half that distance apart, about 2,100 miles.
 Munich	metric	20	214	Unexpected neighbors	The shortest route between Chicago and Cape Town today stretches about 13,700 kilometers. In this projection, the sites of Chicago and Cape Town would lie less than half that distance apart, about 3,200 kilometers.
@@ -971,14 +971,14 @@ Munich	metric	20	159	Your story ends here	You’ve reached the oldest map in the
 Munich	imperial	20	159	Your story ends here	You’ve reached the oldest map in the atlas, 540 million years ago. Open the recipe settings to travel into the future or start again from a different location.
 Munich	metric	20	168	Your story ends here	You’ve reached the last map in this possible future, 250 million years ahead. Open the recipe settings to travel into the past or start again from a different location.
 Munich	imperial	20	168	Your story ends here	You’ve reached the last map in this possible future, 250 million years ahead. Open the recipe settings to travel into the past or start again from a different location.
-Portland	metric	24	155	As far back as we can go	Underwater eruptions are building much of the Oregon Coast Range. This is as far back as we can trace this spot. Tomorrow we start back toward the present.
-Portland	imperial	24	155	As far back as we can go	Underwater eruptions are building much of the Oregon Coast Range. This is as far back as we can trace this spot. Tomorrow we start back toward the present.
+Portland	metric	24	173	As far back as we can go	Underwater eruptions are building Siletzia, which will form much of the foundation of the Oregon Coast Range. Our trail ends here. Tomorrow we start back toward the present.
+Portland	imperial	24	173	As far back as we can go	Underwater eruptions are building Siletzia, which will form much of the foundation of the Oregon Coast Range. Our trail ends here. Tomorrow we start back toward the present.
 Portland	metric	19	93	A familiar latitude	At 24.9°N, the ground at Portland would share almost the same latitude as Karachi does today.
 Portland	imperial	19	93	A familiar latitude	At 24.9°N, the ground at Portland would share almost the same latitude as Karachi does today.
-Portland	metric	24	176	As far back as we can go	The rock beneath the Oregon Coast Range is forming from lava on the ocean floor. There’s no older position for this pin in our model. Tomorrow we start back toward the present.
-Portland	imperial	24	176	As far back as we can go	The rock beneath the Oregon Coast Range is forming from lava on the ocean floor. There’s no older position for this pin in our model. Tomorrow we start back toward the present.
-Portland	metric	24	166	As far back as we can go	Before these submarine eruptions, the part of Oregon beneath your pin had yet to form. Our journey into the past ends here. Tomorrow we start back toward the present.
-Portland	imperial	24	166	As far back as we can go	Before these submarine eruptions, the part of Oregon beneath your pin had yet to form. Our journey into the past ends here. Tomorrow we start back toward the present.
+Portland	metric	24	185	As far back as we can go	Between about 56 and 49 million years ago, lava built much of the volcanic foundation of the Oregon Coast Range. We stop within that interval. Tomorrow we start back toward the present.
+Portland	imperial	24	185	As far back as we can go	Between about 56 and 49 million years ago, lava built much of the volcanic foundation of the Oregon Coast Range. We stop within that interval. Tomorrow we start back toward the present.
+Portland	metric	24	200	As far back as we can go	The lava erupting offshore will become part of Oregon. We stop here because the age of this volcanic region is better known than the history of any one spot. Tomorrow we start back toward the present.
+Portland	imperial	24	200	As far back as we can go	The lava erupting offshore will become part of Oregon. We stop here because the age of this volcanic region is better known than the history of any one spot. Tomorrow we start back toward the present.
 Portland	metric	20	181	Your story ends here	This trail ends with the underwater eruptions that built much of the Oregon Coast Range. Open the recipe settings to travel into the future or start again from a different location.
 Portland	imperial	20	181	Your story ends here	This trail ends with the underwater eruptions that built much of the Oregon Coast Range. Open the recipe settings to travel into the future or start again from a different location.
 Reston	metric	16	104	Near the equator	The ground beneath your pin lies within two degrees of the equator. Today that same ground lies at 39°N.
