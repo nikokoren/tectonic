@@ -18,7 +18,7 @@ const seen=new Set();
 let edited=0,count=0;
 console.log('Source\tUnits\tTitle length\tBody length\tTitle\tBody');
 function check(source,story){
-  const key=JSON.stringify([story.title,story.body]);
+  const key=JSON.stringify([story.title,story.body,story.turn]);
   if(seen.has(key)) return;
   seen.add(key);
   const metric=format(story,'metric'), imperial=format(story,'imperial');
@@ -49,7 +49,7 @@ for(const [name,lat,lon] of [['Munich',48.1374,11.5755],['Portland',45.52,-122.6
       const current=frame(cached,lat,lon,mode,name,day);
       const {stop,route,index,future}=current;
       check(name,stop.caption);
-      if(index===route.steps.length-1)continue;
+      if(index===route.steps.length-1 && (stop.caption.endpoint || !stop.caption.turn))continue;
       const age=stop.age*(future?1:-1);
       const pair=['metric','imperial'].map(system=>format(stop.caption,system));
       assert.deepEqual(pair,['metric','imperial'].map(system=>format(frame(cached,lat,lon,mode,name,day).stop.caption,system)));
@@ -62,7 +62,7 @@ for(const [name,lat,lon] of [['Munich',48.1374,11.5755],['Portland',45.52,-122.6
   for(const [age,pairs] of byAge)for(const unit of [0,1]){
     const bodies=pairs.map(p=>p[unit].body);
     const size=new Set(bodies).size;
-    if(age<=0)assert.ok(size>=3,name+" "+age+" "+size);
+    assert.ok(size>=3,name+" "+age+" "+size);
     assert.equal(new Set(bodies.slice(0,size)).size,size);
     for(let i=size;i<bodies.length;i++)assert.equal(bodies[i],bodies[i-size],name+' '+age);
   }

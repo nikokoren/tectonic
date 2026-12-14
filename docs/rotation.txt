@@ -42,7 +42,7 @@
 245 ex|Rebuilding the reefs|The greatest mass extinction in Earth’s history has left the seas short of reef builders. It will take millions of years to rebuild the lost variety.
 250 l|A survivor with tusks|Lystrosaurus has a beak and two tusks. This stocky plant eater survives the great extinction and becomes extraordinarily common across the southern continents.
 255 ez|Sabres before cats|A pair of long canine teeth curves down from the jaws of a gorgonopsian. Sabre-toothed cats will evolve a similar set of weapons more than 200 million years later.
-260 pp|A sea in Texas|A reef rises from a warm sea in what is now West Texas. Parts of it will stand high above the desert in the Guadalupe Mountains.
+260 pp|A sea in Texas|A reef rises in a warm sea in what is now West Texas. Parts of it will stand high above the desert in the Guadalupe Mountains.
 270 pp|The builders of a reef|A diver on a Permian reef would find sponges doing much of the construction. Their skeletons help build a wall between a shallow lagoon and the open sea.
 275 dime|Closer to us|Dimetrodon looks rather like a giant lizard with a sail on its back. Follow its family tree and you reach a shared ancestor with us before you reach one with a lizard.
 280 dime|A sail of bone|Long spines rise from the backbone of Dimetrodon. The bones survive, but the purpose of the enormous sail they supported is still debated.
@@ -97,12 +97,81 @@
 530 sh|A jigsaw of tiny shells|Tiny cones, tubes and plates litter the seabed. Some are complete shells, others just one piece of a much larger animal’s armour.
 535 cb|The first gardeners|Animals tunnel through the seabed in search of food. As they turn over the mud, they carry oxygen deeper into the sediment.
 540 bur|A burrow marks a boundary|A small animal probes the mud, leaving a branching burrow. The appearance of one such trace in Newfoundland marks the start of the Cambrian.
+-5 sed|Time to carve a canyon|Five million years is one step on this map. It’s also roughly how long the Colorado River has spent cutting the Grand Canyon to its present depth.
+-10 la|A neighbour for the Bay|At current rates, the ground under Los Angeles could pass west of San Francisco roughly 12 million years from now. The two sites are on opposite sides of a moving plate boundary.
+-15 moon|The Moon slips away|Lasers bounced off the Moon reveal that it moves away from Earth by about [cmYr:3.8]. At that pace it would be another [km:570] away by this date.
+-15 fos|A fossil of our time|A future geologist might recognise our age by the bones of a single bird. The distinctive skeletons of farmed chickens are buried in rubbish dumps around the world.
+-20 ast|What are the odds?|Asteroids about [km:10] wide hit Earth roughly once every 100 million years on average. At a constant random rate, the chance of at least one hit in 20 million years is about 18%.
+-25 eaf|A sea in the making|If the East African Rift keeps opening, the sea could flood into the gap. A strip of eastern Africa would then lie offshore.
+-30 star|The stars move too|The familiar patterns of the night sky would be long gone. The stars that make up a constellation travel through the Milky Way at different speeds and in different directions.
+-35 au|Australia at full speed|Australia moves about [cmYr:7] today. Keep that pace for 35 million years and a point on the continent would travel about [km:2450], even if its path curved.
+-35 ee|Enough time to freeze|Look just as far into the past and Antarctica is on the brink of growing a vast ice sheet. A change that large could redraw coastlines all over this map.
+-40 rot|A wandering North Star|Earth’s axis traces a slow circle in the sky. At its current pace it would make more than 1,500 turns in this span, carrying the north celestial pole past many different stars.
+-45 ar|A pencil line on the map|Even a tiny difference in plate speed adds up. A change of just [cmYr:1] sustained for this long would move a point about [km:450] along its path.
+-50 deim|A ring around Mars|Phobos is spiralling towards Mars. Around this time it may crash into the planet or break apart, leaving a ring of rubble where a moon once orbited.
+-55 hs|A warning in the rocks|Look back almost this far and a burst of warming left its mark in the teeth of tiny horses. A future fossil hunter could read changes in our climate from equally small clues.
+-55 ar|A coastline in dispute|The map moves the land along with the plates. Where two continents meet, rock can crumple into mountains instead of sliding neatly past the boundary.
+-60 gal|A quarter of a galactic year|The Sun carries Earth around the Milky Way once every 230 million years or so. By this date we would have travelled roughly a quarter of the way round.
+-65 impact|As far as the impact|This date lies almost as far ahead as the asteroid that ended the age of the dinosaurs lies behind us. Its crater in Mexico could survive long after many younger coastlines have vanished.
+-70 moon|A smaller Moon in the sky|If the Moon kept drifting away at today’s rate, it would be about [km:2660] farther out. Seen from Earth, it would take up a little less of the sky.
+-70 ar|A mountain’s second life|Rock raised by a collision today might be sand on a distant seabed by now. Rivers can carry the remains of a mountain all the way to the ocean.
+-75 ast|A toss of the coin|For asteroids about [km:10] across, the average interval between impacts is around 100 million years. At a steady random rate, at least one hit in 75 million years is just more likely than none.
+-80 cre|A coastline inland|An equal journey into the past puts a sea across North America. Shifting continents alone can’t tell us which of today’s inland places might be coastal by now.
+-85 ar|An ocean in a small step|Two shores separating by [cmYr:2] would gain about [km:1700] of ocean between them in this span. All that new seabed would begin as molten rock.
+-90 ch|A clue in a shell|Ammonite shells let us match rocks across oceans that have long since changed shape. A widespread animal alive today could give future geologists a similar clue.
+-90 antar|Where is the shore?|Today’s land ice holds enough water to raise global sea level by more than [m:60]. Whether ice grows or melts could matter more to a coastal town than the motion of its plate.
+-95 cre|A cliff under construction|The chalk of southern England began as tiny shells settling out of seawater about this far in the past. Mud on the ocean floor today could end up high above the waves.
+-100 ring|A fading ring system|Ice is falling from Saturn’s rings into its atmosphere. One estimate puts the rings’ remaining lifetime near 100 million years if the measured losses continue.
+-105 pre|A changing tilt|Earth’s tilt swings back and forth over roughly 41,000 years today. More than 2,500 such cycles fit between our time and this map.
+-105 ar|A line of volcanoes|Where an ocean plate sinks beneath a continent, water released from the slab helps rock melt above it. A chain of volcanoes can reveal a plate hidden far below.
+-110 moon|A journey measured by light|At the present rate of lunar retreat, a laser pulse sent to the Moon and back would travel about [km:8360] farther by now. That adds just under three hundredths of a second.
+-115 gal|Halfway round the galaxy|One orbit of the Sun around the Milky Way takes about twice this long. Earth could be on the far side of the galaxy from where it is today.
+-120 ast|Past the average interval|A rock about [km:10] across hits Earth once in 100 million years on average. Even over 120 million years, a steady random rate leaves a 30% chance of no such impact.
+-120 ar|A chain without a seam|Two continents can meet and weld together. Long after the ocean between them has vanished, fragments of its floor can still turn up high in a mountain range.
+-125 al|A fossil in reverse|The four-winged dinosaur Microraptor lived roughly this far in the past. To a researcher at this date, a pigeon fossil from our time would be just as ancient.
+-130 sea|A record in two halves|New crust on either side of an ocean ridge records the same magnetic reversals. Even if one half disappears into a trench, the other could preserve the story.
+-135 ar|A moving boundary|Plates can change direction. Just one degree of difference in the course of a [km:6000] journey puts the two possible endpoints more than [km:100] apart.
+-135 pre|A different rhythm|Earth’s orbit stretches and rounds out again on a cycle of roughly 100,000 years. About 1,350 of those cycles fit into this stretch of time.
+-140 cre|An age of flowers|This span reaches back to the early history of flowering plants when measured backwards. It took less time than this for flowers to spread across most of Earth’s land.
+-145 jur|A whole Cretaceous|The Cretaceous lasted nearly 80 million years. Between our time and this map there’s room for almost two periods that long.
+-150 a|An ancient bird|To a fossil hunter at this date, the birds alive today would be as old as Archaeopteryx is to us. Its feathers survive in fine limestone in Bavaria.
+-155 moon|A retreating Moon|As the Moon retreats, its shadow has farther to travel to reach Earth. At today’s rate the extra distance by now would be about [km:5890].
+-155 ar|A basin without an outlet|A mountain range can cut a river off from the sea. Water trapped inland may evaporate, leaving salt behind in the middle of a continent.
+-160 ar|A slow crossing|At [cmYr:5], a piece of seabed could travel about [km:8000] in this span. It might finish its journey bending down into a deep ocean trench.
+-165 gal|A travelling solar system|The Sun has enough time to carry Earth through nearly three quarters of an orbit around the Milky Way. The Moon would come along for the ride.
+-170 ar|An island joins the mainland|An island riding a sinking plate can be scraped off against a continent. Its volcanic rocks could end up far inland.
+-170 ast|A long quiet spell|Assume impacts by asteroids about [km:10] wide occur randomly once per 100 million years on average. There’s still about an 18% chance of going this long without one.
+-175 sea|A second Atlantic|The central Atlantic was young about this far in the past. A crack in a continent today could have time to grow into an ocean of its own.
+-180 sc|A choice of oceans|Which ocean will shrink as the continents draw together? Different models give different answers because a new chain of deep trenches could change the direction of travel.
+-185 jur|A disappearing archive|Almost all the seabed from the early Jurassic has disappeared. Much of the ocean floor on a modern globe could meet the same fate by this date.
+-190 ams|Across the Pacific|In one model, the Pacific keeps shrinking until the Americas meet Asia. The ground beneath the ocean sinks into trenches along its edges.
+-190 moon|A widening gap|At its current pace the Moon would move about [km:7220] farther away in this span. The actual distance depends partly on how tides move through Earth’s changing oceans.
+-195 ex|Time for a new world|An equal journey backwards lands in the early Jurassic. Everything from the rise of giant dinosaurs to the first human footprints fits into the interval between then and now.
+-200 sc|A continent near the pole|One possible future gathers continents near the North Pole. Snow on a vast northern landmass could reflect enough sunlight to cool the planet.
+-205 te|A supercontinent’s lifetime|Pangaea was already starting to break apart about this far in the past. The Atlantic we know today has taken less than this span to grow.
+-210 ast|Room for more than one|At an average of one impact per 100 million years, asteroids about [km:10] wide would strike roughly twice in this span. Individual histories could be much quieter or much busier.
+-210 ar|Seashells on a summit|When an ocean closes, some of its sediment can be squeezed between the colliding continents. Marine shells in the mountains could mark a vanished sea.
+-215 sea|A new ocean floor|Most ocean crust is younger than the interval shown here. A future map of the seabed might have very little rock in common with one made today.
+-220 tr|A riverbank in stone|This far back in time, crocodile relatives prowled the rivers of Arizona. A fossil from a river flowing today could be just as old to someone studying it here.
+-225 gal|Almost a galactic year|Nearly a full circuit of the galaxy could bring the Sun back near its starting point. The stars that now surround it would have followed their own paths.
+-230 gal|One lap of the Milky Way|In the time shown here, Earth could circle the Sun 230 million times while the Sun circles the galaxy just once.
+-230 sc|Land around the equator|In a scenario called Aurica, much of the world’s land gathers around the equator. A journey through the tropics could cross the heart of a supercontinent.
+-235 tri|A very long reign|This span is longer than the entire history of the non-avian dinosaurs. They appeared around 230 million years ago and vanished 66 million years ago.
+-240 ams|The last of the Pacific?|If the Pacific closes, fragments of its islands might end up inside a new continent. Researchers call one version of that continent Amasia.
+-245 sc|A choice of climates|A supercontinent near the equator would absorb more direct sunlight than one near a pole. Its latitude alone could change the climate of the whole planet.
+-250 hot|Heat in the interior|One climate simulation brings the continents together under a brighter Sun. Far from the cooling influence of the sea, much of the interior could become too hot for most mammals.
+-250 ex|A quarter of a billion years|Go this far back instead and life is recovering from Earth’s greatest known mass extinction. Almost the entire history of dinosaurs and mammals fits between that world and ours.
 
 References
 a https://www.nhm.ac.uk/discover/dino-directory/Archaeopteryx.html
 al https://www.amnh.org/explore/news-blogs/microraptor-gui-four-winged-dinosaur
 amo https://www.nhm.ac.uk/our-science/research/projects/trilobites.html
+ams https://www.curtin.edu.au/news/media-release/pacific-ocean-set-to-make-way-for-worlds-next-supercontinent/?_rt=NzM2fDc0fHdhIDA4MjEgMTMwNSAwNDAwIGFmdGVyIHNlcnZpY2UgdGhlcm1vIHNjaWVudGlmaWMgbml0b24gaGFuZGhlbGQgeHJmIGFuYWx5emVyIHRlcnBlcmNheWEgZG9uZ2dhbGEgc3VsYXdlc2kgdGVuZ2FoICBbW3RpZ2EgcGlsbGFyXV18MTc5NDMxODM2Nw&_rt_nonce=27c9cb42d2
+antar https://www.usgs.gov/faqs/how-would-sea-level-change-if-all-glaciers-melted?page=1
+ar https://pubs.usgs.gov/gip/dynamic/understanding.html
 arch https://www.nature.com/articles/19516
+ast https://science.nasa.gov/solar-system/asteroids/facts/
+au https://www.ga.gov.au/scientific-topics/positioning-navigation/positioning-australia/geodesy
 bra https://www.bgs.ac.uk/discovering-geology/fossils-and-geological-time/brachiopods/
 bur https://www.gov.nl.ca/mca/r-fhe/
 ca https://burgess-shale.rom.on.ca/science/the-burgess-shale/the-fossils/ecological-significance/
@@ -114,15 +183,20 @@ co https://home.nps.gov/articles/000/mississippian-period.htm
 cot https://www.bgs.ac.uk/discovering-geology/fossils-and-geological-time/fish/
 cre https://home.nps.gov/articles/000/cretaceous-period.htm
 dd https://home.nps.gov/articles/000/devonian-period.htm
+deim https://science.nasa.gov/mars/moons/
 di https://www.nhm.ac.uk/discover/prehistoric-fish-timeline.html
 dime https://repository.si.edu/bitstream/handle/10088/111643/SUES_ELS_SYNAPSIDA_2020.pdf?isAllowed=y&sequence=1#page=3
 duc https://www.dudley.gov.uk/residents/environment/countryside-in-dudley/nature-reserves/wrens-nest-national-nature-reserve/fossils
+eaf https://science.nasa.gov/earth/earth-observatory/lava-around-lake-afrera-84081/
 ee https://home.nps.gov/articles/000/paleogene-period.htm
 ex https://www.nhm.ac.uk/discover/what-is-mass-extinction-and-are-we-facing-a-sixth-one.html
 ez https://www.nhm.ac.uk/discover/news/2023/may/new-sabre-toothed-species-reveals-unprecedented-impact-largest-ever-extinction.html
 fly https://www.amnh.org/explore/ology/ology-cards/266-pterosaurs
+fos https://le.ac.uk/news/2018/december/12-chickens-to-mark-anthropocene
+gal https://science.nasa.gov/solar-system/solar-system-facts/
 gr https://www.bgs.ac.uk/discovering-geology/fossils-and-geological-time/graptolites/
 grt https://www.bgs.ac.uk/discovering-geology/fossils-and-geological-time/plants-2/
+hot https://www.paleo.bristol.ac.uk/ummodel/scripts/papers/Farnsworth_PU_etal_2023.html
 hs https://archive.news.ufl.edu/articles/2012/02/earliest-horses-show-past-global-warming-affected-body-size-of-mammals.html
 impact https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html
 j https://home.nps.gov/dino/learn/nature/morrison-formation.htm
@@ -130,25 +204,33 @@ ju https://www.nps.gov/cany/learn/nature/navajo.htm
 jur https://home.nps.gov/articles/000/jurassic-period.htm
 kar https://www.dcceew.gov.au/sites/default/files/env/pages/ed0b4e39-41eb-4cee-84f6-049a932c5d46/files/ahc-final-assessment-full.pdf#page=81
 l https://www.fieldmuseum.org/about/press/fossil-dental-exams-reveal-how-tusks-first-evolved
+la https://www.usgs.gov/faqs/will-california-eventually-fall-ocean
 li https://www.amnh.org/exhibitions/dinosaurs-ancient-fossils/liaoning-diorama/the-liaoning-forest
 lil https://www.nps.gov/articles/000/mississippian-period.htm
 me https://www.smithsonianmag.com/smart-news/oldest-ever-python-fossil-found-europe-180976649/
 mi https://www.floridamuseum.ufl.edu/fossil-horses/time-scales/miocene/
 mo https://www.nhm.ac.uk/discover/what-is-a-mosasaur.html
 mol https://www.amnh.org/research/paleontology/invertebrate/trilobites
+moon https://ilrs.gsfc.nasa.gov/science/scienceContributions/lunar.html
 nest https://www.amnh.org/content/download/130949/2200080/file/dinosaurs-among-us-educators-guide.pdf#page=3
 ol https://www.nps.gov/articles/000/oreodont.htm
 oo https://www.nps.gov/articles/000/ordovician-period.htm
 pc https://home.nps.gov/articles/000/pennsylvanian-period.htm
 pp https://www.nps.gov/articles/000/permian-period.htm
+pre https://appliedsciences.nasa.gov/sites/default/files/2021-11/Climate_Part1_Edited_JO_SM.pdf#page=21
 prim https://news.utexas.edu/2011/05/16/anthropologist-discovers-new-fossil-primate-species-in-west-texas/
 rhyn https://elginmuseum.org.uk/l/wp-content/uploads/2023/05/Case-11_The_Rhynie_Chert_2023_text.pdf#page=1
+ring https://www.nasa.gov/news-release/nasa-research-reveals-saturn-is-losing-its-rings-at-worst-case-scenario-rate/
 riv https://repository.si.edu/items/7fbd0313-fb39-4cf1-8efe-2938a553118f
+rot https://science.nasa.gov/learn/basics-of-space-flight/chapter2-1/
 rud https://www2.bgs.ac.uk/mendips/AncientEnv/Carboniferous.html
+sc https://www.giss.nasa.gov/research/features/202111_supercontinents/
 sea https://pubs.usgs.gov/cp/41/report.pdf#page=11
+sed https://www.nps.gov/grca/learn/nature/grca-geology.htm
 sh https://www.nature.com/articles/s41598-017-15089-y.pdf#page=1
 si https://museum.wales/blog/1265/Terror-of-the-Silurian-Seas/
 sil https://www.nps.gov/articles/000/silurian-period.htm?theme=Service
+star https://www.esa.int/articles/about-us/directorates/science/gaia/how-does-gaia-study-the-milky-way
 te https://www.usgs.gov/faqs/what-was-pangea?items_per_page=6&page=1
 tr https://www.nps.gov/pefo/learn/pseudosuchians.htm
 tri https://www.nps.gov/articles/000/triassic-period.htm

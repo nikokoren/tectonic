@@ -64,3 +64,18 @@ for(const [run,period] of [[munich,316],[portland,122]]) {
 }
 assert.equal(simulate(0,-140)(999).phase,'');
 console.log('Arrival labels passed for both cycles and held endpoints');
+assert.equal(new Set([11,133,255].map(day=>portland(day).stop.caption.body)).size,3);
+for(const future of [false,true]){
+  const route=atlas.journey(48.1374,11.5755,future);
+  const steps=route.steps.map(s=>s.caption.endpoint?s:{...s,caption:{id:'position'}});
+  const plain={...atlas,journey:()=>({...route,steps})};
+  const n=steps.length-1;
+  assert.equal(n,future?50:108);
+  for(let i=1;i<=n;i++){
+    const days=i===n?[i,5*n,9*n,13*n]:[i,2*n-i,4*n+i,6*n-i];
+    const bodies=days.map(d=>frame(plain,48,11,'continuous','',d+(future?2*n:0)).stop.caption.body);
+    assert.equal(new Set(bodies.slice(0,3)).size,3);
+    assert.equal(bodies[0],bodies[3]);
+  }
+}
+console.log('Three distinct base stories at each of 158 dates, including turnarounds');
