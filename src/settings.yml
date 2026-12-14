@@ -1,5 +1,5 @@
 name: Tectonic Time Machine
-description: Watch your hometown drift through time
+description: Watch your town drift through time
 strategy: static
 static_data: '{}'
 refresh_interval: 60
