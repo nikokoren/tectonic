@@ -44,9 +44,16 @@ for(const future of [false,true]){
     used.add(best.key); recent.push(best.item);records[future?-age:age]=best.item;
   }
 }
+// Preserve the ranked pair selection. Only ship comparisons for open slots.
+const evidenceAges=JSON.parse(s.match(/const n=(\[[0-9,]+\]).indexOf\(stop.age\)/)[1]);
+for(let age=5;age<=250;age+=5){
+  const occupied=(extras[-age]?.length||0)+Number(!!atlas.manifest.futureCaptions.world[age])+Number(evidenceAges.includes(age));
+  assert.ok([2,3].includes(occupied),String(age));
+  if(occupied===3)delete records[-age];
+}
+assert.equal(Object.keys(records).length,115);
 const block='// BEGIN geography\n     const places='+JSON.stringify(records).replaceAll('],"','],\n       "')+';\n     // END geography';
 const result=s.replace(/\/\/ BEGIN geography[\s\S]*?\/\/ END geography/,()=>block);
-assert.equal(Object.keys(records).length,155);
 assert.ok(result.includes(block));
 if(process.argv.includes('--write'))writeFileSync(file,result);
 else assert.ok(s===result);

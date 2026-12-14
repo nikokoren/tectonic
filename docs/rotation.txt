@@ -98,69 +98,109 @@
 535 cb|The first gardeners|Animals tunnel through the seabed in search of food. As they turn over the mud, they carry oxygen deeper into the sediment.
 540 bur|A burrow marks a boundary|A small animal probes the mud, leaving a branching burrow. The appearance of one such trace in Newfoundland marks the start of the Cambrian.
 -5 sed|Time to carve a canyon|Five million years is one step on this map. It’s also roughly how long the Colorado River has spent cutting the Grand Canyon to its present depth.
+-5 vela|A star among our comets|About 1.3 million years from now, Gliese 710 should pass through the cloud of comets surrounding the Sun. Its gravity could send some of them falling inwards.
 -10 la|A neighbour for the Bay|At current rates, the ground under Los Angeles could pass west of San Francisco roughly 12 million years from now. The two sites are on opposite sides of a moving plate boundary.
+-10 super2|Counting supereruptions|One study puts the average gap between supereruptions worldwide near 17,000 years. At that rate nearly 600 would fit into ten million years, though the estimate is uncertain.
 -15 moon|The Moon slips away|Lasers bounced off the Moon reveal that it moves away from Earth by about [cmYr:3.8]. At that pace it would be another [km:570] away by this date.
 -15 fos|A fossil of our time|A future geologist might recognise our age by the bones of a single bird. The distinctive skeletons of farmed chickens are buried in rubbish dumps around the world.
+-15 marsrock|A delivery from Mars|A rock blasted off Mars today could be lying on Earth by now. One found in Antarctica spent roughly this long in space before landing on the ice.
 -20 ast|How big a crater?|An asteroid about [km:1] wide can blast a crater ten times its width. At the estimated global rate, Earth would take roughly 30 hits of that size in this span.
+-20 gibr|A trench off Portugal?|Beneath Gibraltar, one plate sinks under another. A model suggests that by now this boundary could be spreading west into the Atlantic, opening a deep trench off the Iberian coast.
 -25 eaf|A sea in the making|If the East African Rift keeps opening, the sea could flood into the gap. A strip of eastern Africa would then lie offshore.
+-25 isle|A reef outlives an island|A ring of coral could be all that marks the site of a Hawaiian island. As the volcano sinks and waves wear it down, the reef can keep growing towards the light.
 -30 star|Orion loses his belt|The three stars in Orion’s belt look neatly lined up from Earth. Each follows its own path through the galaxy. By now, a stargazer would struggle to pick out the hunter.
+-30 ip|Two halves of Iceland|The ridge that runs through Iceland spreads by about [cmYr:2.5]. At that pace two rocks facing each other across the divide today could end up about [km:750] apart.
 -35 au|Australia at full speed|Australia moves about [cmYr:7] today. Keep that pace for 35 million years and a point on the continent would travel about [km:2450], even if its path curved.
 -35 ee|Enough time to freeze|Look just as far into the past and Antarctica is on the brink of growing a vast ice sheet. A change that large could redraw coastlines all over this map.
+-35 pal|A forest in a spoonful|A spoonful of lake mud from our time could tell a future botanist which trees grew nearby. Fossil pollen in Colorado still tells us what grew there 34 million years ago.
 -40 rot|A succession of pole stars|Earth spins like a slightly wobbly top. At its current pace, the north end of its axis would have traced more than 1,500 circles in the sky by now.
+-40 wind|A blade in the rock|Imagine uncovering a blade longer than a whale in a layer of rock. Palaeontologists think buried wind turbine blades could leave just such a trace.
 -45 ar|A pencil line on the map|Even a tiny difference in plate speed adds up. A change of just [cmYr:1] sustained for this long would move a point about [km:450] along its path.
+-45 soma|Madagascar at a trench|In one alternative to this map, Madagascar reaches a deep ocean trench around now. The island’s crust proves hard to pull under, and the slab sinking beneath it breaks away.
 -50 deim|A ring around Mars|Phobos is spiralling towards Mars. Around this time it may crash into the planet or break apart, leaving a ring of rubble where a moon once orbited.
+-50 tide2|A Pacific swell|In one simulation, the Pacific becomes just the right width for unusually large tides. Each pull of the Moon adds to the slosh, like a well-timed push on a swing.
 -55 hs|A warning in the rocks|Look back almost this far and a burst of warming left its mark in the teeth of tiny horses. A future fossil hunter could read changes in our climate from equally small clues.
 -55 ar|A coastline in dispute|The map moves the land along with the plates. Where two continents meet, rock can crumple into mountains instead of sliding neatly past the boundary.
--60 chaos|Even the planets get tricky|The asteroids Ceres and Vesta tug ever so slightly on the planets. Around this far ahead, uncertainty in those tiny tugs makes it hard to calculate the exact shape of Earth’s orbit.
+-55 mag|A compass points south|A compass brought here from our time might point south. Earth’s magnetic poles have swapped places many times, sometimes leaving tens of millions of years between reversals.
+-60 chaos|The limits of an orbit|The asteroids Ceres and Vesta tug ever so slightly on the planets. Around this far ahead, uncertainty in those tiny tugs makes it hard to calculate the exact shape of Earth’s orbit.
+-60 teph|One eruption, two shores|Imagine matching two layers of rock on opposite shores to a single eruption today. Even tiny grains of volcanic ash can carry the chemical signature of the volcano that made them.
 -65 dino2|Earthlight reaches a galaxy|Light leaving Earth today would just about be reaching the galaxy NGC 3972. The light we see from that galaxy today set out soon after the asteroid strike that ended the age of dinosaurs.
 -70 ga|A million exploding stars|Astronomers estimate that two stars explode in our galaxy each century. At that rate the Milky Way would see well over a million supernovas in this span.
 -70 ar|A mountain’s second life|Rock raised by a collision today might be sand on a distant seabed by now. Rivers can carry the remains of a mountain all the way to the ocean.
--75 ast|A cosmic coin toss|Earth takes a hit from an asteroid about [km:10] wide roughly once in 100 million years. If those hits come at random at a steady rate, the odds of at least one by now are close to 50%.
+-75 ast|A cosmic coin toss|Earth takes a hit from an asteroid about [km:10] wide roughly once in 100 million years. At a steady random rate, the chance of at least one such impact in 75 million years is about 53%.
+-75 petr|A moment of rain|A passing shower today could leave a mark that lasts this long. If fine sediment gently covers the dimples in wet mud, the shape of the raindrops can survive in stone.
 -80 cre|A coastline inland|An equal journey into the past puts a sea across North America. Shifting continents alone can’t tell us which of today’s inland places might be coastal by now.
 -85 ar|An ocean in a small step|Two shores separating by [cmYr:2] would gain about [km:1700] of ocean between them in this span. All that new seabed would begin as molten rock.
+-85 gulf|Baja on the move|The Gulf of California opened as the Baja California peninsula pulled away from mainland Mexico. If the motion continues, the long strip of land could travel far up the Pacific coast.
 -90 ch|A clue in a shell|Ammonite shells let us match rocks across oceans that have long since changed shape. A widespread animal alive today could give future geologists a similar clue.
 -90 antar|Where is the shore?|Today’s land ice holds enough water to raise global sea level by more than [m:60]. Whether ice grows or melts could matter more to a coastal town than the motion of its plate.
+-90 soma|Africa meets India|In one model of the future, the Horn of Africa begins to ride up over western India around this time. The first point of contact lies in what is now Gujarat.
 -95 cre|A cliff under construction|The chalk of southern England began as tiny shells settling out of seawater about this far in the past. Mud on the ocean floor today could end up high above the waves.
 -100 ring|Saturn without its rings?|Ice from Saturn’s rings falls into its atmosphere as rain. If the rings kept losing material as fast as one study estimated, little might be left of them by now.
+-100 tide2|A sea across Asia|In a scenario called Aurica, a rift cuts across Asia and fills with seawater. A simulation of that world gives the new ocean unusually strong tides around this time.
 -105 ticks|A Martian day on Earth|A day on Mars lasts about 40 minutes longer than ours. If tidal braking continued at today’s rate, a day here would be about as long as a day on Mars.
 -105 ar|A line of volcanoes|Where an ocean plate sinks beneath a continent, water released from the slab helps rock melt above it. A chain of volcanoes can reveal a plate hidden far below.
+-105 c14|Too old for carbon dating|Carbon dating reaches back around 50,000 years. A scrap of wood from our time would be more than 2,000 times that old. A nearby layer of volcanic ash might give away its age.
 -110 moon|Timing a moonbeam|Astronomers time laser pulses bouncing off the Moon. At today’s rate of lunar drift, the round trip would grow by about [km:8360], adding less than three hundredths of a second.
+-110 grand|Missing time|A geologist might step across 110 million years in a single stride. At the Grand Canyon, some neighbouring layers are more than half a billion years apart.
 -115 gal|Across the Milky Way|By now the Sun could be on the opposite side of the Milky Way. Even as Earth circles the Sun, the whole solar system is orbiting the centre of our galaxy.
+-115 ruby|A ruby in the making|Limestone on a tropical seabed today could end up studded with rubies. In parts of Asia, colliding continents cooked limestone into marble and rubies grew inside it.
 -120 radio|A clock inside a crystal|A crystal forming today can trap radioactive uranium. By now roughly one in nine of its uranium-235 atoms would have decayed. The lead left behind could give away the crystal’s age.
 -120 ar|A chain without a seam|Two continents can meet and weld together. Long after the ocean between them has vanished, fragments of its floor can still turn up high in a mountain range.
+-120 salt2|A sea written in salt|A white seam in a mountainside could mark the floor of a vanished sea. When the Mediterranean partly dried up about six million years ago, it left immense beds of salt.
 -125 al|A fossil of a pigeon|A pigeon buried in lake mud today could be as old to a future fossil hunter as Microraptor is to us. That dinosaur had flight feathers on all four limbs.
+-125 zirc|A grain older than the map|A tiny zircon washed out to sea today might survive another 125 million years without losing its age. Grains in Western Australia already date back 4.4 billion years.
 -130 sea|A record in two halves|New crust on either side of an ocean ridge records the same magnetic reversals. Even if one half disappears into a trench, the other could preserve the story.
 -135 ar|A moving boundary|Plates can change direction. Just one degree of difference in the course of a [km:6000] journey puts the two possible endpoints more than [km:100] apart.
 -135 pre|A changing orbit|Earth’s path around the Sun slowly changes from almost circular to slightly oval and back. About 1,350 cycles of that length would fit into this much time at today’s pace.
+-135 sierra|A cliff beneath a volcano|Look beneath a volcano today and you might find a future cliff cooling underground. Yosemite’s granite walls began as magma long before erosion stripped away the rocks above.
 -140 cre|An age of flowers|This span reaches back to the early history of flowering plants when measured backwards. It took less time than this for flowers to spread across most of Earth’s land.
+-140 rainforest|A forest of crystal|A tree trunk buried today could still show its growth rings here. As mineral-rich water seeps through the wood, crystals can take the place of individual cells.
 -145 jur|A whole Cretaceous|The Cretaceous lasted nearly 80 million years. Between our time and this map there’s room for almost two periods that long.
 -150 a|An ancient bird|To a fossil hunter at this date, the birds alive today would be as old as Archaeopteryx is to us. Its feathers survive in fine limestone in Bavaria.
+-150 tide2|An Atlantic high tide|In one model, a narrowing Atlantic reaches just the right width to amplify the tides around now. Water surging back across the basin gets another push from the Moon at just the right moment.
 -155 ecli|A shrinking eclipse|As the Moon drifts farther away, it covers less of the Sun during an eclipse. Total eclipses should still be possible here, but one day the Moon will look too small even at its closest.
 -155 ar|A basin without an outlet|A mountain range can cut a river off from the sea. Water trapped inland may evaporate, leaving salt behind in the middle of a continent.
+-155 coal|A swamp under pressure|A peat bog growing today could be a seam of coal by now. Under a deep blanket of sediment, heat and pressure slowly transform the buried plants.
 -160 ar|A slow crossing|At [cmYr:5], a piece of seabed could travel about [km:8000] in this span. It might finish its journey bending down into a deep ocean trench.
+-160 mil|A thousand crossings|A beam of light could cross the distance from Earth to the Large Magellanic Cloud about a thousand times in this span. The dwarf galaxy is one of our nearest neighbours.
 -165 nept|A million New Years|Neptune takes about 165 Earth years to go around the Sun. While Earth completes 165 million laps, Neptune would just be finishing its millionth.
+-165 storm|A ripple frozen in time|A wave washing over sand today could leave ripples that outlast the ocean itself. Buried beneath another layer of sediment, the pattern can survive as sandstone.
 -170 ar|An island joins the mainland|An island riding a sinking plate can be scraped off against a continent. Its volcanic rocks could end up far inland.
 -170 crater|A missing crater|An asteroid that hit the deep ocean today might leave no crater for a future geologist to find. The stretch of seabed it struck could have sunk beneath another plate by now.
+-170 soma|An ocean squeezed shut|In one scenario the Horn of Africa meets India first. The rest of the coast swings in behind it like a closing door, squeezing out the last stretch of ocean between them around now.
 -175 sea|A second Atlantic|The central Atlantic was young about this far in the past. A crack in a continent today could have time to grow into an ocean of its own.
+-175 shark|A forest above a cave|Rain falling on a future forest could carve passages through the sea floor of our time. Slightly acidic water eats away at limestone, leaving the shells of sea creatures in cave walls.
 -180 sc|A choice of oceans|Which ocean will shrink as the continents draw together? Different models give different answers because a new chain of deep trenches could change the direction of travel.
+-180 isost|A mountain that grows back|As rivers carry away rock, the crust beneath a mountain range can rise. Like a ship being unloaded, the land floats a little higher as it gets lighter.
 -185 jur|A disappearing archive|Almost all the seabed from the early Jurassic has disappeared. Much of the ocean floor on a modern globe could meet the same fate by this date.
+-185 glass|Glass falling from the sky|A thin layer of glass beads could give away the site of a distant disaster. When an asteroid melts rock, droplets can fly far beyond the crater and cool in midair.
 -190 ams|Across the Pacific|In one model, the Pacific keeps shrinking until the Americas meet Asia. The ground beneath the ocean sinks into trenches along its edges.
 -190 moon|A coastline moves the Moon|The tides that slow Earth’s spin also push the Moon away. As continents drift, oceans change shape and the strength of that tidal braking can change with them.
+-190 zion|A wind you can still read|A geologist here might work out which way the wind blew across a desert today. As a dune advances, sand slips down its sheltered side and leaves sloping layers in the rock.
 -195 ex|Time for a new world|An equal journey backwards lands in the early Jurassic. Everything from the rise of giant dinosaurs to the first human footprints fits into the interval between then and now.
 -200 sc|A continent near the pole|One possible future gathers continents near the North Pole. Snow on a vast northern landmass could reflect enough sunlight to cool the planet.
+-200 soma|Meet the Somalayas|In a different model, a collision between Somalia and India has built a mountain range along India’s western edge by now. The team named the range the Somalayas.
 -205 te|A supercontinent’s lifetime|Pangaea was already starting to break apart about this far in the past. The Atlantic we know today has taken less than this span to grow.
+-205 blue|A diamond’s ocean blue|The blue in a future diamond might come from seawater today. One theory traces the colour to boron carried deep into Earth by a sinking ocean plate.
 -210 olym|Why Mars has a giant|A moving plate carries Hawaii’s volcanoes away from their source of lava. On Mars the crust can sit over one source for ages, building a single mountain like Olympus Mons.
 -210 ar|Seashells on a summit|When an ocean closes, some of its sediment can be squeezed between the colliding continents. Marine shells in the mountains could mark a vanished sea.
 -215 sea|A new ocean floor|Most ocean crust is younger than the interval shown here. A future map of the seabed might have very little rock in common with one made today.
+-215 din|Scars that fade|At today’s estimated rate, more than 10,000 asteroids about [m:140] wide could hit Earth in this span. Rain, ice and moving plates would erase many of the scars.
 -220 tr|A riverbank in stone|This far back in time, crocodile relatives prowled the rivers of Arizona. A fossil from a river flowing today could be just as old to someone studying it here.
+-220 riftfail|The ocean that never was|Even a crack running across a continent can stop growing. A billion years ago North America began to split near Lake Superior. The two sides are still joined today.
 -225 sunlit|A brighter Sun|Even if Earth followed exactly the same orbit, it would receive more sunlight by now. As hydrogen turns to helium in the Sun’s core, its energy output slowly rises, by roughly 2% over this span.
 -230 gal|One galactic year|Earth has had time to circle the Sun 230 million times. In all those years, the Sun itself could have completed just one trip around the centre of the Milky Way.
 -230 sc|Land around the equator|In a scenario called Aurica, much of the world’s land gathers around the equator. A journey through the tropics could cross the heart of a supercontinent.
+-230 ap|A mountain split in two|When a continent splits, it can tear an old mountain belt in two. A geologist on one shore of a future ocean might find the missing half on the other side.
 -235 tri|A very long reign|This span is longer than the entire history of the non-avian dinosaurs. They appeared around 230 million years ago and vanished 66 million years ago.
+-235 oklo|An ancient reactor|Could a geologist still recognise a nuclear reactor from our time? In Gabon, altered uranium has given away the site of a natural chain reaction nearly two billion years old.
 -240 ams|The last of the Pacific?|If the Pacific closes, fragments of its islands might end up inside a new continent. Researchers call one version of that continent Amasia.
 -245 sc|A choice of climates|A supercontinent near the equator would absorb more direct sunlight than one near a pole. Its latitude alone could change the climate of the whole planet.
+-245 diamonds|A passenger from below|A diamond forming deep inside Earth might trap a tiny piece of the surrounding rock. If an eruption carries it to the surface, the crystal could deliver a sample of the mantle to a future geologist.
 -250 hot|Heat in the interior|One climate simulation brings the continents together under a brighter Sun. Far from the cooling influence of the sea, much of the interior could become too hot for most mammals.
 -250 bass|After the Seven Sisters|About 150 million years ago, the stars of the Seven Sisters had yet to form. By this point in the future the cluster may have scattered, its stars going their separate ways.
+-250 tide2|A quiet ocean|As continents gather into one great landmass, the oceans can lose the shapes that amplify tides. In one simulation of the supercontinent Aurica, most shores would see much smaller tides than today.
 
 References
 a https://www.nhm.ac.uk/discover/dino-directory/Archaeopteryx.html
@@ -168,13 +208,16 @@ al https://www.amnh.org/explore/news-blogs/microraptor-gui-four-winged-dinosaur
 amo https://www.nhm.ac.uk/our-science/research/projects/trilobites.html
 ams https://www.curtin.edu.au/news/media-release/pacific-ocean-set-to-make-way-for-worlds-next-supercontinent/?_rt=NzM2fDc0fHdhIDA4MjEgMTMwNSAwNDAwIGFmdGVyIHNlcnZpY2UgdGhlcm1vIHNjaWVudGlmaWMgbml0b24gaGFuZGhlbGQgeHJmIGFuYWx5emVyIHRlcnBlcmNheWEgZG9uZ2dhbGEgc3VsYXdlc2kgdGVuZ2FoICBbW3RpZ2EgcGlsbGFyXV18MTc5NDMxODM2Nw&_rt_nonce=27c9cb42d2
 antar https://www.usgs.gov/faqs/how-would-sea-level-change-if-all-glaciers-melted?page=1
+ap https://www.nps.gov/subjects/fossils/supercontinent-pangea.htm
 ar https://pubs.usgs.gov/gip/dynamic/understanding.html
 arch https://www.nature.com/articles/19516
 ast https://science.nasa.gov/solar-system/asteroids/facts/
 au https://www.ga.gov.au/scientific-topics/positioning-navigation/positioning-australia/geodesy
 bass https://nightsky.jpl.nasa.gov/media/documents/resources/DiscoveryMarch.pdf#page=2
+blue https://carnegiescience.edu/sites/carnegiescience.edu/files/NLFallWin18-19LayoutsRevProofsFromDigilinkForWeb10-30-18.pdf#page=6
 bra https://www.bgs.ac.uk/discovering-geology/fossils-and-geological-time/brachiopods/
 bur https://www.gov.nl.ca/mca/r-fhe/
+c14 https://pubs.usgs.gov/of/1986/0110/report.pdf#page=49
 ca https://burgess-shale.rom.on.ca/science/the-burgess-shale/the-fossils/ecological-significance/
 cal https://burgess-shale.rom.on.ca/phylas/panathropoda/
 cb https://home.nps.gov/articles/000/cambrian-period.htm
@@ -182,13 +225,16 @@ cc https://www.nps.gov/subjects/fossils/plant-fossils.htm
 ch https://www.nhm.ac.uk/discover/what-is-an-ammonite.html
 chaos https://pmc.ncbi.nlm.nih.gov/articles/PMC12906342/
 co https://home.nps.gov/articles/000/mississippian-period.htm
+coal https://www.usgs.gov/faqs/what-coal
 cot https://www.bgs.ac.uk/discovering-geology/fossils-and-geological-time/fish/
 crater https://science.nasa.gov/earth/earth-observatory/fresh-craters-on-the-moon-and-earth-39769/
 cre https://home.nps.gov/articles/000/cretaceous-period.htm
 dd https://home.nps.gov/articles/000/devonian-period.htm
 deim https://science.nasa.gov/mars/moons/
 di https://www.nhm.ac.uk/discover/prehistoric-fish-timeline.html
+diamonds https://www.gia.edu/gems-gemology/winter-2018-how-do-diamonds-form-in-the-deep-earth
 dime https://repository.si.edu/bitstream/handle/10088/111643/SUES_ELS_SYNAPSIDA_2020.pdf?isAllowed=y&sequence=1#page=3
+din https://science.nasa.gov/solar-system/asteroids/facts/
 dino2 https://science.nasa.gov/missions/hubble/hubbles-galaxy-full-of-cosmic-lighthouses/
 duc https://www.dudley.gov.uk/residents/environment/countryside-in-dudley/nature-reserves/wrens-nest-national-nature-reserve/fossils
 eaf https://science.nasa.gov/earth/earth-observatory/lava-around-lake-afrera-84081/
@@ -200,11 +246,18 @@ fly https://www.amnh.org/explore/ology/ology-cards/266-pterosaurs
 fos https://le.ac.uk/news/2018/december/12-chickens-to-mark-anthropocene
 ga https://www.nasa.gov/universe/the-remarkable-remains-of-a-recent-supernova/
 gal https://science.nasa.gov/solar-system/solar-system-facts/
+gibr https://idl.ciencias.ulisboa.pt/instituto-dom-luiz-news/how-do-oceans-start-to-close-new-study-suggests-the-atlantic-may-soon-enter-its-declining-phase
+glass https://ntrs.nasa.gov/citations/19940007689
 gr https://www.bgs.ac.uk/discovering-geology/fossils-and-geological-time/graptolites/
+grand https://home.nps.gov/articles/000/grcatime-missing-time.htm
 grt https://www.bgs.ac.uk/discovering-geology/fossils-and-geological-time/plants-2/
+gulf https://www.usgs.gov/publications/origin-gulf-california
 hot https://www.paleo.bristol.ac.uk/ummodel/scripts/papers/Farnsworth_PU_etal_2023.html
 hs https://archive.news.ufl.edu/articles/2012/02/earliest-horses-show-past-global-warming-affected-body-size-of-mammals.html
 impact https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html
+ip https://pubs.usgs.gov/gip/19/downloads/gip19.pdf#page=164
+isle https://www.usgs.gov/observatories/hvo/evolution-hawaiian-volcanoes
+isost https://www.nps.gov/grca/learn/nature/grca-geology.htm
 j https://home.nps.gov/dino/learn/nature/morrison-formation.htm
 ju https://www.nps.gov/cany/learn/nature/navajo.htm
 jur https://home.nps.gov/articles/000/jurassic-period.htm
@@ -213,36 +266,57 @@ l https://www.fieldmuseum.org/about/press/fossil-dental-exams-reveal-how-tusks-f
 la https://www.usgs.gov/faqs/will-california-eventually-fall-ocean
 li https://www.amnh.org/exhibitions/dinosaurs-ancient-fossils/liaoning-diorama/the-liaoning-forest
 lil https://www.nps.gov/articles/000/mississippian-period.htm
+mag https://www.usgs.gov/faqs/it-true-earths-magnetic-field-occasionally-reverses-its-polarity?items_per_page=6&page=0&tltagv_gid=466
+marsrock https://astrobiology.nasa.gov/news/check-type-arctic-antarctic-mars/
 me https://www.smithsonianmag.com/smart-news/oldest-ever-python-fossil-found-europe-180976649/
 mi https://www.floridamuseum.ufl.edu/fossil-horses/time-scales/miocene/
+mil https://science.nasa.gov/earth/earth-observatory/the-galaxy-next-door/
 mo https://www.nhm.ac.uk/discover/what-is-a-mosasaur.html
 mol https://www.amnh.org/research/paleontology/invertebrate/trilobites
 moon https://ilrs.gsfc.nasa.gov/science/scienceContributions/lunar.html
 nept https://science.nasa.gov/neptune/neptune-facts/
 nest https://www.amnh.org/content/download/130949/2200080/file/dinosaurs-among-us-educators-guide.pdf#page=3
+oklo https://inis.iaea.org/records/fbaf2-14e75
 ol https://www.nps.gov/articles/000/oreodont.htm
 olym https://science.nasa.gov/resource/mars-in-a-minute-how-did-mars-get-such-enormous-mountains/
 oo https://www.nps.gov/articles/000/ordovician-period.htm
+pal https://www.nps.gov/flfo/learn/nature/microscopic-timecapsules.htm
 pc https://home.nps.gov/articles/000/pennsylvanian-period.htm
+petr https://www.nps.gov/teachers/classrooms/a-fossil-s-journey.htm
 pp https://www.nps.gov/articles/000/permian-period.htm
 pre https://appliedsciences.nasa.gov/sites/default/files/2021-11/Climate_Part1_Edited_JO_SM.pdf#page=21
 prim https://news.utexas.edu/2011/05/16/anthropologist-discovers-new-fossil-primate-species-in-west-texas/
 radio https://pubs.usgs.gov/gip/70039221/report.pdf#page=15
+rainforest https://www.nps.gov/pefo/learn/nature/petrified-wood.htm
 rhyn https://elginmuseum.org.uk/l/wp-content/uploads/2023/05/Case-11_The_Rhynie_Chert_2023_text.pdf#page=1
+riftfail https://www.nps.gov/articles/parkscience32_1_19-29_stein_et_al_3817.htm
 ring https://www.nasa.gov/news-release/nasa-research-reveals-saturn-is-losing-its-rings-at-worst-case-scenario-rate/
 riv https://repository.si.edu/items/7fbd0313-fb39-4cf1-8efe-2938a553118f
 rot https://science.nasa.gov/learn/basics-of-space-flight/chapter2-1/
+ruby https://hongkong.gia.edu/gia-news-research-expedition-to-the-valley-of-rubies-part-1
 rud https://www2.bgs.ac.uk/mendips/AncientEnv/Carboniferous.html
+salt2 https://www.egu.eu/media/filer_public/b6/68/b668ade9-0314-4971-b879-953d7c6ebdf1/gift_brochure_2017.pdf#page=35
 sc https://www.giss.nasa.gov/research/features/202111_supercontinents/
 sea https://pubs.usgs.gov/cp/41/report.pdf#page=11
 sed https://www.nps.gov/grca/learn/nature/grca-geology.htm
 sh https://www.nature.com/articles/s41598-017-15089-y.pdf#page=1
+shark https://www.nps.gov/maca/learn/nature/fossils.htm
 si https://museum.wales/blog/1265/Terror-of-the-Silurian-Seas/
+sierra https://www.nps.gov/yose/learn/nature/geology.htm
 sil https://www.nps.gov/articles/000/silurian-period.htm?theme=Service
+soma https://ajsonline.org/article/65821.pdf#page=53
 star https://www.esa.int/articles/about-us/directorates/science/gaia/how-does-gaia-study-the-milky-way
+storm https://home.nps.gov/teachers/classrooms/a-fossil-s-journey.htm
 sunlit https://www.uc.edu/content/dam/refresh/cont-ed-62/olli/olli_docs/fate-of-the-sun.pdf#page=7
+super2 https://research-information.bris.ac.uk/ws/files/135848491/freqMag6b.pdf#page=2
 te https://www.usgs.gov/faqs/what-was-pangea?items_per_page=6&page=1
+teph https://www.usgs.gov/publications/geochemical-fingerprinting-wilson-creek-formation-tephra-layers-mono-basin-california
 ticks https://eclipse.gsfc.nasa.gov/SEcat5/secular.html
+tide2 https://research.bangor.ac.uk/files/20286424/Green_et_al_Future_Tides_R2.pdf#page=3
 tr https://www.nps.gov/pefo/learn/pseudosuchians.htm
 tri https://www.nps.gov/articles/000/triassic-period.htm
 tri2 https://www.amnh.org/explore/ology/ology-cards/037-trilobites
+vela https://www.esa.int/nl/articles/about-us/directorates/science/gaia/close-encounters-of-the-stellar-kind
+wind https://le.ac.uk/news/2025/march/wind-turbine-remains-surprising-fossils-palaeontology
+zion https://www.nps.gov/zion/learn/nature/navajo.htm
+zirc https://www.usgs.gov/media/images/jack-hills-conglomerate-western-australia
