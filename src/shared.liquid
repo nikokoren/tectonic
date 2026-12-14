@@ -58,6 +58,14 @@
  .tectonic-quadrant .tectonic-story {margin-top:2px;padding-top:2px;}
  .tectonic-quadrant .tectonic-note:not(:empty) {margin-top:0;}
 }
+@container (orientation: portrait) and (max-width: 520px) {
+ .tectonic-frame:not(.tectonic-full) .tectonic-copy {row-gap:0;}
+ .tectonic-frame:not(.tectonic-full) .tectonic-copy>div:first-child {display:contents;}
+ .tectonic-frame:not(.tectonic-full) :is(.tectonic-direction,.tectonic-period) {grid-column:1/-1;}
+}
+@container (max-width: 430px) and (max-height: 200px) and (orientation: landscape) {
+ .tectonic-quadrant .tectonic-age {margin-block:-3px;}
+}
 </style>
 <script src="https://tectonic-time-machine.pages.dev/atlas/v1/render-v2.js?v=future-stories-1"></script>
 <div class="tectonic-panel" data-coordinates="{{ fields.lat_lon | strip | escape }}" data-lat="{{ fields.latitude | default: '48.1374' | escape }}" data-lon="{{ fields.longitude | default: '11.5755' | escape }}"
