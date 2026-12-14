@@ -50,7 +50,7 @@ The build pins and verifies the two upstream archive checksums. The source of pl
 
 For Cloudflare Pages, select `nikokoren/tectonic`, production branch `main`, no framework, no build command and output directory `public`. The built files are checked in. Pages can deploy the directory on each push. See the [Cloudflare setup guide](https://developers.cloudflare.com/pages/get-started/git-integration/).
 
-The runtime entry is `/atlas/v1/client.mjs` and the machine-readable catalogue is `/atlas/v1/manifest.json`. Include a credits link in the recipe listing. [Dataset credits](credits.txt)
+The runtime entry is `/atlas/v1/client.mjs` and the machine-readable catalogue is `/atlas/v1/manifest.json`. Keep the map credits directly in the recipe About section, with links to the datasets and their license. [Dataset credits](credits.txt)
 
 
 ## Future land

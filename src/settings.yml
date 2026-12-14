@@ -94,7 +94,11 @@ custom_fields:
     When the trail runs out, the journey turns around. You’ll pass through the present,
     explore one possible future and loop back again. How far you travel depends on where you start.
     <br><br>
-    Maps adapted from PALEOMAP. <a href="https://github.com/nikokoren/tectonic/blob/main/atlas/credits.txt" class="underline">Map credits</a>.
-  github_url: https://github.com/nikokoren/tectonic
+    <strong>Map credits</strong><br>
+    Maps adapted from A. T. Kocsis and C. R. Scotese’s <a href="https://doi.org/10.5281/zenodo.7994000" class="underline">PALEOMAP coastlines and plate model</a>
+    and C. R. Scotese and N. M. Wright’s <a href="https://doi.org/10.5281/zenodo.5460860" class="underline">elevation models</a>.
+    Future maps move modern land along one possible set of plate paths.
+    City coordinates from <a href="https://www.geonames.org/" class="underline">GeoNames</a>.
+    All three datasets are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" class="underline">CC BY 4.0</a>.
   email_address: isarworks@gmail.com
   category: "education,discovery"
