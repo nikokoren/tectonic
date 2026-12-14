@@ -17,6 +17,11 @@
 .tectonic-copy .label,.tectonic-copy .value,.tectonic-copy .title,.tectonic-copy .description { display:block; white-space:normal; overflow-wrap:anywhere; }
 .tectonic-story {border-top:2px solid;margin-top:.5em;padding-top:.45em;}
 .tectonic-copy .tectonic-direction:empty,.tectonic-copy .tectonic-unit:empty {display:none;}
+@container (orientation: landscape) {
+ .tectonic-full .tectonic-time {display:flex;align-items:last baseline;gap:.45em;}
+ .tectonic-full .tectonic-age {flex:none;}
+ .tectonic-full .tectonic-unit {text-wrap:balance;}
+}
 .tectonic-head {margin-bottom:.24em;}
 .tectonic-note:not(:empty) {margin-top:.35em;}
 @container (max-aspect-ratio: 1.4/1) {
@@ -60,7 +65,7 @@
  data-units="{{ fields.units | downcase | escape }}" data-grid="{{ fields.show_grid | downcase | escape }}" data-equator="{{ fields.show_equator | downcase | escape }}"
  data-legend="{{ fields.globe_legend | downcase | escape }}" data-continents="{{ fields.continent_labels | downcase | escape }}" data-start="{{ fields.start_date | escape }}" data-offset="{{ trmnl.user.utc_offset | default: 0 | escape }}">
  <div class="tectonic-map"><div class="tectonic-stack"><canvas class="tectonic-globe" aria-label="Reconstructed globe"></canvas><div class="tectonic-key description" aria-label="Globe legend" hidden><span><canvas width="12" height="8" aria-hidden="true"></canvas>Land</span><span><canvas width="12" height="8" aria-hidden="true"></canvas>Shelf</span><span><canvas width="12" height="8" aria-hidden="true"></canvas>Deep ocean</span></div></div></div>
- <div class="tectonic-copy"><div><div class="tectonic-direction label"></div><div class="tectonic-period label"></div><div class="tectonic-age value"></div><div class="tectonic-unit label"></div></div>
+ <div class="tectonic-copy"><div><div class="tectonic-direction label"></div><div class="tectonic-period label"></div><div class="tectonic-time"><div class="tectonic-age value"></div><div class="tectonic-unit label"></div></div></div>
  <div class="tectonic-story"><div class="tectonic-head title"></div><div class="tectonic-body description">Loading the atlas…</div><div class="tectonic-note description"></div></div></div>
 </div>
 <script>
@@ -805,6 +810,13 @@
    field('note').textContent=s.geography.kind==='scenario-land'?'Modern land moved by the plate model':s.geography.kind==='elevation-estimate'?'Land estimated from elevation':s.geography.kind==='position-only'?'Position only':'';
    const paint=()=>draw(s,route.steps.slice(0,i+1),visibleLabels(s.geography,s.lat,s.lon),tex);
    function fit() {
+     if(panel.parentElement.classList.contains('tectonic-full')) {
+       const period=field('period').classList, wide=panel.clientWidth>panel.clientHeight;
+       period.toggle('label--base',!wide);
+       period.toggle('lg:label--large',!wide);
+       period.toggle('label--large',wide);
+       period.toggle('lg:label--xlarge',wide);
+     }
      const body=field('body'), preferred=sizes[2].split(' ');
      body.classList.remove('description--large','description--base');
      body.classList.add(...preferred);
