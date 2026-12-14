@@ -26,3 +26,9 @@ The tide examples at 50, 100, 150 and 250 Myr use [an ocean simulation for Auric
 | 225 | Rough solar brightening of 1% per 100 million years | Around 2% |
 
 Measurement and rate uncertainties grow with the extrapolation. Source keys in [the caption file](rotation.txt) identify background references. The Mars comparison also uses [NASA’s Martian day length](https://science.nasa.gov/mars/facts/). Five million years separate frames. A story may explain what could have happened anywhere within the intervening span.
+
+## Selection and review
+
+The [future review table](future.tsv) lists all 150 base captions in metric and imperial units. It uses Munich coordinates with local overrides removed to show exactly three visits per age. Regenerate it with `node trials/future.mjs > docs/future.tsv` after rebuilding the rotation. The full units audit also includes local events.
+
+One-way Future follows the first outbound continuous visit at each interior stop. An eligible local event wins on that first visit. The one-way endpoint still explains why travel ends. Future dates use a separate mixing step before the shuffle so that neighbouring ages do not tend to promote the same slot. Upgrading from v16 changes the order of some future visits. No visit history is stored.

@@ -516,8 +516,15 @@
      }
      if(!pool.length)return stop;
      // Keep the first local encounter. Shuffle the rest once per location and date.
-     if(continuous) {
+     if(continuous || future) {
        let seed=Math.imul(Math.round(lat*1e5),73856093)^Math.imul(Math.round(lon*1e5),19349663)^(future?-stop.age:stop.age);
+       // Mix nearby future ages before shuffling so adjacent dates do not favour
+       // the same slot. Preserve the existing order on the past leg.
+       if(future){
+         seed=Math.imul(seed^(seed>>>16),0x85ebca6b);
+         seed=Math.imul(seed^(seed>>>13),0xc2b2ae35);
+         seed^=seed>>>16;
+       }
        const first=Number(local);
        for(let i=pool.length-1;i>first;i--) {
          seed=(Math.imul(seed,1664525)+1013904223)>>>0;
