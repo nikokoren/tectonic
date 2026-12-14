@@ -37,7 +37,7 @@ custom_fields:
   options:
   - Metric: metric
   - Imperial: imperial
-  description: Choose kilometres and metres or miles and feet for measurements in stories.
+  description: Choose kilometers and meters or miles and feet for measurements in stories.
 - keyname: trail
   name: Show trail
   field_type: boolean
@@ -55,7 +55,7 @@ custom_fields:
   field_type: boolean
   group: Display
   default: false
-  description: Add names to visible landmasses when you want help recognising ancient geography.
+  description: Add names to visible landmasses when you want help recognizing ancient geography.
 - keyname: show_grid
   name: Latitude and longitude lines
   field_type: boolean

@@ -32,7 +32,7 @@ Southern Australia and Antarctica are pulling apart. In the valley opening betwe
 
 ## 110 million years ago · The last meal of a dinosaur
 
-An armoured dinosaur in what is now Alberta feeds on ferns. After it dies, its body washes out to sea and sinks into the mud. Inside its fossil, the leaves of its last meal are still recognisable.
+An armored dinosaur in what is now Alberta feeds on ferns. After it dies, its body washes out to sea and sinks into the mud. Inside its fossil, the leaves of its last meal are still recognizable.
 
 [news.usask.ca](https://news.usask.ca/articles/research/2020/western-canadian-scientists-discover-what-an-armoured-dinosaur-ate-for-its-last-meal.php)
 
@@ -98,7 +98,7 @@ Plateosaurus walks on dry land where the North Sea will one day lie. A drill dee
 
 ## 225 million years ago · A second set of teeth
 
-In what is now Brazil, a tiny animal called Brasilodon grows a second set of teeth. Fossil jaws suggest it replaces its teeth just once, much as we lose our milk teeth and grow a permanent set.
+In what is now Brazil, a tiny animal called Brasilodon grows a second set of teeth. Fossil jaws suggest it replaces its teeth just once, much as we lose our baby teeth and grow a permanent set.
 
 [www.nhm.ac.uk](https://www.nhm.ac.uk/press-office/press-releases/earliest-known-mammal-is-identified-using-fossil-tooth-records.html)
 
@@ -116,7 +116,7 @@ A tree called Glossopteris grows across the southern reaches of Gondwana. Its di
 
 ## 270 million years ago · A spiral of teeth
 
-In the sea over what is now Idaho, a relative of sharks carries a spiral of teeth. For more than a century, nobody could tell where it fitted. A scan of a fossil skull finally revealed the spiral inside the lower jaw.
+In the sea over what is now Idaho, a relative of sharks carries a spiral of teeth. For more than a century, nobody could tell where it fit. A scan of a fossil skull finally revealed the spiral inside the lower jaw.
 
 [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC3639784/) · [www.isu.edu](https://www.isu.edu/news/2013-spring/idaho-state-university-researchers-solve-mysteries-of-ancient-shark-w-spiral-toothed-jaw-results-published-in-royal-societys-journal-biology-letters.html)
 
@@ -164,7 +164,7 @@ Corals grow in the warm shallows of Scotland, and sharks swim above them. Scotla
 
 ## 360 million years ago · When small fish thrive
 
-Within about a million years, an extinction will sweep away many of the largest fish in the oceans. For tens of millions of years afterwards, the seas will belong mostly to fish the size of sardines.
+Within about a million years, an extinction will sweep away many of the largest fish in the oceans. For tens of millions of years afterward, the seas will belong mostly to fish the size of sardines.
 
 [penntoday.upenn.edu](https://penntoday.upenn.edu/news/ancient-mass-extinction-led-dominance-tiny-fish-penn-paleontologist-shows)
 
@@ -176,7 +176,7 @@ For millions of years, great banks of sponges and corals have sheltered life in 
 
 ## 380 million years ago · A fish and her unborn young
 
-An armoured fish swims over a reef in what is now Western Australia. Inside her fossil, researchers found a tiny embryo still attached by an umbilical cord. Fish were giving birth to live young long before mammals existed.
+An armored fish swims over a reef in what is now Western Australia. Inside her fossil, researchers found a tiny embryo still attached by an umbilical cord. Fish were giving birth to live young long before mammals existed.
 
 [visit.museum.wa.gov.au](https://visit.museum.wa.gov.au/learn/news-stories/caught-act-sex-and-fossil-record)
 
@@ -224,7 +224,7 @@ A warm, shallow sea covers Ohio. Trilobites scuttle across the bottom and curl i
 
 ## 475 million years ago · Trilobites in single file
 
-Some trilobites appear to travel in single file. In Morocco, a seabed buried about five million years before this scene preserves entire queues of them, each animal within a spine’s reach of its neighbour.
+Some trilobites appear to travel in single file. In Morocco, a seabed buried about five million years before this scene preserves entire queues of them, each animal within a spine’s reach of its neighbor.
 
 [www.nature.com](https://www.nature.com/articles/s41598-019-51012-3.pdf#page=3)
 
@@ -248,7 +248,7 @@ Trilobites cover the muddy floor of a sea in what is now Utah. The mud will hard
 
 ## 510 million years ago · Five eyes and a trunk
 
-In the sea over what will become the Canadian Rockies, Opabinia searches the bottom with five eyes. A flexible trunk tipped with a pair of claws reaches out in front. Its mouth, oddly enough, faces backwards.
+In the sea over what will become the Canadian Rockies, Opabinia searches the bottom with five eyes. A flexible trunk tipped with a pair of claws reaches out in front. Its mouth, oddly enough, faces backward.
 
 [burgess-shale.rom.on.ca](https://burgess-shale.rom.on.ca/fossils/opabinia-regalis/) · [parks.canada.ca](https://parks.canada.ca/pn-np/bc/kootenay/gestion-mgmt/plandirecteur-mgmtplan/~/media/91e3caa0e19b40dbb2a56f26b53ba99f.ashx#page=26)
 

@@ -28,8 +28,9 @@ function check(source,story){
   for(const [system,{title,body}] of Object.entries({metric,imperial})){
     count++;
     const text=title+' '+body;
+    assert.doesNotMatch(text,/\b\w*(?:metres?|colour|armour|neighbour|centre|recognis|travell|magnetised|palaeontolog|sabre|spiralling|towards)\w*\b/i);
     assert.doesNotMatch(text,/undefined|NaN|\[|about about|roughly about|within about/);
-    if(system==='imperial')assert.doesNotMatch(text,/\bkm\b|\b\w*metres?\b/i);
+    if(system==='imperial')assert.doesNotMatch(text,/\bkm\b|\b(?:kilo|centi|milli)?met(?:re|er)s?\b/i);
     else assert.doesNotMatch(text,/\bmiles?\b|\bfeet\b|\binch(es)?\b/i);
     // Actual fit depends on wrapping, notes and framework sizes. See docs/caption-fit.md.
     assert.doesNotMatch(text,/our first jump|since our last stop|at this stop|by this stop|we’ve travelled back/i);
