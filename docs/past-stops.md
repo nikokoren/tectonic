@@ -6,9 +6,9 @@ The recipe uses these stories for ordinary map positions, shore changes and simp
 
 Edit this file, run `node trials/past-stops.mjs --write`, then run `node trials/units.mjs > docs/units.tsv` and `node trials/continuous.mjs`. Measurements such as `[m:2]` use the units setting.
 
-## 25 million years ago · A rhino in the treetops
+## 25 million years ago · A rustle in the treetops
 
-High in the canopy of an Asian forest, something is stripping the branches of their leaves. It is a giant rhinoceros. A skull found in China’s Gansu province belongs to one of the largest mammals ever to walk on land.
+High in the forest canopy, something is stripping leaves from the branches. Below, almost hidden by the trees, stands a giant rhinoceros. A skull found in China hints at the extraordinary size of this animal.
 
 [english.cas.cn](https://english.cas.cn/newsroom/cas_media/202107/t20210702_273339.shtml)
 
@@ -20,7 +20,7 @@ Whales swim where the Egyptian desert now stretches to the horizon. Their hind l
 
 ## 75 million years ago · A river full of dinosaurs
 
-Rivers wind across a coastal plain in what is now Alberta. When dinosaurs die here, sand and mud bury their bones. In Canada’s Dinosaur Provincial Park, erosion is uncovering the remains of that vanished coast.
+Rivers winding across a coastal plain in what is now Alberta bury dinosaur bones in sand and mud. In Canada’s Dinosaur Provincial Park, erosion is slowly uncovering them again.
 
 [parks.canada.ca](https://parks.canada.ca/culture/spm-whs/sites-canada/sec02c)
 
@@ -30,9 +30,9 @@ Southern Australia and Antarctica are pulling apart. In the valley opening betwe
 
 [museum.wa.gov.au](https://museum.wa.gov.au/explore/dinosaur-discovery/polar-dinosaurs/index.html)
 
-## 110 million years ago · The last meal of a dinosaur
+## 110 million years ago · A dinosaur’s last meal
 
-An armored dinosaur in what is now Alberta feeds on ferns. After it dies, its body washes out to sea and sinks into the mud. Inside its fossil, the leaves of its last meal are still recognizable.
+An armored dinosaur grazes on ferns in what is now Alberta. After it dies, its body washes out to sea. Millions of years later, the leaves inside its stomach are still recognizable.
 
 [news.usask.ca](https://news.usask.ca/articles/research/2020/western-canadian-scientists-discover-what-an-armoured-dinosaur-ate-for-its-last-meal.php)
 
@@ -62,7 +62,7 @@ The sea retreats from much of Britain. Where mud once settled on the seabed, ero
 
 ## 155 million years ago · A wall of bones
 
-Rivers cross the floodplains of western North America. Over the next few million years, their sediments will bury the bones of giant dinosaurs. In Utah, more than 1,500 of those bones lie exposed in a single quarry wall.
+Rivers wander across the floodplains of western North America. Over the next few million years, they will bury so many dinosaur bones that a single quarry wall in Utah holds more than 1,500.
 
 [www.nps.gov](https://www.nps.gov/subjects/fossils/the-morrison-formation.htm) · [www.nps.gov](https://www.nps.gov/dino/planyourvisit/quarry-exhibit-hall.htm)
 
@@ -90,9 +90,9 @@ A dinosaur called Lufengosaurus roams what is now China. Deep inside one of its 
 
 [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC5290320/)
 
-## 210 million years ago · A dinosaur beneath the North Sea
+## 210 million years ago · A dinosaur under the sea
 
-Plateosaurus walks on dry land where the North Sea will one day lie. A drill deep beneath the seabed off Norway will bring up a fragment of its bone, the first dinosaur fossil identified in Norwegian territory.
+Plateosaurus walks on dry land where the North Sea will one day lie. The first dinosaur fossil identified in Norwegian territory will come up in a drill core from beneath that very seabed.
 
 [www.guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/706335-deepest-dinosaur-fossil)
 
@@ -102,9 +102,9 @@ In what is now Brazil, a tiny animal called Brasilodon grows a second set of tee
 
 [www.nhm.ac.uk](https://www.nhm.ac.uk/press-office/press-releases/earliest-known-mammal-is-identified-using-fossil-tooth-records.html)
 
-## 245 million years ago · A giant in the Nevada desert
+## 245 million years ago · A giant in the desert
 
-A marine reptile the size of a whale swims in the waters of what is now Nevada. Its skull alone is about [m:2] long. The mountains of the Nevada desert still hold the bones of one of the ocean’s earliest giants.
+In the sea over what is now Nevada swims a reptile as large as a whale. Its skull alone measures about [m:2]. Its bones will come to rest high in the mountains of a desert.
 
 [nhm.org](https://nhm.org/ichthyosaur) · [nhm.org](https://nhm.org/stories/earths-first-giant)
 
@@ -116,7 +116,7 @@ A tree called Glossopteris grows across the southern reaches of Gondwana. Its di
 
 ## 270 million years ago · A spiral of teeth
 
-In the sea over what is now Idaho, a relative of sharks carries a spiral of teeth. For more than a century, nobody could tell where it fit. A scan of a fossil skull finally revealed the spiral inside the lower jaw.
+A relative of the sharks carries a remarkable spiral of teeth. For more than a century, nobody could work out where it fit. A scan of a fossil skull finally revealed the answer, right in the middle of its lower jaw.
 
 [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC3639784/) · [www.isu.edu](https://www.isu.edu/news/2013-spring/idaho-state-university-researchers-solve-mysteries-of-ancient-shark-w-spiral-toothed-jaw-results-published-in-royal-societys-journal-biology-letters.html)
 
@@ -126,9 +126,9 @@ A reptile crosses the sand in what is now Arizona. The footprints outlast the du
 
 [azgs.arizona.edu](https://azgs.arizona.edu/reptile-trackway-permian-sandstone)
 
-## 295 million years ago · A fish waits for rain
+## 295 million years ago · Waiting for rain
 
-A river shrinks in the heat of what is now Ohio, leaving pools cut off from the main channel. As the water dwindles, a lungfish can take refuge in the mud. A large amphibian hunts in the shallows.
+In what is now Ohio, a river dwindles to a scattering of pools. A large amphibian hunts in the shallows. A lungfish, meanwhile, can wait out the dry spell in the mud.
 
 [dam.assets.ohio.gov](https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/geology/LifeInAncientOhio_PosterNarrativeKey_Permian_2024.pdf#page=1)
 
@@ -162,15 +162,15 @@ Corals grow in the warm shallows of Scotland, and sharks swim above them. Scotla
 
 [www.scottishgeologytrust.org](https://www.scottishgeologytrust.org/geology/scotlands-geology/geological-timescale/palaeozoic-era/carboniferous/)
 
-## 360 million years ago · When small fish thrive
+## 360 million years ago · A sea of small fish
 
-Within about a million years, an extinction will sweep away many of the largest fish in the oceans. For tens of millions of years afterward, the seas will belong mostly to fish the size of sardines.
+In about a million years, a mass extinction will sweep away many of the largest fish. For tens of millions of years afterward, most fish in these seas will be no bigger than a sardine.
 
 [penntoday.upenn.edu](https://penntoday.upenn.edu/news/ancient-mass-extinction-led-dominance-tiny-fish-penn-paleontologist-shows)
 
-## 370 million years ago · The collapse of the reefs
+## 370 million years ago · An empty reef
 
-For millions of years, great banks of sponges and corals have sheltered life in shallow seas. A wave of extinctions has devastated the reef builders. Whole communities have lost the structures they once lived in.
+For millions of years, banks of sponges and corals have sheltered animals in the shallows. Now a wave of extinctions has struck the reef builders. As the reefs crumble, their tenants lose their homes.
 
 [home.nps.gov](https://home.nps.gov/subjects/fossils/mass-extinctions-through-geologic-time.htm)
 
@@ -192,9 +192,9 @@ An ocean has closed between Scotland and England. Deep beneath the Scottish hill
 
 [www.nature.scot](https://www.nature.scot/landforms-and-geology/scotlands-rocks-landforms-and-soils/rocks-and-minerals/how-scotlands-geological-foundations-came-together/collision-england)
 
-## 405 million years ago · Many legs on dry land
+## 405 million years ago · Before the forest floor
 
-A millipede makes its way across the ground in what is now Scotland. The earliest forests have yet to spread across the land, but some of the small animals we associate with a forest floor are already here.
+A millipede picks its way across the ground in what is now Scotland. Here is a familiar inhabitant of the forest floor, millions of years before the first great forests.
 
 [science.umd.edu](https://science.umd.edu/entm/shultzlab/opiliomd/papers/MPE05.pdf#page=10)
 
@@ -222,15 +222,15 @@ A warm, shallow sea covers Ohio. Trilobites scuttle across the bottom and curl i
 
 [dam.assets.ohio.gov](https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/geology/OhioOrdovicianSea_StampingActivity_2026.pdf#page=1)
 
-## 475 million years ago · Trilobites in single file
+## 475 million years ago · An orderly procession
 
-Some trilobites appear to travel in single file. In Morocco, a seabed buried about five million years before this scene preserves entire queues of them, each animal within a spine’s reach of its neighbor.
+On a patch of ancient seabed in Morocco, trilobites stand in single file, each within a spine’s reach of its neighbor. They seem to have been traveling together when the mud buried them.
 
 [www.nature.com](https://www.nature.com/articles/s41598-019-51012-3.pdf#page=3)
 
-## 485 million years ago · An ocean full of new arrivals
+## 485 million years ago · An ocean of new arrivals
 
-A remarkable burst of evolution is beginning in the oceans. Over the Ordovician period, the number of known families of marine animals will roughly triple.
+The seas are about to become far more crowded with different forms of life. Over the course of the Ordovician, the number of families of marine animals known from fossils will roughly triple.
 
 [pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/21680422/)
 
@@ -240,9 +240,9 @@ In the shallows of what is now New York State, mats of microbes build rounded mo
 
 [nysm.nysed.gov](https://nysm.nysed.gov/windows-new-york/stromatolite)
 
-## 500 million years ago · A seabed in the Utah desert
+## 500 million years ago · A sea in the Utah desert
 
-Trilobites cover the muddy floor of a sea in what is now Utah. The mud will harden into thin sheets of rock. In the House Range, splitting a slab of Wheeler Shale can reveal the delicate outline of a trilobite in the palm of your hand.
+Trilobites scuttle across the muddy floor of a sea in what is now Utah. Split a thin slab of shale in the House Range today and you may find one resting in the palm of your hand.
 
 [geology.utah.gov](https://geology.utah.gov/map-pub/survey-notes/glad-you-asked/trilobites-and-cambrian-utah/)
 

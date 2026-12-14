@@ -1,90 +1,90 @@
-15 mi|A horse with spare toes|A small horse trots across North America on three toes per foot. Its middle toe carries most of the weight. In modern horses that toe alone carries the hoof.
+15 mi|A horse with three toes|A little horse trots across North America with three toes on each foot. Most of its weight falls on the middle one. In a modern horse, that single toe carries the entire load.
 20 mi|A mouthful of grit|A horse grazing close to the ground picks up dust with every bite. Taller teeth give some Miocene horses a lifetime’s supply of grinding surface.
-25 ol|A face in the Badlands|Herds of stocky mammals called oreodonts roam North America. Their skulls turn up so often in South Dakota that researchers can trace changes in their teeth over time.
-35 ee|An ocean for whales|The ancestors of whales once walked on shore. By now, even giving birth can happen out at sea.
-40 prim|Primates in the north|Primates live in the forests of North America. Fossil teeth from West Texas reveal several species that once lived there.
-45 me|A python in Germany|A snake coils in a forest in what is now Germany. A skeleton from nearby Messel, about 47 million years old, is one of the earliest known pythons.
+25 ol|A face in the Badlands|Stocky mammals called oreodonts roam North America. In the Badlands of South Dakota, their skulls turn up so often that researchers can follow the gradual changes in their teeth.
+35 ee|A life entirely at sea|For the ancestors of whales, a trip ashore was once a simple matter of walking. Their descendants now spend their entire lives at sea. Even their calves are born in the water.
+40 prim|Primates in Texas|Among the branches of a North American forest live some distant relatives of ours. Fossil teeth from West Texas have revealed several kinds of primates.
+45 me|A python in Germany|A snake winds its way through a forest in what is now Germany. A skeleton from Messel, some 47 million years old, belongs to one of the earliest known pythons.
 55 hs|A smaller horse|During a burst of warming around 56 million years ago, early horses in Wyoming shrank over many generations. Their fossil teeth record the change in size.
 65 impact|The layer around the world|The asteroid that struck Mexico a million years ago scattered dust around the globe. A thin layer rich in iridium still marks the impact in rocks on distant continents.
-70 cre|The last ammonites|Ammonites still swim in the oceans in tightly coiled shells. The asteroid impact four million years from now will wipe out the ammonites along with the last non-avian dinosaurs.
+70 cre|The last ammonites|Ammonites still sail through the seas in their tightly coiled shells. In four million years, the asteroid that wipes out the last of the giant dinosaurs will also bring an end to the ammonites.
 75 nest|A dinosaur on the nest|In what is now Mongolia, a dinosaur settles over a ring of eggs. A fossil preserves an adult with its arms spread across the nest like a brooding bird.
-90 mo|Teeth in the roof|A marine reptile opens its jaws in the sea that divides North America. Even the roof of a mosasaur’s mouth carries teeth to grip slippery prey.
+90 mo|A second bite|A fish held in the jaws of a mosasaur has little chance of slipping free. Even the roof of this great marine reptile’s mouth is lined with teeth.
 95 cre|Two North Americas|A sea connects the Arctic to the Gulf of Mexico. From the shores of Kansas, the eastern half of the continent lies beyond the horizon.
-100 cc|A new kind of forest|Look among the ferns and conifers and you can pick out leaves with a branching network of veins. Flowering plants are spreading through the forests.
+100 cc|Among the ferns|Here and there among the ferns and conifers, a leaf shows a delicate network of branching veins. Flowering plants are spreading through the forests.
 105 ch|A shell full of rooms|An ammonite lives in the outermost chamber of its shell. As it grows, it seals off old rooms and uses them to stay afloat.
-110 fly|Wings on one finger|A pterosaur passes overhead. Most of the outer edge of each wing is held out by a single enormously long finger.
-115 li|A lake keeps the feathers|Fine lake mud in northeastern China can preserve more than bones. In rocks from the Early Cretaceous, even the outlines of feathers survive.
+110 fly|One extraordinary finger|A pterosaur glides overhead, its wings stretched taut. Much of the leading edge of each wing is supported by a single, extraordinarily long finger.
+115 li|The outline of a feather|Fine mud settles over the bodies of animals in the lakes of northeastern China. In places it is so fine that even a feather can leave its outline in the rock.
 120 al|Four wings in the trees|Microraptor has long flight feathers on its hind legs as well as its arms. Fossils from China show a small dinosaur with four wings.
 125 li|A forest before apples|Conifers tower over a lake in what is now China. Among the plants below them are some of the earliest flowering plants known from fossils.
-130 cre|A world of cones|A hungry dinosaur has plenty of greenery to choose from. Conifers, cycads and ferns have been feeding plant eaters for millions of years.
+130 cre|A dinosaur’s dinner|To a hungry plant eater, a forest of cycads and conifers offers quite a choice. And down among their roots grows another familiar item on the dinosaur menu, the fern.
 135 ch|Writing on a shell|Break open an ammonite shell and the walls between its chambers trace intricate patterns. Those patterns help geologists tell one species from another.
 140 cre|The missing grassland|Long-necked dinosaurs can feed high in the trees. Down at ankle height the familiar open grasslands of the modern world have yet to appear.
-145 jur|No sudden ending|The Jurassic is giving way to the Cretaceous. Long-necked dinosaurs will keep walking the Earth for nearly another 80 million years.
+145 jur|The end of the Jurassic|The Jurassic is drawing to a close. For the long-necked dinosaurs browsing in the treetops, very little changes. Their kind will be here for nearly another 80 million years.
 150 a|A bird with teeth|In what is now Bavaria, Archaeopteryx spreads its feathered wings. Inside its jaws are rows of small teeth, and a long bony tail trails behind.
-150 j|Giants on a floodplain|Diplodocus and Stegosaurus share the river plains of western North America. Their bones lie together in the rocks of the Morrison Formation.
+150 j|Giants on a floodplain|Along the rivers of western North America, Diplodocus shares its feeding grounds with the much shorter Stegosaurus. Their bones lie together in the rocks of the Morrison Formation.
 155 j|A tail full of spikes|An approaching predator has good reason to keep its distance from Stegosaurus. The plates on its back give way to long spikes at the tip of its tail.
-160 jur|A sky without bats|Pterosaurs soar above the forests. Bats are still more than 100 million years away.
+160 jur|A sky without bats|The wings gliding above this Jurassic forest belong to flying reptiles. More than a hundred million years will pass before a bat takes to the air.
 165 jur|The sea over Britain|Warm seas cover much of what is now Britain. The shells of swimming ammonites will help geologists match layers of rock on opposite sides of the country.
 170 ch|A fossil clock|Ammonite species come and go so quickly that a single distinctive shell can give away the age of an entire bed of rock.
 175 sea|A compass in the lava|As lava cools on the floor of the young Atlantic, magnetic minerals line up with Earth’s field. The ocean floor is recording which way north points.
-180 jur|Hunting from above|Reptiles hunt fish below the waves. Above them, pterosaurs can reach the same shoals from the air.
+180 jur|Danger from both sides|A school of fish near the surface has good reason to scatter. Marine reptiles hunt from below, and from above come the pterosaurs.
 190 ju|A desert in Utah|Enormous dunes roll across the American Southwest. The sloping layers inside them are still visible in the sandstone walls of Utah’s canyons.
-195 ex|Room for the giants|A mass extinction has swept away many of the large reptiles that once competed with dinosaurs. The survivors have much of the land to themselves.
-200 ex|A world after eruptions|Vast eruptions have accompanied the breakup of Pangaea. In the oceans, entire families of animals have vanished in the extinction that ended the Triassic.
+195 ex|Room for the giants|A mass extinction has swept away many of the large reptiles that once competed with dinosaurs. The survivors have room to spread, and some will grow to extraordinary sizes.
+200 ex|The price of a new ocean|As Pangaea breaks apart, vast eruptions pour lava across the widening cracks. In the seas, whole families of animals have vanished in the extinction that brought the Triassic to a close.
 205 tri|The far side of the world|Most continents are joined together. Sail away from one shore of Pangaea and you could cross a single ocean to reach the other.
 210 tr|A crocodile lookalike|A long snout breaks the surface of a river. The nostrils give this reptile away. A phytosaur breathes through openings up near its eyes.
 215 tr|A suit of armor|Aetosaurs carry rows of bony plates across their backs. Some of these relatives of crocodiles also have great spikes jutting out over their shoulders.
 220 tr|A predator on land|Some relatives of crocodiles walk tall on legs tucked beneath their bodies. In the American Southwest they are among the largest hunters on land.
-225 tri|A very small beginning|Among the reptiles of the Late Triassic are tiny, furry relatives of ours. Their teeth are so distinctive that a single jaw can reveal what they ate.
+225 tri|A jaw full of clues|Among the reptiles of the Late Triassic live some tiny, furry relatives of ours. So distinctive are their teeth that a single jaw can give away what the animal ate.
 230 tri|A single road south|The land that will become South America still joins Africa. An animal could walk between the two without ever seeing the Atlantic.
-235 te|A desert far inland|Deep inside Pangaea ocean winds lose much of their moisture before reaching the interior. Vast deserts spread across the land.
+235 te|Far from the sea|By the time winds from the ocean reach the heart of Pangaea, they have lost much of their moisture. Across great stretches of the interior, there is scarcely any rain.
 240 tri|Reptiles take to the sea|Some reptiles have traded walking legs for paddles. Like whales in a much later ocean, they still have to surface for air.
-245 ex|Rebuilding the reefs|The greatest mass extinction in Earth’s history has left the seas short of reef builders. It will take millions of years to rebuild the lost variety.
+245 ex|After the great dying|The greatest mass extinction in Earth’s history has left very few animals capable of building reefs. It will take millions of years for the shallows to regain their former variety.
 250 l|A survivor with tusks|Lystrosaurus has a beak and two tusks. This stocky plant eater survives the great extinction and becomes extraordinarily common across the southern continents.
 255 ez|Sabers before cats|A pair of long canine teeth curves down from the jaws of a gorgonopsian. Saber-toothed cats will evolve a similar set of weapons more than 200 million years later.
 260 pp|A sea in Texas|A reef rises in a warm sea in what is now West Texas. Parts of it will stand high above the desert in the Guadalupe Mountains.
 270 pp|The builders of a reef|A diver on a Permian reef would find sponges doing much of the construction. Their skeletons help build a wall between a shallow lagoon and the open sea.
-275 dime|Closer to us|Dimetrodon looks rather like a giant lizard with a sail on its back. Follow its family tree and you reach a shared ancestor with us before you reach one with a lizard.
+275 dime|An unexpected relative|With its long tail and great sail, Dimetrodon looks rather like an enormous lizard. Yet it is more closely related to us than it is to any lizard.
 280 dime|A sail of bone|Long spines rise from the backbone of Dimetrodon. The bones survive, but the purpose of the enormous sail they supported is still debated.
 285 pp|The center of Pangaea|Rain clouds have a long way to travel to reach the middle of Pangaea. In the dry interior, the wind piles sand into great dunes.
-290 dime|A bite with different tools|Look along the jaw of an early relative of mammals. Long teeth for catching prey stand out among rows of much smaller ones.
+290 dime|A mouthful of tools|Open the jaws of an early relative of the mammals and a pair of teeth stands out. Long and pointed, they can seize a struggling animal while the smaller teeth help hold it fast.
 295 grt|Trees with patterned bark|Giant relatives of club mosses tower above the wetlands. Each leaf that falls leaves a scar, covering the trunk in a pattern of diamonds.
 305 pc|Wings over the swamp|An insect much like a dragonfly hunts above the wetlands. With wings spread, some of its kind measure more than [cm:60] across.
 310 pc|An egg on dry land|Early reptiles can lay their eggs away from water. Inside each egg, membranes surround the growing embryo with its own little pond.
 315 pc|The roots of coal|A tree falls into a waterlogged swamp. Buried where little oxygen can reach it, some of its carbon will survive for hundreds of millions of years as coal.
 320 grt|A forest full of reeds|The jointed stems rising above the swamp look like enormous bamboo canes. They belong to relatives of the little horsetails that grow along streams today.
-325 rud|From seabed to hillside|In what is now southwest England, layers of marine mud and sand are burying a bed of limestone. That buried seabed will form the Mendip Hills.
+325 rud|A hillside under the sea|Off the coast of what is now southwest England, mud and sand settle over a bed of limestone. One day, that buried seabed will rise above the surrounding country as the Mendip Hills.
 330 lil|A meadow of animals|What looks like a field of flowers waves in the current. Each sea lily is a relative of starfish, catching food with a crown of feathery arms.
-335 co|A beach of broken stems|Sea lilies fall apart when they die. The little discs that made up their stalks collect in such numbers that whole beds of limestone are packed with them.
+335 co|A beach of tiny disks|When a sea lily dies, its long stalk falls apart like a broken string of beads. In places, the little disks pile up in such numbers that they form whole beds of limestone.
 340 bra|A shell with a stalk|A small animal on the seabed anchors itself with a fleshy stalk. Inside the two halves of its shell, a fringe of tentacles catches food.
 345 rud|Britain’s limestone hills|In a warm sea over southern Britain, corals grow alongside shellfish. Walk through Cheddar Gorge today and you can see pieces of that sea in the walls.
-350 co|A change of cast|After the collapse of the great Devonian reefs, sea lilies flourish. Their remains will give this stretch of time a nickname, the Age of Crinoids.
+350 co|The age of sea lilies|In the wake of the great Devonian reef collapse, sea lilies flourish. Their remains are so abundant that geologists sometimes call this the Age of Crinoids, another name for sea lilies.
 355 ex|Life after the reefs|The great reef systems of the Devonian have collapsed. It will be millions of years before reefs on that scale return.
-360 dd|Seeds in a forest|Among the trees are plants that can pack an embryo and a store of food inside a protective coat. The seed has arrived.
-365 riv|A river held in place|Roots bind the soil along riverbanks. As forests spread, rivers can carve winding channels through ground that once washed away much more easily.
+360 dd|A packed lunch|Some plants now wrap a tiny embryo and a store of food in a protective coat. With a meal packed for the journey, the next generation can travel as a seed.
+365 riv|Trees that steer rivers|As forests spread, a remarkable change takes place in the rivers. Roots bind the banks together, allowing a stream to hold a winding course through soil that once washed away.
 370 arch|A canopy of branches|A forest of Archaeopteris looks almost familiar from a distance. Its trees have woody trunks and spreading branches, but reproduce by spores like ferns.
 375 di|Jaws that sharpen|The armored fish Dunkleosteus bites with sharpened plates of bone. As the upper and lower edges slide past one another, they keep their cutting edge.
 380 kar|A reef in the desert|A reef fringes the coast of what is now northwestern Australia. Its limestone still rises above the dry plain of the Kimberley.
 385 dd|A sea of armor|Many fish wear a shield of bone over the head and chest. Behind it the flexible tail is free to drive the animal through the water.
-390 dd|The age of fishes|Fish with stout, fleshy fins share the water with early sharks. The family tree of the fleshy-finned fish has a surprising branch that includes us.
+390 dd|A distant relative|Among the early sharks swim fish with stout, fleshy fins. One branch of this family will eventually give rise to animals with fingers and toes, ourselves included.
 395 dd|A world before seeds|A breeze shakes a cloud of spores from the plants along the water. Flowers, fruits and even seeds are still to come.
 400 dd|A forest you could step over|Look down to see the greenery. Many land plants are little more than branching stems, and the first great forests are still millions of years away.
 405 rhyn|Breathing through a stem|Tiny pores in the stems of early land plants let carbon dioxide in. Modern leaves still use the same trick.
-410 dd|A new kind of jaw|Fish with jaws swim alongside armored fish with none. A hinged bite lets a hunter tackle food too large to swallow whole.
+410 dd|The advantages of a jaw|Armored fish with no jaws swim alongside hunters equipped with a hinged bite. A fish that can bite off a mouthful need no longer swallow its prey whole.
 415 si|Pincers in the shallows|A distant relative of spiders patrols the water. Some of these sea scorpions grow longer than an adult human.
 420 sil|Before the forests|Small plants edge the water, but there are no tree trunks to wash downstream. A walk inland would take you across great stretches of bare rock.
-425 duc|Britain’s coral gardens|A shallow tropical sea covers parts of Britain. Corals growing here will turn up in limestone in the English Midlands.
-430 gr|Writing in the rocks|A colony of tiny animals drifts in the sea. Flattened in black shale, its skeleton will look so much like a pencil mark that its name means written stone.
+425 duc|A reef in the Midlands|In a warm sea over what is now England, corals grow in the shallows. Their stony skeletons still turn up in the limestone of the English Midlands.
+430 gr|Writing in the rocks|A colony of tiny animals drifts out to sea. Its skeleton, pressed flat in black shale, looks so much like a pencil mark that its name, graptolite, means “written stone.”
 435 sil|Reefs return|Life in the seas is recovering from a mass extinction. Corals and sponges are building reefs large enough to change the shape of the seabed.
-440 ex|After the ice|As the great southern ice sheets retreat, seawater spreads back over the continents. The shallow seas have lost many of the animals that once lived there.
-445 ex|A vanishing sea|Water locked up in glaciers has to come from somewhere. As ice builds over the south, sea level falls and vast areas of shallow marine habitat disappear.
+440 ex|After the ice|As the southern ice sheets retreat, seawater spreads back over the continents. The shallows are filling again, but many of the animals that once lived here are gone for good.
+445 ex|A vanishing sea|With every snowfall that adds to the great southern glaciers, a little more water is locked up on land. As sea level falls, whole stretches of shallow seabed are left high and dry.
 450 gr|A floating saw blade|A row of tiny cups runs along a thread drifting in the sea. Each cup houses one member of a graptolite colony, giving the fossil its sawtooth edge.
 455 oo|An animal with a jet|A long straight shell glides through the water. Inside is a relative of squid that can shoot backward by squirting out a jet of water.
 460 bra|A shell with a difference|A brachiopod looks like a clam until you open it. Its two shells cover the top and bottom of the animal, while a clam’s cover its left and right sides.
 465 oo|Gardens on the seabed|Small animals called bryozoans grow together in branching colonies. What looks like a single twig can be home to hundreds of neighbors.
 470 oo|Hunters in long shells|Some of the largest hunters in the sea carry a straight shell divided into chambers. The animal itself lives at the wide end.
-475 gr|A clock in shale|Graptolite colonies drift far out to sea. The same species can settle into mud on distant shores, giving geologists a way to match rocks across oceans.
-480 cot|A sea of tiny teeth|Small eel-like swimmers carry rows of hard feeding parts. Long after their soft bodies decay, these tiny fossils will help date the rocks around them.
+475 gr|A clock in black shale|Tiny colonies called graptolites drift far out to sea. Find the same short-lived species in the rocks of two distant shores and you have a clue that the rocks are much the same age.
+480 cot|A mouthful of fossils|Little swimmers shaped like eels carry rows of hard feeding parts. Long after their soft bodies have vanished, these tiny fossils will help geologists tell the age of the rock.
 485 tri2|An empty suit of armor|A trilobite splits its rigid covering and wriggles free. One animal can leave a whole series of fossils as it grows.
 490 mol|Tracks without a traveler|Paired rows of scratches cross the seabed. The many legs of a trilobite can leave a record of its journey even when the animal itself disappears.
 495 cb|A continent in the tropics|Much of North America lies under shallow tropical seas. Layers of shell fragments and lime mud are building the foundations of future mountain ranges.
@@ -93,10 +93,10 @@
 510 ca|A hunter with paddles|Anomalocaris swims by rippling a row of flaps along each side of its body. Two jointed arms reach out in front of its mouth to grab prey.
 515 cb|Shelter in a reef|Sponge-like animals build hollow cones of limestone side by side. The gaps between them shelter smaller neighbors in some of the first animal reefs.
 520 ca|A distant cousin|Small swimmers in the seas of what is now China have a stiff rod running down their backs. They are among the earliest known relatives of vertebrates.
-525 cb|A new way to survive|More animals are making hard parts from minerals in seawater. A protective shell also gives its owner a much better chance of becoming a fossil.
+525 cb|An unexpected advantage|A hard shell offers its owner some protection from a hungry neighbor. It also gives the animal a much better chance of being discovered half a billion years later.
 530 sh|A jigsaw of tiny shells|Tiny cones, tubes and plates litter the seabed. Some are complete shells, others just one piece of a much larger animal’s armor.
 535 cb|The first gardeners|Animals tunnel through the seabed in search of food. As they turn over the mud, they carry oxygen deeper into the sediment.
-540 bur|A burrow marks a boundary|A small animal probes the mud, leaving a branching burrow. The appearance of one such trace in Newfoundland marks the start of the Cambrian.
+540 bur|A line in the mud|A small animal probes the seabed, leaving a branching trail. In the rocks of Newfoundland, geologists have chosen the first appearance of just such a burrow to mark the beginning of the Cambrian.
 -5 sed|Time to carve a canyon|Five million years is one step on this map. It’s also roughly how long the Colorado River has spent cutting the Grand Canyon to its present depth.
 -5 vela|A star among our comets|About 1.3 million years from now, Gliese 710 should pass through the cloud of comets surrounding the Sun. Its gravity could send some of them falling inward.
 -10 la|A neighbor for the Bay|At current rates, the ground under Los Angeles could pass west of San Francisco roughly 12 million years from now. The two sites are on opposite sides of a moving plate boundary.
