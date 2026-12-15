@@ -11,9 +11,12 @@
  .tectonic-panel {grid-template-rows:minmax(0,1fr) auto;}
 }
 .tectonic-frame {container-type:size;}
-.tectonic-copy :is(.label,.title,.description,.value) {white-space:normal;overflow-wrap:anywhere;}
 .tectonic-time.flex {align-items:last baseline;}
 .tectonic-unit {text-wrap:balance;}
+@container (orientation:portrait) and (max-width:520px) {
+ .tectonic-frame:not(.tectonic-full) .tectonic-date {display:contents;}
+ .tectonic-frame:not(.tectonic-full) .tectonic-copy {row-gap:0;}
+}
 </style>
 <script src="https://tectonic-time-machine.pages.dev/atlas/v1/render-v2.js?v=future-stories-1"></script>
 <div class="tectonic-panel grid w--full h--full text--left" data-coordinates="{{ fields.lat_lon | strip | escape }}" data-lat="{{ fields.latitude | default: '48.1374' | escape }}" data-lon="{{ fields.longitude | default: '11.5755' | escape }}"
@@ -31,7 +34,7 @@
    </div>
   </div>
  </div>
- <div class="tectonic-copy w--min-0 self--center">
+ <div class="tectonic-column w--min-0 self--center"><div class="tectonic-copy w--full w--min-0">
   <div class="tectonic-date">
    <div class="tectonic-direction label block"></div><div class="tectonic-period label block"></div>
    <div class="tectonic-time"><div class="tectonic-age value block flex-none"></div><div class="tectonic-unit label block"></div></div>
@@ -45,7 +48,7 @@
    </div>
   </div>
  </div>
-</div>
+</div></div>
 <script>
 (function(panel) {
  const settings=panel.dataset;
@@ -55,26 +58,34 @@
  const full=frame.contains('tectonic-full'), quad=frame.contains('tectonic-quadrant');
  const tall=frame.contains('tectonic-half_vertical'), spread=full||quad;
  const add=(name,classes)=>field(name).classList.add(...classes.split(' '));
- frame.add('p--0','h--min-0');
+ frame.add('h--min-0',quad?'px--1':'px--2',quad?'py--0.5':spread||tall?'py--2':'py--1');
  const cols=full?5:quad?12:tall?1:4, land=full?3:quad?5:1;
- panel.classList.add('grid--cols-'+cols,'portrait:grid--cols-1',quad?'p--1':'p--2',quad?'gap--xsmall':'gap--small');
+ panel.classList.add('grid--cols-'+cols,'portrait:grid--cols-1',quad?'gap--xsmall':'gap--small');
  add('map','col--span-'+land+' portrait:col--span-1');
- add('copy','col--span-'+(tall?1:cols-land)+' portrait:col--span-1');
- const split=spread?'portrait:':'';
+ add('column','col--span-'+(tall?1:cols-land)+' portrait:col--span-1');
+ if(!tall&&!spread){
+   panel.classList.add('lg:landscape:grid--cols-3');
+   add('column','lg:landscape:col--span-2');
+ }
+ // The narrow half-vertical portrait uses the whole width for the story.
+ const split=spread?'portrait:':tall?'landscape:':'';
  add('copy',split+'grid '+split+'grid--cols-3 '+split+'gap--small');
  add('date','self--center');
+ if(tall||quad)for(const name of ['period','direction'])add(name,'col--span-3');
+ add('time','self--center');
  add('story',split+'col--span-2 '+split+'flex '+split+'flex--row '+split+'flex--stretch-y '+split+'gap--small self--center');
- if(spread) {
-   add('time','flex flex--row flex--left gap--small portrait:block');
-   add('rule','divider--h portrait:hidden '+(quad?'my--0.5 lg:my--1':'my--2'));
-   field('rule').insertAdjacentHTML('afterend','<div class="hidden portrait:block divider--v"></div>');
- } else add('rule','divider--v');
+ if(spread)add('time','flex flex--row flex--left gap--small portrait:block');
+ const vertical='divider--v divider--on-white flex-none h--auto self--stretch';
+ if(split) {
+   add('rule','divider--h divider--on-white '+split+'hidden '+(quad?'my--0.5 lg:my--1':'my--2'));
+   field('rule').insertAdjacentHTML('afterend','<div class="hidden '+split+'block '+vertical+'"></div>');
+ } else add('rule',vertical);
  const sizes=full
    ? ['value--xlarge lg:value--xxlarge','title--large lg:title--xlarge','description--xlarge lg:description--xxlarge']
    : quad
    ? ['value--base lg:value--large portrait:value--small lg:portrait:value--base','title--small lg:title--base','description--base lg:description--large']
    : ['value--large lg:value--xlarge','title--base lg:title--large','description--large lg:description--xlarge'+(tall?' lg:portrait:description--xxlarge':'')];
- add('age',sizes[0]);
+
  add('head',sizes[1]+(quad?' hidden lg:block portrait:block':' block'));
  add('body',sizes[2]);
  add('period',quad?'label--base lg:label--large':'label--large lg:label--xlarge');
@@ -674,7 +685,7 @@
  }
  const key=field('key');
  add('key','flex--row flex--wrap flex--right gap--xsmall pt--0.5');
- for(const entry of key.children)entry.className='inline-flex flex-none flex--center-y gap--[3px]';
+ for(const entry of key.children)entry.className='flex flex--row flex-none flex--center-y gap--[3px]';
  for(const [i,swatch] of [...key.querySelectorAll('canvas')].entries()) {
    const ctx=swatch.getContext('2d');
    for(let y=0;y<swatch.height;y++) for(let x=0;x<swatch.width;x++) {
@@ -802,6 +813,10 @@
    let tex=null;
    field('direction').textContent=phase;
    field('period').textContent=interval(s.age,future);
+   const today=full?'value--xlarge lg:value--xxlarge portrait:value--base lg:portrait:value--large'
+     :quad?'value--base lg:value--large portrait:value--xsmall lg:portrait:value--base'
+     :'value--base lg:value--large';
+   add('age',s.age?sizes[0]:today);
    field('age').textContent=s.age || 'Today';
    field('unit').textContent=s.age?(future?'million years from now':'million years ago'):'';
    const copy=displayCaption(s.caption,settings.units);
@@ -829,7 +844,8 @@
      fit();
    }
    fitIfChanged();
-   new ResizeObserver(fitIfChanged).observe(panel);
+   const resize=new ResizeObserver(fitIfChanged);
+   resize.observe(panel);resize.observe(field('map'));
    if(document.fonts.status==='loading')document.fonts.ready.then(fit);
    if(s.mapUrl) {
      const img=new Image();
