@@ -22,7 +22,7 @@ The revised template uses one parser-blocking classic script containing the mode
 
 ## Other project state
 
-- Continent anchors now cover all 109 past and present five-million-year maps. Each candidate must lie on land in the dated raster. Only visible anchors can be labelled. The location label gets priority, followed by nearby non-overlapping callout boxes. Some stops label continental interiors during breakup. Future stops show projected positions only.
+- Continent anchors now cover all 109 past and present five-million-year maps. Each candidate must lie on land in the dated raster. Only visible anchors can be labelled. The location label gets priority, followed by lettering on land and optional callouts. Some stops label continental interiors during breakup. Future stops show projected positions only.
 - Current UI includes the optional grid, independent equator, location label, continent labels and native bottom title bar. The grid uses 30-degree spacing.
 - Ancient neighbours is a [reproducible coverage trial](../trials/neighbours/README.md) with 35 reference cities, including Graz, Rome and Quito. It has not been integrated into everyday captions. The trial reserves every dated science slot. The editorial decision for production allows an especially strong encounter to replace a dated science story.
 - The live recipe is private. The [publication checklist](recipe-brief.md#publication-status) records the remaining device validation and marketplace work.

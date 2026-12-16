@@ -58,3 +58,15 @@ The runtime entry is `/atlas/v1/client.mjs` and the machine-readable catalogue i
 The 50 future PNGs transport the land pixels in the age-zero atlas with the same regional rotations as the user pin. Each output pixel is inverse-sampled on the sphere using each applicable rotation. At collisions a pixel is land if any contributing region carries land there. Gaps, unmapped crust and regions without a rotation contribute no land. The outlines illustrate the existing plate scenario. They do not model changing sea level, uplift, erosion, shelf depths or newly formed terrain. Only projected land is keyed in the legend. To rebuild from checked-in inputs run `python3 atlas/future-maps.py public/atlas/v1` before the render-assets command above.
 
 [Munich globe previews at 5, 100 and 250 million years ahead](../docs/munich-future.png)
+
+## Globe renderer
+
+Edit `atlas/draw.js` for changes to the canvas renderer. The TRMNL Shared template embeds a compact copy to stay below 100 KiB. From the repository root, regenerate and check it with
+
+```sh
+npm exec --yes --package=terser@5.44.1 -- node atlas/embed-draw.mjs
+node trials/continuous.mjs
+node atlas/check.mjs public
+```
+
+For renderer-only changes, sync the entire regenerated `src/shared.liquid` to TRMNL Shared. The atlas assets stay unchanged. Enable **Name the landmasses** to see continent lettering. The renderer searches around verified anchors on the visible land mask, tries compact and stacked lettering, then tries a short callout. Names without a clear placement can be omitted. Check Munich at 220 Ma for Pangaea and at 120 Ma for multiple labels, including on the quadrant layout.
