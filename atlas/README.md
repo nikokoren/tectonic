@@ -61,7 +61,7 @@ The 50 future PNGs transport the land pixels in the age-zero atlas with the same
 
 ## Globe renderer
 
-Edit `atlas/draw.js` for changes to the canvas renderer. The TRMNL Shared template embeds a compact copy to stay below 100 KiB. From the repository root, regenerate and check it with
+Edit `atlas/draw.js` for changes to the canvas renderer. The Shared build also compacts `atlas/panel.js`, `atlas/display-caption.js` and `atlas/journey.js`. It keeps the story tables in Shared for the trial scripts. The build budget is 99,000 bytes including CRLF to leave room below the TRMNL limit. From the repository root, regenerate and check it with
 
 ```sh
 npm exec --yes --package=terser@5.44.1 -- node atlas/embed-draw.mjs
